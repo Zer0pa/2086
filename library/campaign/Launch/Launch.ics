@@ -1,0 +1,1064 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//2086//The Wars Before Us Launch//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:2086 Launch
+X-WR-TIMEZONE:Africa/Johannesburg
+BEGIN:VEVENT
+UID:000e0496-320a-5186-bd79-86073e5857d9@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261219T120000Z
+SUMMARY:2086 · Production · Check Steam eligibility
+DESCRIPTION:Read Steamworks release eligibility. Check fee\, tax\, banking\
+ , App ID and release permissions. Assign owners.\n\nBefore proceeding\n21-
+ day hold if applicable. Pay by 28 Dec 20:00 SAST for this date.\n\nProduce
+ r · ST · Steam page · Store set\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8c3fdf23-9983-52dc-9030-858ee1290a30@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261221T090000Z
+SUMMARY:2086 · Production · Submit Steam page and price
+DESCRIPTION:Submit store page and pricing. Start the review clock. Record w
+ ishlists if already live.\n\nBefore proceeding\nEscalate any missing store
+  inputs today.\n\nProducer · ST · Steam page · Store set\n\nInternal ·
+  Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:66663d13-44a6-5158-a06b-a4619b960690@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261221T130000Z
+SUMMARY:2086 · Production · Confirm channel access
+DESCRIPTION:Secure channel access\, check subreddit history and confirm who
+  can handle replies.\n\nBefore proceeding\nUse YouTube Community if Discor
+ d is unavailable.\n\nCommunity · TX · Copy and links · Publishing set\n
+ \nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fd900a9e-ed5c-5103-90b4-59de2e63f223@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261222T090000Z
+SUMMARY:2086 · Production · Capture both Egypt routes
+DESCRIPTION:Record both Egypt routes\, results and game audio. Log build an
+ d start state.\n\nEngineer · EG · The missing half-second · 16:9 · raw
+ \n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0080507-1025-5e38-a262-bb8b72d8f41b@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261223T090000Z
+SUMMARY:2086 · Production · Capture all three Iraq seats
+DESCRIPTION:Record Iraq from the banks and road. Photograph the score strip
+ .\n\nBefore proceeding\nConfirm Egypt select and two versions first.\n\nEn
+ gineer · IR · The third commander · 16:9 · raw\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95458909-5c64-57d1-b2fa-e799828cf306@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261224T090000Z
+SUMMARY:2086 · Production · Log the two film cuts
+DESCRIPTION:Log bells\, lamps\, Helix and bridge timecodes. Clear the film 
+ mix and titles.\n\nBefore proceeding\nLock the three Iraq takes today.\n\n
+ Editor · FI · Two films · Scope · excerpts\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3b7ddbdc-48cc-50fa-a762-dfafc5744b3e@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261225T080000Z
+SUMMARY:2086 · Production · Clear film rights
+DESCRIPTION:Review film selects and rights. Hold production for the rest of
+  the holiday.\n\nBefore proceeding\nUse raw EG if any voice or music is un
+ cleared.\n\nProducer · FI · Two films · Scope · excerpts\n\nInternal 
+ · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cbb4b543-7ff6-540e-a092-78406a8ce02f@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261226T070000Z
+SUMMARY:2086 · Production · Capture the Antarctic tow
+DESCRIPTION:Capture heater and shelter before and after a tow. Deliver six 
+ usable stills.\n\nBefore proceeding\nIf unavailable\, replace AN with an u
+ ncut Iraq view.\n\nEngineer · AN · Who keeps the heat? · 16:9 · raw\n\
+ nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3061952b-340d-5957-9bd1-7e5ed79cc5ca@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261226T150000Z
+SUMMARY:2086 · Production · Upload gameplay trailer
+DESCRIPTION:Lock and upload the gameplay trailer. Check the page review que
+ ue.\n\nBefore proceeding\nCheck ST\, EG\, IR and AN.\n\nEditor · GP · Ga
+ meplay trailer · 16:9 · 45s\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ea1e3b76-f61a-5226-bd46-70c0cfe259a6@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261227T090000Z
+SUMMARY:2086 · Production · Approve Zola and Helix cuts
+DESCRIPTION:Lock V1 and V2. Play silent on mobile\, then listen with headph
+ ones.\n\nEditor · V1 · Zola’s order · 9:16 · 20s\n\nInternal · Sign
+ -off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7912b971-e4e9-598c-89fc-2759b452d1ca@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261228T090000Z
+SUMMARY:2086 · Production · Approve replay\, V3 and V4
+DESCRIPTION:Approve RE\, V3 and V4. Check fee eligibility and review respon
+ ses.\n\nBefore proceeding\nNo reconstruction claim. Resolve fee hold by 20
+ :00.\n\nEngineer · RE · One changed order · 16:9 · 90s\n\nInternal · 
+ Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:59f99eee-79c4-517b-b210-31f1b256f472@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261229T090000Z
+SUMMARY:2086 · Production · Lock river briefing\, V5 and V6
+DESCRIPTION:Lock YT\, V5 and V6. Include the road view and hold the heat ga
+ uge.\n\nEditor · YT · River briefing · 16:9 · 3m\n\nInternal · Sign-o
+ ff
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b204d9c2-a2a2-56a1-a90e-85d4f7331ffa@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261230T090000Z
+SUMMARY:2086 · Production · Lock V7 and both V8 endings
+DESCRIPTION:Lock V7 and both V8 endings. Split wishlist and live files into
+  different folders.\n\nEditor · V8 · Orders at dawn · 9:16 · 15s\n\nIn
+ ternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36e8be0d-3dd9-5812-819e-f1d8640731ee@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261231T070000Z
+SUMMARY:2086 · Production · Verify Coming Soon
+DESCRIPTION:Publish Coming Soon if approved. Verify wishlist button\, regio
+ ns\, store links and contact.\n\nBefore proceeding\nDo not announce a rele
+ ase date until cleared.\n\nProducer · ST · Steam page · Store set\n\nIn
+ ternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9bb4e8d2-6cb9-5152-ae61-f1c31a63d6fb@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261231T120000Z
+SUMMARY:2086 · Production · Finish posters and creator kit
+DESCRIPTION:Lock nine concepts. Deliver approved artwork and a tested creat
+ or folder.\n\nBefore proceeding\nPass the private download test.\n\nArt ·
+  PK · Creator kit · Download folder\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0791c21b-dd94-552e-b848-501525f0323f@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20261231T140000Z
+SUMMARY:2086 · Production · Invite four creators
+DESCRIPTION:Send four individual preview invitations through public busines
+ s contacts. No coverage obligation.\n\nBefore proceeding\nOnly after appro
+ val. Offer the browser exercise if keys are unavailable.\n\nProducer · PK
+  · Creator kit · Download folder\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f7da3cbb-c836-5573-9232-c6232760c340@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270101T080000Z
+SUMMARY:2086 · Production · Check captions and links
+DESCRIPTION:QA queued captions\, trackable links\, issue replies\, alt text
+  and watch-only backups.\n\nBefore proceeding\nKeep launch posts manual.\n
+ \nCommunity · TX · Copy and links · Publishing set\n\nInternal · Sign-
+ off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bec57645-573f-58a8-881e-9b802ea0667a@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270102T090000Z
+SUMMARY:2086 · Production · Rehearse Three seats live
+DESCRIPTION:Rehearse the stream\, set chat moderation and test a first-run 
+ Steam install.\n\nBefore proceeding\nUse YT as the backup. Confirm store s
+ tate.\n\nProducer · LV · Three seats live · Stream · 30m\n\nInternal 
+ · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0b0bde08-bb3d-5465-80a7-7ef7a8d3070e@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270103T090000Z
+SUMMARY:2086 · Production · Freeze production
+DESCRIPTION:Freeze production. Recheck store visibility\, rights\, default 
+ build\, owners and all scheduled slots.\n\nBefore proceeding\nIf store mis
+ sing\, hold date posts and restore 14 full days after publication.\n\nProd
+ ucer · RC · Steam candidate · Default build\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e7353f34-755f-529b-bc7a-94b24bf4e1b9@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270104T070000Z
+SUMMARY:2086 · Production · Submit the build for review
+DESCRIPTION:Submit tested near-final default build for review and monitor d
+ aily until approved.\n\nBefore proceeding\nStore page submitted. Confirm t
+ railer and recent Steam run.\n\nEngineer · RC · Steam candidate · Defau
+ lt build\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f831584-37f6-5f8b-9234-7adcf40ec191@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270104T080000Z
+SUMMARY:2086 · Steam · Pin trailer and log wishlists
+DESCRIPTION:Pin gameplay trailer and capture the opening wishlist balance. 
+ Verify Coming Soon externally.\n\nBefore proceeding\nHard cutoff 20:00. De
+ lay launch and reset the flight if missed.\n\nProducer · GP · Gameplay t
+ railer · 16:9 · 45s\n\nJourney A3 · Wishlist\nMeasure · Opening balanc
+ e
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6e3d5014-531d-52a0-a4b7-6c99102157b3@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270104T130000Z
+SUMMARY:2086 · YouTube · Gameplay trailer
+DESCRIPTION:Three armies. One order changes the fight. Lead with Egypt\, th
+ en show the river and heat.\n\nBefore proceeding\nIf the page is unavailab
+ le\, send to the War room.\n\nCommunity · GP · Gameplay trailer · 16:9 
+ · 45s\n\nJourney A3 · Wishlist on Steam\nMeasure · Tracked adds
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:715d186e-278b-528e-bb47-fdd42280a84c@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270104T160000Z
+SUMMARY:2086 · TikTok · Zola’s order
+DESCRIPTION:Half a second short. Who guards the drone? Lead with the questi
+ on. Reply to the best take.\n\nBefore proceeding\nUse profile or related v
+ ideo for approved link.\n\nCommunity · V1 · Zola’s order · 9:16 · 20
+ s\n\nJourney E1 · Pick Anya or Zola\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:335ff594-ef63-5536-83af-33263a9869df@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270104T170000Z
+SUMMARY:2086 · Reels · Zola’s order
+DESCRIPTION:Half a second short. Who guards the drone? Use a clean cover. S
+ hare the poll in Stories.\n\nBefore proceeding\nUse profile or related vid
+ eo for approved link.\n\nCommunity · V1 · Zola’s order · 9:16 · 20s\
+ n\nJourney E1 · Pick Anya or Zola\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f6ee3ecc-a2a2-5969-871f-d2a60de1bc94@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270104T180000Z
+SUMMARY:2086 · Shorts · Zola’s order
+DESCRIPTION:Half a second short. Who guards the drone? Title with the decis
+ ion. Attach the related video.\n\nBefore proceeding\nUse profile or relate
+ d video for approved link.\n\nCommunity · V1 · Zola’s order · 9:16 ·
+  20s\n\nJourney E1 · Pick Anya or Zola\nMeasure · Viewed rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bbda778c-fb80-5e08-b517-0864bdb509b0@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270104T181500Z
+SUMMARY:2086 · Discord · Open the Egypt vote
+DESCRIPTION:Open a vote on the two crews with the original result. Pin War 
+ room › The Missing Half-Second.\n\nCommunity · EG · The missing half-s
+ econd · 16:9 · raw\n\nJourney E1 · Vote\, then play\nMeasure · Votes
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ea01d5c-5243-51c1-a4fc-534916b72eae@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270105T160000Z
+SUMMARY:2086 · TikTok · Helix
+DESCRIPTION:“I came for the dead.” Let Helix finish. Lead with the ques
+ tion. Reply to the best take.\n\nBefore proceeding\nUse profile or related
+  video for approved link.\n\nCommunity · V2 · Helix · 9:16 · 12s\n\nJo
+ urney A1 · Watch Film I\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d01e20e-3382-559d-a01f-adec826ba3f9@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270105T170000Z
+SUMMARY:2086 · Reels · Helix
+DESCRIPTION:“I came for the dead.” Let Helix finish. Use a clean cover.
+  Share the poll in Stories.\n\nBefore proceeding\nUse profile or related v
+ ideo for approved link.\n\nCommunity · V2 · Helix · 9:16 · 12s\n\nJour
+ ney A1 · Watch Film I\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2fdc68be-dfc5-5321-b1ed-5eae5a0eea56@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270105T180000Z
+SUMMARY:2086 · Shorts · Helix
+DESCRIPTION:“I came for the dead.” Let Helix finish. Title with the dec
+ ision. Attach the related video.\n\nBefore proceeding\nUse profile or rela
+ ted video for approved link.\n\nCommunity · V2 · Helix · 9:16 · 12s\n\
+ nJourney A1 · Watch Film I\nMeasure · Viewed rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9dea3b31-1a1e-5e95-94c4-12c1170d7d5e@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270105T183000Z
+SUMMARY:2086 · YouTube · Screen The Wars Before Us
+DESCRIPTION:Screen The Wars Before Us with captions. Pin the time where Hel
+ ix raises her eyes.\n\nBefore proceeding\nUse the existing screening link 
+ if full-film rights are pending.\n\nCommunity · FI · Two films · Scope 
+ · excerpts\n\nJourney A1 · Watch to 01:31\nMeasure · Average view time
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:19ee608f-a669-59a2-928c-bf430c9530de@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270106T120000Z
+SUMMARY:2086 · Reddit · Egypt replay DevPost if eligible
+DESCRIPTION:Share a raw 12-second replay on r/StrategyGames. Disclose devel
+ oper role and explain the missed copy. Ask which crew to send.\n\nBefore p
+ roceeding\nExisting contributor\, ≤10% promotion\, DevPost\, no pitch or
+  referrals. Else use Discord.\n\nCommunity · EG · The missing half-secon
+ d · 16:9 · raw\n\nJourney E1 · Discuss in thread\nMeasure · Tactical r
+ eplies
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:06c35a6d-9afc-5e2d-af87-bd62cd7fb193@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270106T150000Z
+SUMMARY:2086 · Creators · Follow up on previews
+DESCRIPTION:One personal follow-up to invited creators. Share controls\, re
+ cording permissions and the playable route.\n\nBefore proceeding\nNo respo
+ nse ends outreach. No paid placement.\n\nProducer · PK · Creator kit · 
+ Download folder\n\nJourney E3 · Request a preview\nMeasure · Accepted pr
+ eviews
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c187d07d-e859-526b-b7c5-ff84bf333030@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270106T180000Z
+SUMMARY:2086 · Discord · The submerged bridge
+DESCRIPTION:Post A2 as concept art. Ask why a bridge under a river still ne
+ eds lamps.\n\nCommunity · KV · Nine poster studies · 2:3 · concepts\n\
+ nJourney A2 · Offer a theory\nMeasure · Replies
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9dd492a2-d10a-5ac1-bcd3-080820834812@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270107T140000Z
+SUMMARY:2086 · YouTube · One changed order
+DESCRIPTION:Show the replay inputs beside the original. Stop on 75% and 100
+ %. Explain what was ordered.\n\nEngineer · RE · One changed order · 16:
+ 9 · 90s\n\nJourney E2 · Try the drill\nMeasure · Drill link clicks
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6ae22e75-4112-514b-9d68-32edd5f54853@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270107T150000Z
+SUMMARY:2086 · Steam · Explain the two replays
+DESCRIPTION:Post the side-by-side replay as a developer note. Distinguish a
+  completed copy from a return.\n\nCommunity · RE · One changed order · 
+ 16:9 · 90s\n\nJourney E2 · Wishlist\nMeasure · New wishlists
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e5bb083-0dff-532c-a03e-083b64df1e76@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270107T160000Z
+SUMMARY:2086 · TikTok · Two seconds
+DESCRIPTION:Zola held for two seconds. The copy finished. Zola fell. Lead w
+ ith the question. Reply to the best take.\n\nBefore proceeding\nUse profil
+ e or related video for approved link.\n\nCommunity · V4 · Two seconds ·
+  9:16 · 24s\n\nJourney E2 · Replay the order\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7b432bdf-a97d-557c-9d52-9c191566fc22@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270107T170000Z
+SUMMARY:2086 · Reels · Two seconds
+DESCRIPTION:Zola held for two seconds. The copy finished. Zola fell. Use a 
+ clean cover. Share the poll in Stories.\n\nBefore proceeding\nUse profile 
+ or related video for approved link.\n\nCommunity · V4 · Two seconds · 9
+ :16 · 24s\n\nJourney E2 · Replay the order\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ed9a4fbd-e6f9-5892-acb7-401147904793@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270107T180000Z
+SUMMARY:2086 · Shorts · Two seconds
+DESCRIPTION:Zola held for two seconds. The copy finished. Zola fell. Title 
+ with the decision. Attach the related video.\n\nBefore proceeding\nUse pro
+ file or related video for approved link.\n\nCommunity · V4 · Two seconds
+  · 9:16 · 24s\n\nJourney E2 · Replay the order\nMeasure · Viewed rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:be4f9a60-9353-5c11-8437-9aed627f1855@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270108T110000Z
+SUMMARY:2086 · Discord · Reveal the Egypt result
+DESCRIPTION:Quote the poll result and link to the replay answer. Credit onl
+ y consenting participants.\n\nCommunity · EG · The missing half-second 
+ · 16:9 · raw\n\nJourney E2 · Post a result\nMeasure · Screens shared
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e02f900-6747-5e41-a4ec-b51a2aff8b6f@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270108T160000Z
+SUMMARY:2086 · TikTok · The lamps
+DESCRIPTION:The third bridge still had its lights on. Lead with the questio
+ n. Reply to the best take.\n\nBefore proceeding\nUse profile or related vi
+ deo for approved link.\n\nCommunity · V3 · The lamps · 9:16 · 18s\n\nJ
+ ourney A2 · Watch the excavation\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2faae190-04ea-57ee-b34f-9a50f2dbd8a5@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270108T170000Z
+SUMMARY:2086 · Reels · The lamps
+DESCRIPTION:The third bridge still had its lights on. Use a clean cover. Sh
+ are the poll in Stories.\n\nBefore proceeding\nUse profile or related vide
+ o for approved link.\n\nCommunity · V3 · The lamps · 9:16 · 18s\n\nJou
+ rney A2 · Watch the excavation\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9fb53c6d-634f-5c9b-af39-8de49fff652c@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270108T180000Z
+SUMMARY:2086 · Shorts · The lamps
+DESCRIPTION:The third bridge still had its lights on. Title with the decisi
+ on. Attach the related video.\n\nBefore proceeding\nUse profile or related
+  video for approved link.\n\nCommunity · V3 · The lamps · 9:16 · 18s\n
+ \nJourney A2 · Watch the excavation\nMeasure · Viewed rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:49b246e8-a459-5eed-a991-95e7e282d310@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270109T130000Z
+SUMMARY:2086 · YouTube · River briefing
+DESCRIPTION:West\, East or Road? Show a rival benefiting from a call\, then
+  follow the workshop.\n\nCommunity · YT · River briefing · 16:9 · 3m\n
+ \nJourney E2 · Choose a seat\nMeasure · Watch minutes
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9cb19f97-704b-59b1-8244-bafefd7e9ea5@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270109T160000Z
+SUMMARY:2086 · TikTok · The river call
+DESCRIPTION:Your order can bring their troops back too. Lead with the quest
+ ion. Reply to the best take.\n\nBefore proceeding\nUse profile or related 
+ video for approved link.\n\nCommunity · V5 · The river call · 9:16 · 2
+ 5s\n\nJourney E2 · Watch all three seats\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7b37dc3-9b43-5012-aaaa-44a5328b324d@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270109T170000Z
+SUMMARY:2086 · Reels · The river call
+DESCRIPTION:Your order can bring their troops back too. Use a clean cover. 
+ Share the poll in Stories.\n\nBefore proceeding\nUse profile or related vi
+ deo for approved link.\n\nCommunity · V5 · The river call · 9:16 · 25s
+ \n\nJourney E2 · Watch all three seats\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:113c42ed-86a1-5405-92d3-3b8a13db6d82@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270109T180000Z
+SUMMARY:2086 · Shorts · The river call
+DESCRIPTION:Your order can bring their troops back too. Title with the deci
+ sion. Attach the related video.\n\nBefore proceeding\nUse profile or relat
+ ed video for approved link.\n\nCommunity · V5 · The river call · 9:16 
+ · 25s\n\nJourney E2 · Watch all three seats\nMeasure · Viewed rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fcb69b11-0b16-5fba-96b4-c4d4e1a09f67@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270110T140000Z
+SUMMARY:2086 · Discord · Play Road at 06:54
+DESCRIPTION:Give the audience Road at 06:54. Ask for the first move and a s
+ creenshot.\n\nCommunity · IR · The third commander · 16:9 · raw\n\nJou
+ rney E3 · Take the road\nMeasure · Results shared
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c3fcb5f-23ee-593e-a5e1-79b7c249a7c3@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270110T170000Z
+SUMMARY:2086 · Reels · The drowned bell
+DESCRIPTION:Post the drowned bell concept with a slide from the game. Label
+  both images.\n\nCommunity · KV · Nine poster studies · 2:3 · concepts
+ \n\nJourney C1 · Save the store page\nMeasure · Profile taps
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3db48eb6-b310-5433-90b5-b1b41cf31a61@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270111T080000Z
+SUMMARY:2086 · Production · Review wishlist pace
+DESCRIPTION:Compare net adds to pace. Read mature tracked visits through 7 
+ Jan. Carry the strongest opening into the reminder.\n\nBefore proceeding\n
+ If sample is thin\, use V1. Check store and build review status.\n\nProduc
+ er · TX · Copy and links · Publishing set\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acdee539-0e13-59d1-b25b-cf418733b6a3@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270111T140000Z
+SUMMARY:2086 · Steam · Who keeps the heat?
+DESCRIPTION:Publish a shelter screenshot pair. Explain eight seconds of war
+ mth and the cost of towing.\n\nCommunity · AN · Who keeps the heat? · 1
+ 6:9 · raw\n\nJourney E3 · Wishlist\nMeasure · Daily net adds
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fbf0d38f-b675-5f55-b723-1417f80ac8e8@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270111T160000Z
+SUMMARY:2086 · TikTok · The heater
+DESCRIPTION:You take the heat. Who gets left in the cold? Lead with the que
+ stion. Reply to the best take.\n\nBefore proceeding\nUse profile or relate
+ d video for approved link.\n\nCommunity · V6 · The heater · 9:16 · 18s
+ \n\nJourney E3 · Vote tow or leave\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:39469fbd-29f5-505e-93c3-da2f0ae94629@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270111T170000Z
+SUMMARY:2086 · Reels · The heater
+DESCRIPTION:You take the heat. Who gets left in the cold? Use a clean cover
+ . Share the poll in Stories.\n\nBefore proceeding\nUse profile or related 
+ video for approved link.\n\nCommunity · V6 · The heater · 9:16 · 18s\n
+ \nJourney E3 · Vote tow or leave\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:78e09e3b-9374-51f3-8029-09ce66c8c08f@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270111T180000Z
+SUMMARY:2086 · Shorts · The heater
+DESCRIPTION:You take the heat. Who gets left in the cold? Title with the de
+ cision. Attach the related video.\n\nBefore proceeding\nUse profile or rel
+ ated video for approved link.\n\nCommunity · V6 · The heater · 9:16 · 
+ 18s\n\nJourney E3 · Vote tow or leave\nMeasure · Viewed rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c461c6a-b586-5df5-8580-962bdce19246@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270112T130000Z
+SUMMARY:2086 · YouTube · Poll the three seats
+DESCRIPTION:Community poll with three unmarked seats. Pin the full river br
+ iefing after voting.\n\nCommunity · IR · The third commander · 16:9 · 
+ raw\n\nJourney E2 · Choose a bank\nMeasure · Poll votes
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3068d591-3b42-5ec0-9afa-e717f1e466f2@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270112T170000Z
+SUMMARY:2086 · Discord · Recruit a Road commander
+DESCRIPTION:Call for a commander to play Road on stream. Collect one order 
+ per seat.\n\nBefore proceeding\nIf no volunteers\, host all seats.\n\nComm
+ unity · LV · Three seats live · Stream · 30m\n\nJourney E3 · RSVP\nMe
+ asure · Sign-ups
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f98afc0b-cb5d-51b8-838a-1d4950b1b782@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270112T180000Z
+SUMMARY:2086 · Reels · The citadel
+DESCRIPTION:Three armies approach the citadel. Follow concept art with a wi
+ de gameplay still.\n\nCommunity · KV · Nine poster studies · 2:3 · con
+ cepts\n\nJourney A3 · Watch gameplay\nMeasure · Profile taps
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6f781f6c-13aa-50f8-b11e-f5d51100e582@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270113T110000Z
+SUMMARY:2086 · Creators · Brief confirmed guests
+DESCRIPTION:Give confirmed guests the schedule\, safe download and tracked 
+ store links. Respect their own verdict.\n\nBefore proceeding\nOpt-in conta
+ cts only. Replace gaps with owned stream.\n\nProducer · PK · Creator kit
+  · Download folder\n\nJourney E3 · Confirm stream\nMeasure · Confirmed 
+ slots
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0458c84a-a55c-5fb3-9958-dfd5c7ffbf54@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270113T140000Z
+SUMMARY:2086 · Reddit · Reply with the Egypt results
+DESCRIPTION:Reply in the existing DevPost with the real 75% and 100% result
+ s and the cost of the order.\n\nBefore proceeding\nOnly if the thread is o
+ pen. Otherwise reply on Discord.\n\nCommunity · EG · The missing half-se
+ cond · 16:9 · raw\n\nJourney E2 · Discuss outcomes\nMeasure · Substant
+ ive replies
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f2b366a-6bbe-5f4c-9e24-57b6bf2a478f@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270113T160000Z
+SUMMARY:2086 · TikTok · The seventh day
+DESCRIPTION:The bridge stopped his tanks. It let her fleet through. Lead wi
+ th the question. Reply to the best take.\n\nBefore proceeding\nUse profile
+  or related video for approved link.\n\nCommunity · V7 · The seventh day
+  · 9:16 · 30s\n\nJourney C2 · Choose a commander\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9e486fc-248d-57ea-90bb-6dc4d3e160bf@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270113T170000Z
+SUMMARY:2086 · Reels · The seventh day
+DESCRIPTION:The bridge stopped his tanks. It let her fleet through. Use a c
+ lean cover. Share the poll in Stories.\n\nBefore proceeding\nUse profile o
+ r related video for approved link.\n\nCommunity · V7 · The seventh day 
+ · 9:16 · 30s\n\nJourney C2 · Choose a commander\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a35a0fc-f56c-5356-b95d-f877b5f7931e@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270113T180000Z
+SUMMARY:2086 · Shorts · The seventh day
+DESCRIPTION:The bridge stopped his tanks. It let her fleet through. Title w
+ ith the decision. Attach the related video.\n\nBefore proceeding\nUse prof
+ ile or related video for approved link.\n\nCommunity · V7 · The seventh 
+ day · 9:16 · 30s\n\nJourney C2 · Choose a commander\nMeasure · Viewed 
+ rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ddeac1d-ceb3-589e-8b06-c6b34da6bcb4@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270114T140000Z
+SUMMARY:2086 · YouTube · Screen The Seventh Day
+DESCRIPTION:Screen The Seventh Day with captions. Pin the gameplay briefing
+  and a tracked store link.\n\nBefore proceeding\nUse the screening room if
+  upload rights are pending.\n\nCommunity · FI · Two films · Scope · ex
+ cerpts\n\nJourney C2 · Wishlist\nMeasure · Tracked adds
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca1c77c7-2e37-52c4-876d-4ce1e25419c9@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270114T180000Z
+SUMMARY:2086 · Discord · Share the stream link
+DESCRIPTION:Post guest list only with consent. Share one link to tomorrow
+ ’s live challenge.\n\nCommunity · LV · Three seats live · Stream · 3
+ 0m\n\nJourney E3 · Set a reminder\nMeasure · Reminders
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58807a1b-0f99-5c29-9683-0e861b090231@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270115T080000Z
+SUMMARY:2086 · Production · Review release readiness
+DESCRIPTION:Review approved price\, store and build\, release permissions\,
+  controller claims and install test.\n\nBefore proceeding\nNo date promise
+  without clearance. If blocked\, move date with Valve and hold release cop
+ y.\n\nProducer · RC · Steam candidate · Default build\n\nInternal · Si
+ gn-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:322cd804-097f-58be-b6bd-771f62e09eae@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270115T170000Z
+DTEND:20270115T173000Z
+SUMMARY:2086 · YouTube · Host Three seats live
+DESCRIPTION:Host three seats live. Ask viewers which bank to save. Show the
+  result before the store link.\n\nBefore proceeding\nIf live capture fails
+ \, premiere the river briefing.\n\nProducer · LV · Three seats live · S
+ tream · 30m\n\nJourney E3 · Wishlist\nMeasure · Peak viewers
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c4bdf910-59cb-5d0f-a343-33d6c2ddb866@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270115T180000Z
+SUMMARY:2086 · Discord · Collect the best decision
+DESCRIPTION:Collect the best unanticipated decision. Ask before using a cli
+ p.\n\nCommunity · LV · Three seats live · Stream · 30m\n\nJourney E3 
+ · Submit a timestamp\nMeasure · Cleared clips
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:315f8f05-27a9-50e3-ba98-088c608ca0f6@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270116T140000Z
+SUMMARY:2086 · Steam · Answer release questions
+DESCRIPTION:Answer release questions with tested specifications\, modes and
+  support route.\n\nBefore proceeding\nUse evergreen controls if launch tim
+ ing is unconfirmed.\n\nCommunity · GP · Gameplay trailer · 16:9 · 45s\
+ n\nJourney C2 · Wishlist\nMeasure · Net adds
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e5e6e2a-5ffb-5ee8-96ce-d605a9f306a2@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270116T160000Z
+SUMMARY:2086 · TikTok · Two seconds of cover
+DESCRIPTION:Reply to the best tactical question using the two seconds of co
+ ver.\n\nCommunity · V4 · Two seconds · 9:16 · 24s\n\nJourney E2 · Pla
+ y the drill\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d7f698d8-05ad-5407-87c0-87db77ab2749@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270116T170000Z
+SUMMARY:2086 · Reels · Bridge art and trailer
+DESCRIPTION:Pair bridge art with the real gameplay trailer. Explain the cho
+ ice in one sentence.\n\nCommunity · KV · Nine poster studies · 2:3 · c
+ oncepts\n\nJourney C2 · Wishlist\nMeasure · Profile taps
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d0f8762-142c-58b5-ac18-7137648173f4@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270116T180000Z
+SUMMARY:2086 · Shorts · Replay the revealed order
+DESCRIPTION:Replay the revealed order with the strongest tested first frame
+ . Link the breakdown.\n\nCommunity · V4 · Two seconds · 9:16 · 24s\n\n
+ Journey E2 · Watch RE\nMeasure · Related views
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d08bb99c-e9eb-5e17-b9d3-17b030123bc7@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270117T140000Z
+SUMMARY:2086 · Discord · Confirm timing or run poll
+DESCRIPTION:Post the bridge poster\, support link and confirmed local time.
+  Pin the store destination.\n\nBefore proceeding\nIf not cleared\, run an 
+ undated poll instead.\n\nCommunity · KV · Nine poster studies · 2:3 · 
+ concepts\n\nJourney C2 · Set a reminder\nMeasure · Reactions
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f0b8b5d6-dc9b-5042-ab1a-c87e5d5ec294@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270117T160000Z
+SUMMARY:2086 · TikTok · Orders at dawn · Wishlist
+DESCRIPTION:Three commands to try first. Run the wishlist ending only. Lead
+  with the question. Reply to the best take.\n\nBefore proceeding\nUse prof
+ ile or related video for approved link.\n\nCommunity · V8 · Orders at da
+ wn · 9:16 · 15s\n\nJourney C2 · Wishlist on Steam\nMeasure · Completio
+ n
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0fb4ffc6-32bc-5988-a1bf-06c9567599b6@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270117T170000Z
+SUMMARY:2086 · Reels · Orders at dawn · Wishlist
+DESCRIPTION:Three commands to try first. Run the wishlist ending only. Use 
+ a clean cover. Share the poll in Stories.\n\nBefore proceeding\nUse profil
+ e or related video for approved link.\n\nCommunity · V8 · Orders at dawn
+  · 9:16 · 15s\n\nJourney C2 · Wishlist on Steam\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1364b90e-49a2-5013-826f-ae1b73867523@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270117T180000Z
+SUMMARY:2086 · Shorts · Orders at dawn · Wishlist
+DESCRIPTION:Three commands to try first. Run the wishlist ending only. Titl
+ e with the decision. Attach the related video.\n\nBefore proceeding\nUse p
+ rofile or related video for approved link.\n\nCommunity · V8 · Orders at
+  dawn · 9:16 · 15s\n\nJourney C2 · Wishlist on Steam\nMeasure · Viewed
+  rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cff0ef6-645a-5c0d-8631-a62638c1ca7b@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T160000Z
+SUMMARY:2086 · Production · Verify build and checkout
+DESCRIPTION:Test a fresh install\, price\, regions\, first match and rollba
+ ck. Assemble release owner and support.\n\nBefore proceeding\nBlock the li
+ ve switch for failed checkout\, boot or missing permissions.\n\nEngineer 
+ · RC · Steam candidate · Default build\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3a038242-ddef-5418-8e23-7fdb1e9ecd22@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T180000Z
+SUMMARY:2086 · Steam · Release if cleared
+DESCRIPTION:Release manually in Steamworks. Check the public buy button\, l
+ isted price\, clean install and first playable battle.\n\nBefore proceedin
+ g\nConfirm every eligibility condition. Hold all downstream posts on failu
+ re.\n\nProducer · RC · Steam candidate · Default build\n\nJourney C3 ·
+  Verify live\nMeasure · Successful launch
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1039624b-5e46-5fd7-a3b7-9ec3199d4879@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T181500Z
+SUMMARY:2086 · Steam · Post launch news
+DESCRIPTION:Post the launch news with gameplay first. Pin support and known
+  issues.\n\nBefore proceeding\nAfter public purchase and install checks on
+ ly.\n\nCommunity · GP · Gameplay trailer · 16:9 · 45s\n\nJourney C3 ·
+  Buy on Steam\nMeasure · Paid units
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d5a5e9f-f2b7-5de8-8a2b-43b231a9ff8e@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T182000Z
+SUMMARY:2086 · YouTube · Premiere launch trailer
+DESCRIPTION:Premiere the gameplay launch cut with live purchase link. Switc
+ h all pinned destinations.\n\nBefore proceeding\nOnly after live check. Us
+ e the launch end card.\n\nCommunity · GP · Gameplay trailer · 16:9 · 4
+ 5s\n\nJourney C3 · Buy on Steam\nMeasure · Tracked sales
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:95e0a254-331c-5bb4-9e90-f679e097b8f6@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T182500Z
+SUMMARY:2086 · Creators · Confirm availability
+DESCRIPTION:Confirm go-live to opted-in guests. Collect coverage URLs witho
+ ut requesting a positive review.\n\nBefore proceeding\nWait for purchase a
+ nd install checks.\n\nProducer · PK · Creator kit · Download folder\n\n
+ Journey C3 · Share store link\nMeasure · Coverage live
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:53b286bd-ab32-54ee-bea6-832ffd676f64@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T183000Z
+SUMMARY:2086 · TikTok · Orders at dawn · Out now
+DESCRIPTION:Take command. Switch to the available-now ending. Lead with the
+  question. Reply to the best take.\n\nBefore proceeding\nAfter public purc
+ hase and install checks only. Use the tested profile or related-video link
+ .\n\nCommunity · V8 · Orders at dawn · 9:16 · 15s\n\nJourney C3 · Buy
+  on Steam\nMeasure · Completion
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e655f058-a3ca-5aaa-8d64-43542e2b84f1@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T184000Z
+SUMMARY:2086 · Reels · Orders at dawn · Out now
+DESCRIPTION:Take command. Switch to the available-now ending. Use a clean c
+ over. Share the poll in Stories.\n\nBefore proceeding\nAfter public purcha
+ se and install checks only. Use the tested profile or related-video link.\
+ n\nCommunity · V8 · Orders at dawn · 9:16 · 15s\n\nJourney C3 · Buy o
+ n Steam\nMeasure · Shares
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e14860e1-c34e-5c95-afae-021c199583f7@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T185000Z
+SUMMARY:2086 · Shorts · Orders at dawn · Out now
+DESCRIPTION:Take command. Switch to the available-now ending. Title with th
+ e decision. Attach the related video.\n\nBefore proceeding\nAfter public p
+ urchase and install checks only. Use the tested profile or related-video l
+ ink.\n\nCommunity · V8 · Orders at dawn · 9:16 · 15s\n\nJourney C3 · 
+ Buy on Steam\nMeasure · Viewed rate
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:995b8294-d432-5a5d-8dc7-1b4e379d1713@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270118T190000Z
+SUMMARY:2086 · Discord · Pin store and support links
+DESCRIPTION:Pin C3\, Steam link\, support and the route to the first Egypt 
+ exercise.\n\nBefore proceeding\nPublish after live check only.\n\nCommunit
+ y · KV · Nine poster studies · 2:3 · concepts\n\nJourney C3 · Play th
+ e first order\nMeasure · Issues resolved
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2681b731-5a98-5ee9-91e3-487a6e45cdcf@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270119T080000Z
+SUMMARY:2086 · Discord · Triage support requests
+DESCRIPTION:Sort boot\, purchase and first-order questions. Pin one verifie
+ d workaround and the next update time.\n\nCommunity · TX · Copy and link
+ s · Publishing set\n\nJourney C3 · Report an issue\nMeasure · Unresolve
+ d blockers
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:df039641-1935-56e2-87ba-e8e208bf50a1@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270119T180000Z
+SUMMARY:2086 · Steam · Check 24h sales and fixes
+DESCRIPTION:Read 24-hour paid units. Update known issues with tested fixes 
+ only. Link to the first drill.\n\nEngineer · TX · Copy and links · Publ
+ ishing set\n\nJourney C3 · Play the drill\nMeasure · 24h paid units
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:124b2c2a-202e-5d36-b60a-44a0b6902437@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270119T181500Z
+SUMMARY:2086 · Shorts · Challenge players to beat 75%
+DESCRIPTION:Challenge new players to beat 75%. Point to War room and invite
+  results.\n\nCommunity · V1 · Zola’s order · 9:16 · 20s\n\nJourney E
+ 1 · Show a result\nMeasure · Responses
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1a2aa62f-cd12-556e-a430-066a1ba7b70a@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270120T160000Z
+SUMMARY:2086 · YouTube · Annotate a community replay
+DESCRIPTION:Publish an annotated community reply or the engineer’s origin
+ al comparison if consent is pending.\n\nBefore proceeding\nUse consenting 
+ footage only.\n\nEngineer · RE · One changed order · 16:9 · 90s\n\nJou
+ rney E2 · Play on Steam\nMeasure · Tracked sales
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e3577216-a81d-5482-9a4f-58c222985474@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270120T180000Z
+SUMMARY:2086 · Discord · Check 48h sales and replay Road
+DESCRIPTION:Check 48-hour units. Run a Road rematch and collect the next qu
+ estion for the team.\n\nCommunity · IR · The third commander · 16:9 · 
+ raw\n\nJourney E3 · Join the rematch\nMeasure · 48h paid units
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:63cb2b07-a2a8-5edd-9dbe-316982853faa@2086.invalid
+DTSTAMP:20261219T105018Z
+DTSTART:20270121T180000Z
+SUMMARY:2086 · Production · Close the 72h sales report
+DESCRIPTION:Close the 72-hour report at actual release plus 72h. Compare pa
+ id units with 320. Choose one winning series and one fix.\n\nBefore procee
+ ding\nUse Steam sales as total. Reconcile attributed traffic separately fo
+ ur days after each visit.\n\nProducer · TX · Copy and links · Publishin
+ g set\n\nInternal · Sign-off
+STATUS:TENTATIVE
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

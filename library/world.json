@@ -1,0 +1,4041 @@
+{
+  "@context": {
+    "@vocab": "urn:2086:model:",
+    "m": "urn:2086:model:",
+    "w": "urn:2086:world:",
+    "owl": "http://www.w3.org/2002/07/owl#",
+    "rdfs": "http://www.w3.org/2000/01/rdf-schema#",
+    "rdf": "http://www.w3.org/1999/02/22-rdf-syntax-ns#",
+    "prov": "http://www.w3.org/ns/prov#",
+    "xsd": "http://www.w3.org/2001/XMLSchema#",
+    "label": "rdfs:label",
+    "note": "rdfs:comment"
+  },
+  "@graph": [
+    {
+      "@id": "urn:2086:ontology:02",
+      "@type": "owl:Ontology",
+      "label": "2086",
+      "note": "World edition. Page numbers refer to the 47-page publication. A status describes its own entry. A recorded statement need not be true. Game results hold only in the named history. New fiction is proposed, including all relationships of the two Lilas. No cause of the Event has been established.",
+      "owl:versionInfo": "02",
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/library/2086.pdf"
+    },
+    {
+      "@id": "m:Status",
+      "@type": "owl:Class",
+      "label": "Status",
+      "note": "Editorial status applying to one entry. A link to evidence does not confer its status on an interpretation."
+    },
+    {
+      "@id": "m:Source",
+      "@type": "owl:Class",
+      "label": "Source",
+      "note": "A work that can be consulted."
+    },
+    {
+      "@id": "m:Book",
+      "@type": "owl:Class",
+      "label": "Book",
+      "note": "One instalment. Its placement does not date every event it recounts."
+    },
+    {
+      "@id": "m:Person",
+      "@type": "owl:Class",
+      "label": "Person",
+      "note": "An individual or a named witness. A name is insufficient to establish continuity."
+    },
+    {
+      "@id": "m:Role",
+      "@type": "owl:Class",
+      "label": "Role",
+      "note": "An office, occupation or commission that a person can hold."
+    },
+    {
+      "@id": "m:Faction",
+      "@type": "owl:Class",
+      "label": "Faction",
+      "note": "A command able to commission people, issue orders and operate equipment."
+    },
+    {
+      "@id": "m:Place",
+      "@type": "owl:Class",
+      "label": "Place",
+      "note": "A location of observation or action."
+    },
+    {
+      "@id": "m:Route",
+      "@type": "owl:Class",
+      "label": "Route",
+      "note": "A path whose availability depends on the traveller and the state of the world."
+    },
+    {
+      "@id": "m:Object",
+      "@type": "owl:Class",
+      "label": "Object",
+      "note": "A material object. Similar appearance is insufficient for identity."
+    },
+    {
+      "@id": "m:Occurrence",
+      "@type": "owl:Class",
+      "label": "Occurrence",
+      "note": "A change or observation in a history, which may have several accounts.",
+      "owl:disjointWith": [
+        {
+          "@id": "m:Claim"
+        }
+      ]
+    },
+    {
+      "@id": "m:Record",
+      "@type": "owl:Class",
+      "label": "Record",
+      "note": "A trace or account preserved by a medium or witness.",
+      "owl:disjointWith": [
+        {
+          "@id": "m:Claim"
+        },
+        {
+          "@id": "m:Occurrence"
+        }
+      ]
+    },
+    {
+      "@id": "m:Claim",
+      "@type": "owl:Class",
+      "label": "Claim",
+      "note": "A proposition about the world. The archive may retain incompatible claims."
+    },
+    {
+      "@id": "m:History",
+      "@type": "owl:Class",
+      "label": "History",
+      "note": "A branch of a replay, with an explicit point of departure."
+    },
+    {
+      "@id": "m:Rule",
+      "@type": "owl:Class",
+      "label": "Rule",
+      "note": "Conditions under which an action is possible."
+    },
+    {
+      "@id": "m:Circuit",
+      "@type": "owl:Class",
+      "label": "Circuit",
+      "note": "Closed evidential chain in the journal. Each witness supplies one position."
+    },
+    {
+      "@id": "m:Unit",
+      "@type": "owl:Class",
+      "label": "Unit",
+      "note": "One embodiment recognised by the simulation. A copied commission can survive a unit.",
+      "owl:disjointWith": [
+        {
+          "@id": "m:Role"
+        }
+      ]
+    },
+    {
+      "@id": "m:Choice",
+      "@type": "owl:Class",
+      "label": "Choice",
+      "note": "A possible action in a proposed encounter."
+    },
+    {
+      "@id": "m:Witness",
+      "@type": "owl:Class",
+      "label": "Witness",
+      "note": "Person who can supply an observation.",
+      "rdfs:subClassOf": {
+        "@id": "m:Person"
+      }
+    },
+    {
+      "@id": "m:Order",
+      "@type": "owl:Class",
+      "label": "Order",
+      "note": "Instruction issued to a recipient.",
+      "rdfs:subClassOf": {
+        "@id": "m:Occurrence"
+      }
+    },
+    {
+      "@id": "m:Authority",
+      "@type": "owl:Class",
+      "label": "Authority",
+      "note": "A licence or right to decide.",
+      "rdfs:subClassOf": {
+        "@id": "m:Rule"
+      }
+    },
+    {
+      "@id": "m:Technology",
+      "@type": "owl:Class",
+      "label": "Technology",
+      "note": "A conditional ability acquired through research.",
+      "rdfs:subClassOf": {
+        "@id": "m:Rule"
+      }
+    },
+    {
+      "@id": "m:Hypothesis",
+      "@type": "owl:Class",
+      "label": "Hypothesis",
+      "note": "Reading with a possible test and no settled truth value.",
+      "rdfs:subClassOf": {
+        "@id": "m:Claim"
+      }
+    },
+    {
+      "@id": "m:ReplayResult",
+      "@type": "owl:Class",
+      "label": "Replay Result",
+      "note": "One unit’s terminal state on one branch.",
+      "rdfs:subClassOf": {
+        "@id": "m:Record"
+      }
+    },
+    {
+      "@id": "m:status",
+      "@type": "owl:ObjectProperty",
+      "label": "status",
+      "note": "How to treat this entry.",
+      "rdfs:range": {
+        "@id": "m:Status"
+      }
+    },
+    {
+      "@id": "m:ofFaction",
+      "@type": "owl:ObjectProperty",
+      "label": "of Faction",
+      "note": "Affiliated with.",
+      "rdfs:range": {
+        "@id": "m:Faction"
+      }
+    },
+    {
+      "@id": "m:holdsRole",
+      "@type": "owl:ObjectProperty",
+      "label": "holds Role",
+      "note": "Has this role during the referenced account.",
+      "rdfs:range": {
+        "@id": "m:Role"
+      },
+      "rdfs:domain": {
+        "@id": "m:Person"
+      }
+    },
+    {
+      "@id": "m:narratedBy",
+      "@type": "owl:ObjectProperty",
+      "label": "narrated By",
+      "note": "Account given by this person.",
+      "rdfs:range": {
+        "@id": "m:Person"
+      }
+    },
+    {
+      "@id": "m:issuedBy",
+      "@type": "owl:ObjectProperty",
+      "label": "issued By",
+      "note": "Who gives the order.",
+      "rdfs:domain": {
+        "@id": "m:Order"
+      }
+    },
+    {
+      "@id": "m:addressedTo",
+      "@type": "owl:ObjectProperty",
+      "label": "addressed To",
+      "note": "Who receives the order.",
+      "rdfs:domain": {
+        "@id": "m:Order"
+      }
+    },
+    {
+      "@id": "m:documentedIn",
+      "@type": "owl:ObjectProperty",
+      "label": "documented In",
+      "note": "One of the sources for this entry.",
+      "rdfs:range": {
+        "@id": "m:Source"
+      }
+    },
+    {
+      "@id": "m:atPlace",
+      "@type": "owl:ObjectProperty",
+      "label": "at Place",
+      "note": "The place of the referenced event or encounter.",
+      "rdfs:range": {
+        "@id": "m:Place"
+      }
+    },
+    {
+      "@id": "m:records",
+      "@type": "owl:ObjectProperty",
+      "label": "records",
+      "note": "The event of which this is a trace.",
+      "rdfs:range": {
+        "@id": "m:Occurrence"
+      },
+      "rdfs:domain": {
+        "@id": "m:Record"
+      }
+    },
+    {
+      "@id": "m:evidence",
+      "@type": "owl:ObjectProperty",
+      "label": "evidence",
+      "note": "A trace supporting an assertion.",
+      "rdfs:range": {
+        "@id": "m:Record"
+      },
+      "rdfs:domain": {
+        "@id": "m:Claim"
+      }
+    },
+    {
+      "@id": "m:about",
+      "@type": "owl:ObjectProperty",
+      "label": "about",
+      "note": "Subject of this entry."
+    },
+    {
+      "@id": "m:changedBy",
+      "@type": "owl:ObjectProperty",
+      "label": "changed By",
+      "note": "State changes with this action.",
+      "rdfs:range": {
+        "@id": "m:Occurrence"
+      }
+    },
+    {
+      "@id": "m:permits",
+      "@type": "owl:ObjectProperty",
+      "label": "permits",
+      "note": "Authorises this actor.",
+      "rdfs:domain": {
+        "@id": "m:Authority"
+      }
+    },
+    {
+      "@id": "m:appliesTo",
+      "@type": "owl:ObjectProperty",
+      "label": "applies To",
+      "note": "Affected actor, object or class of machine."
+    },
+    {
+      "@id": "m:carriedBy",
+      "@type": "owl:ObjectProperty",
+      "label": "carried By",
+      "note": "Medium holding the record.",
+      "rdfs:range": {
+        "@id": "m:Object"
+      },
+      "rdfs:domain": {
+        "@id": "m:Record"
+      }
+    },
+    {
+      "@id": "m:respondsTo",
+      "@type": "owl:ObjectProperty",
+      "label": "responds To",
+      "note": "Earlier claim, request or instruction."
+    },
+    {
+      "@id": "m:heldBy",
+      "@type": "owl:ObjectProperty",
+      "label": "held By",
+      "note": "Custodian during this account."
+    },
+    {
+      "@id": "m:nextWitness",
+      "@type": "owl:ObjectProperty",
+      "label": "next Witness",
+      "note": "Direction in which to verify the clue. Independent of the order in which findings were collected.",
+      "rdfs:range": {
+        "@id": "m:Witness"
+      },
+      "rdfs:domain": {
+        "@id": "m:Witness"
+      }
+    },
+    {
+      "@id": "m:circuit",
+      "@type": "owl:ObjectProperty",
+      "label": "circuit",
+      "note": "Group to which this witness belongs.",
+      "rdfs:range": {
+        "@id": "m:Circuit"
+      },
+      "rdfs:domain": {
+        "@id": "m:Witness"
+      }
+    },
+    {
+      "@id": "m:checkedBy",
+      "@type": "owl:ObjectProperty",
+      "label": "checked By",
+      "note": "Person whose evidence can test this observation.",
+      "rdfs:range": {
+        "@id": "m:Witness"
+      }
+    },
+    {
+      "@id": "m:inHistory",
+      "@type": "owl:ObjectProperty",
+      "label": "in History",
+      "note": "Scope of validity.",
+      "rdfs:range": {
+        "@id": "m:History"
+      }
+    },
+    {
+      "@id": "m:branchesFrom",
+      "@type": "owl:ObjectProperty",
+      "label": "branches From",
+      "note": "Shared situation just before the decision.",
+      "rdfs:range": {
+        "@id": "m:Occurrence"
+      },
+      "rdfs:domain": {
+        "@id": "m:History"
+      }
+    },
+    {
+      "@id": "m:nextBook",
+      "@type": "owl:ObjectProperty",
+      "label": "next Book",
+      "note": "Narrative order alone.",
+      "rdfs:range": {
+        "@id": "m:Book"
+      },
+      "rdfs:domain": {
+        "@id": "m:Book"
+      }
+    },
+    {
+      "@id": "m:dependsOn",
+      "@type": "owl:ObjectProperty",
+      "label": "depends On",
+      "note": "Required antecedent."
+    },
+    {
+      "@id": "m:inheritsRole",
+      "@type": "owl:ObjectProperty",
+      "label": "inherits Role",
+      "note": "Office held by this unit. Physical identity is unresolved.",
+      "rdfs:range": {
+        "@id": "m:Role"
+      },
+      "rdfs:domain": {
+        "@id": "m:Unit"
+      }
+    },
+    {
+      "@id": "m:successorOf",
+      "@type": "owl:ObjectProperty",
+      "label": "successor Of",
+      "note": "New unit identified by a new number and the same service history.",
+      "rdfs:range": {
+        "@id": "m:Unit"
+      },
+      "rdfs:domain": {
+        "@id": "m:Unit"
+      }
+    },
+    {
+      "@id": "m:features",
+      "@type": "owl:ObjectProperty",
+      "label": "features",
+      "note": "Motif or event presented in the book.",
+      "rdfs:domain": {
+        "@id": "m:Book"
+      }
+    },
+    {
+      "@id": "m:precedes",
+      "@type": "owl:ObjectProperty",
+      "label": "precedes",
+      "note": "Relative order within this account.",
+      "rdfs:range": {
+        "@id": "m:Occurrence"
+      },
+      "rdfs:domain": {
+        "@id": "m:Occurrence"
+      }
+    },
+    {
+      "@id": "m:instanceOfRule",
+      "@type": "owl:ObjectProperty",
+      "label": "instance Of Rule",
+      "note": "Mechanic illustrated by this case.",
+      "rdfs:range": {
+        "@id": "m:Rule"
+      }
+    },
+    {
+      "@id": "m:contrastWith",
+      "@type": "owl:ObjectProperty",
+      "label": "contrast With",
+      "note": "Compare two references without inferring identity."
+    },
+    {
+      "@id": "m:page",
+      "@type": "owl:DatatypeProperty",
+      "label": "page",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:year",
+      "@type": "owl:DatatypeProperty",
+      "label": "year",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:theatreIndex",
+      "@type": "owl:DatatypeProperty",
+      "label": "theatreIndex",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:healthAtEnd",
+      "@type": "owl:DatatypeProperty",
+      "label": "healthAtEnd",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:lastSeenTick",
+      "@type": "owl:DatatypeProperty",
+      "label": "lastSeenTick",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:lossTick",
+      "@type": "owl:DatatypeProperty",
+      "label": "lossTick",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:percentage",
+      "@type": "owl:DatatypeProperty",
+      "label": "percentage",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:firstTick",
+      "@type": "owl:DatatypeProperty",
+      "label": "firstTick",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:finalTick",
+      "@type": "owl:DatatypeProperty",
+      "label": "finalTick",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:delaySeconds",
+      "@type": "owl:DatatypeProperty",
+      "label": "delaySeconds",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:clockSeconds",
+      "@type": "owl:DatatypeProperty",
+      "label": "clockSeconds",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:ordinal",
+      "@type": "owl:DatatypeProperty",
+      "label": "ordinal",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:durationSeconds",
+      "@type": "owl:DatatypeProperty",
+      "label": "durationSeconds",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:epoch",
+      "@type": "owl:DatatypeProperty",
+      "label": "epoch",
+      "rdfs:range": {
+        "@id": "xsd:integer"
+      }
+    },
+    {
+      "@id": "m:url",
+      "@type": "owl:DatatypeProperty",
+      "label": "url",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:condition",
+      "@type": "owl:DatatypeProperty",
+      "label": "condition",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:observation",
+      "@type": "owl:DatatypeProperty",
+      "label": "observation",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:bookWindow",
+      "@type": "owl:DatatypeProperty",
+      "label": "bookWindow",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:occurred",
+      "@type": "owl:DatatypeProperty",
+      "label": "occurred",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:recorded",
+      "@type": "owl:DatatypeProperty",
+      "label": "recorded",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:told",
+      "@type": "owl:DatatypeProperty",
+      "label": "told",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:test",
+      "@type": "owl:DatatypeProperty",
+      "label": "test",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:stateBefore",
+      "@type": "owl:DatatypeProperty",
+      "label": "stateBefore",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:stateAfter",
+      "@type": "owl:DatatypeProperty",
+      "label": "stateAfter",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:wording",
+      "@type": "owl:DatatypeProperty",
+      "label": "wording",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:task",
+      "@type": "owl:DatatypeProperty",
+      "label": "task",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:findingKey",
+      "@type": "owl:DatatypeProperty",
+      "label": "findingKey",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:siteTitle",
+      "@type": "owl:DatatypeProperty",
+      "label": "siteTitle",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:pathName",
+      "@type": "owl:DatatypeProperty",
+      "label": "pathName",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:result",
+      "@type": "owl:DatatypeProperty",
+      "label": "result",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:clock",
+      "@type": "owl:DatatypeProperty",
+      "label": "clock",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:certainty",
+      "@type": "owl:DatatypeProperty",
+      "label": "certainty",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "m:month",
+      "@type": "owl:DatatypeProperty",
+      "label": "month",
+      "rdfs:range": {
+        "@id": "xsd:string"
+      }
+    },
+    {
+      "@id": "w:film",
+      "@type": "m:Status",
+      "label": "Film record",
+      "note": "The film presents this. A narrator can be mistaken."
+    },
+    {
+      "@id": "w:field",
+      "@type": "m:Status",
+      "label": "Game record",
+      "note": "Available in a defined game mode or replay branch."
+    },
+    {
+      "@id": "w:reading",
+      "@type": "m:Status",
+      "label": "Interpretation",
+      "note": "An inference or an unresolved hypothesis."
+    },
+    {
+      "@id": "w:proposal",
+      "@type": "m:Status",
+      "label": "New fiction",
+      "note": "Development proposal. No assertion that this already occurs in the game."
+    },
+    {
+      "@id": "w:title",
+      "@type": "m:Status",
+      "label": "Author brief",
+      "note": "Revised title or key reference from the creator."
+    },
+    {
+      "@id": "w:placement",
+      "@type": "m:Status",
+      "label": "Editorial chronology",
+      "note": "Suggested temporal placement for the book or episode."
+    },
+    {
+      "@id": "w:reference",
+      "@type": "m:Status",
+      "label": "Source",
+      "note": "Reference, classification or bibliographic entry."
+    },
+    {
+      "@id": "w:film0",
+      "@type": "m:Source",
+      "label": "The Wars Before Us",
+      "status": {
+        "@id": "w:reference"
+      },
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/wars-before-us/",
+      "page": 11
+    },
+    {
+      "@id": "w:film1",
+      "@type": "m:Source",
+      "label": "The Seventh Day",
+      "status": {
+        "@id": "w:reference"
+      },
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/seventh-day/",
+      "page": 14
+    },
+    {
+      "@id": "w:film2",
+      "@type": "m:Source",
+      "label": "The Twelfth Egg",
+      "status": {
+        "@id": "w:reference"
+      },
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/the-twelfth-egg/",
+      "page": 9
+    },
+    {
+      "@id": "w:film3",
+      "@type": "m:Source",
+      "label": "Six Seconds",
+      "status": {
+        "@id": "w:reference"
+      },
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/six-seconds/",
+      "page": 19
+    },
+    {
+      "@id": "w:film4",
+      "@type": "m:Source",
+      "label": "Talk Me In",
+      "status": {
+        "@id": "w:reference"
+      },
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/talk-me-in/",
+      "page": 7
+    },
+    {
+      "@id": "w:film5",
+      "@type": "m:Source",
+      "label": "Terms of Surrender",
+      "status": {
+        "@id": "w:reference"
+      },
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/terms-of-surrender/",
+      "page": 8
+    },
+    {
+      "@id": "w:game",
+      "@type": "m:Source",
+      "label": "2086 / Game 6.1",
+      "status": {
+        "@id": "w:reference"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/",
+      "page": 47
+    },
+    {
+      "@id": "w:map",
+      "@type": "m:Source",
+      "label": "2086 / R&D roadmap 5.7",
+      "status": {
+        "@id": "w:reference"
+      },
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/roadmap/",
+      "page": 47
+    },
+    {
+      "@id": "w:book1",
+      "@type": "m:Book",
+      "label": "2086: The War We Remembered",
+      "status": {
+        "@id": "w:title"
+      },
+      "ordinal": 1,
+      "features": [
+        {
+          "@id": "w:bridgeDown"
+        },
+        {
+          "@id": "w:roadStart"
+        },
+        {
+          "@id": "w:signature"
+        },
+        {
+          "@id": "w:Lila"
+        }
+      ],
+      "nextBook": {
+        "@id": "w:book2"
+      },
+      "page": 5
+    },
+    {
+      "@id": "w:date1",
+      "@type": "m:Claim",
+      "label": "Working chronology of Book 1",
+      "status": {
+        "@id": "w:placement"
+      },
+      "about": {
+        "@id": "w:book1"
+      },
+      "bookWindow": "2084–85",
+      "page": 5
+    },
+    {
+      "@id": "w:book2",
+      "@type": "m:Book",
+      "label": "2086: Those Who Came Before",
+      "status": {
+        "@id": "w:title"
+      },
+      "ordinal": 2,
+      "features": [
+        {
+          "@id": "w:builders"
+        },
+        {
+          "@id": "w:forecast"
+        },
+        {
+          "@id": "w:eastbank"
+        },
+        {
+          "@id": "w:lamps"
+        },
+        {
+          "@id": "w:reunion"
+        },
+        {
+          "@id": "w:hearing"
+        },
+        {
+          "@id": "w:LilaRoad"
+        },
+        {
+          "@id": "w:priority"
+        }
+      ],
+      "nextBook": {
+        "@id": "w:book3"
+      },
+      "page": 18
+    },
+    {
+      "@id": "w:date2",
+      "@type": "m:Claim",
+      "label": "Working chronology of Book 2",
+      "status": {
+        "@id": "w:placement"
+      },
+      "about": {
+        "@id": "w:book2"
+      },
+      "bookWindow": "2086",
+      "page": 18
+    },
+    {
+      "@id": "w:book3",
+      "@type": "m:Book",
+      "label": "2086: The Hidden God",
+      "status": {
+        "@id": "w:title"
+      },
+      "ordinal": 3,
+      "features": [
+        {
+          "@id": "w:event"
+        },
+        {
+          "@id": "w:market"
+        },
+        {
+          "@id": "w:theology"
+        },
+        {
+          "@id": "w:census"
+        },
+        {
+          "@id": "w:secondSiege"
+        },
+        {
+          "@id": "w:passage"
+        },
+        {
+          "@id": "w:stay"
+        },
+        {
+          "@id": "w:meal"
+        }
+      ],
+      "page": 32
+    },
+    {
+      "@id": "w:date3",
+      "@type": "m:Claim",
+      "label": "Working chronology of Book 3",
+      "status": {
+        "@id": "w:placement"
+      },
+      "about": {
+        "@id": "w:book3"
+      },
+      "bookWindow": "2087",
+      "page": 32
+    },
+    {
+      "@id": "w:event",
+      "@type": "m:Occurrence",
+      "label": "The Event",
+      "status": {
+        "@id": "w:title"
+      },
+      "year": 2087,
+      "note": "2087 was the year of the Event. Its cause and precise relation to the battle remain open.",
+      "page": 33
+    },
+    {
+      "@id": "w:ke",
+      "@type": "m:Faction",
+      "label": "Kestrel",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "page": 7
+    },
+    {
+      "@id": "w:keCommand",
+      "@type": "m:Role",
+      "label": "The Admiral",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "page": 7
+    },
+    {
+      "@id": "w:keLeader",
+      "@type": "m:Witness",
+      "label": "The daughter",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film4"
+      },
+      "ofFaction": {
+        "@id": "w:ke"
+      },
+      "holdsRole": {
+        "@id": "w:keCommand"
+      },
+      "page": 7
+    },
+    {
+      "@id": "w:keAim",
+      "@type": "m:Claim",
+      "label": "A sky no one can close",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "about": {
+        "@id": "w:ke"
+      },
+      "narratedBy": {
+        "@id": "w:heLeader"
+      }
+    },
+    {
+      "@id": "w:keOffice",
+      "@type": "m:Role",
+      "label": "Kestrel field commission",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:Iltani",
+      "@type": "m:Person",
+      "label": "Iltani",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "ofFaction": {
+        "@id": "w:ke"
+      },
+      "holdsRole": {
+        "@id": "w:keOffice"
+      },
+      "contrastWith": {
+        "@id": "w:keLeader"
+      },
+      "page": 16
+    },
+    {
+      "@id": "w:fo",
+      "@type": "m:Faction",
+      "label": "The Foundry",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "page": 9
+    },
+    {
+      "@id": "w:foCommand",
+      "@type": "m:Role",
+      "label": "The Conciliator",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "page": 9
+    },
+    {
+      "@id": "w:foLeader",
+      "@type": "m:Witness",
+      "label": "The apprentice",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film2"
+      },
+      "ofFaction": {
+        "@id": "w:fo"
+      },
+      "holdsRole": {
+        "@id": "w:foCommand"
+      },
+      "page": 9
+    },
+    {
+      "@id": "w:foAim",
+      "@type": "m:Claim",
+      "label": "Fire that needs no feeding",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "about": {
+        "@id": "w:fo"
+      },
+      "narratedBy": {
+        "@id": "w:heLeader"
+      },
+      "page": 10
+    },
+    {
+      "@id": "w:foOffice",
+      "@type": "m:Role",
+      "label": "The Foundry field commission",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:Naram",
+      "@type": "m:Person",
+      "label": "Naram",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "ofFaction": {
+        "@id": "w:fo"
+      },
+      "holdsRole": {
+        "@id": "w:foOffice"
+      },
+      "contrastWith": {
+        "@id": "w:foLeader"
+      },
+      "page": 28
+    },
+    {
+      "@id": "w:he",
+      "@type": "m:Faction",
+      "label": "Helix",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "page": 11
+    },
+    {
+      "@id": "w:heCommand",
+      "@type": "m:Role",
+      "label": "Helix commander",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "page": 11
+    },
+    {
+      "@id": "w:heLeader",
+      "@type": "m:Witness",
+      "label": "The sister",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "ofFaction": {
+        "@id": "w:he"
+      },
+      "holdsRole": {
+        "@id": "w:heCommand"
+      },
+      "page": 11
+    },
+    {
+      "@id": "w:heAim",
+      "@type": "m:Claim",
+      "label": "The dead",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "about": {
+        "@id": "w:he"
+      },
+      "narratedBy": {
+        "@id": "w:heLeader"
+      },
+      "page": 11
+    },
+    {
+      "@id": "w:heOffice",
+      "@type": "m:Role",
+      "label": "Helix field commission",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:Aya",
+      "@type": "m:Person",
+      "label": "Aya",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "ofFaction": {
+        "@id": "w:he"
+      },
+      "holdsRole": {
+        "@id": "w:heOffice"
+      },
+      "contrastWith": {
+        "@id": "w:heLeader"
+      }
+    },
+    {
+      "@id": "w:brother",
+      "@type": "m:Person",
+      "label": "The brother",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "page": 11
+    },
+    {
+      "@id": "w:brotherCoat",
+      "@type": "m:Object",
+      "label": "The coat sent back",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "heldBy": {
+        "@id": "w:heLeader"
+      },
+      "about": {
+        "@id": "w:brother"
+      },
+      "contrastWith": [
+        {
+          "@id": "w:spareCoat"
+        },
+        {
+          "@id": "w:wetCoat"
+        }
+      ],
+      "page": 11
+    },
+    {
+      "@id": "w:rankReport",
+      "@type": "m:Record",
+      "label": "Two bars on a sleeve",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film2"
+      },
+      "about": {
+        "@id": "w:brotherCoat"
+      },
+      "page": 11
+    },
+    {
+      "@id": "w:rank",
+      "@type": "m:Claim",
+      "label": "The brother was a lieutenant",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film2"
+      },
+      "certainty": "Qualified by the speaker",
+      "evidence": {
+        "@id": "w:rankReport"
+      },
+      "about": {
+        "@id": "w:brother"
+      },
+      "wording": "A lieutenant, I believe.",
+      "page": 11
+    },
+    {
+      "@id": "w:master",
+      "@type": "m:Person",
+      "label": "The master builder",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film2"
+      },
+      "page": 9
+    },
+    {
+      "@id": "w:hand",
+      "@type": "m:Object",
+      "label": "The master’s replacement hand",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film2"
+      },
+      "about": {
+        "@id": "w:master"
+      },
+      "page": 9
+    },
+    {
+      "@id": "w:service",
+      "@type": "m:Occurrence",
+      "label": "Funeral beneath the arch",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film2"
+      },
+      "page": 10
+    },
+    {
+      "@id": "w:held",
+      "@type": "m:Claim",
+      "label": "He held my hand",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film2"
+      },
+      "about": [
+        {
+          "@id": "w:master"
+        },
+        {
+          "@id": "w:service"
+        },
+        {
+          "@id": "w:hand"
+        }
+      ],
+      "narratedBy": {
+        "@id": "w:foLeader"
+      },
+      "page": 10
+    },
+    {
+      "@id": "w:father",
+      "@type": "m:Person",
+      "label": "The Admiral’s father",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film4"
+      },
+      "page": 7
+    },
+    {
+      "@id": "w:chair",
+      "@type": "m:Occurrence",
+      "label": "The game at supper",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film4"
+      },
+      "precedes": {
+        "@id": "w:approach"
+      },
+      "about": [
+        {
+          "@id": "w:keLeader"
+        },
+        {
+          "@id": "w:father"
+        }
+      ]
+    },
+    {
+      "@id": "w:approach",
+      "@type": "m:Order",
+      "label": "The approach",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film4"
+      },
+      "issuedBy": {
+        "@id": "w:keLeader"
+      },
+      "addressedTo": {
+        "@id": "w:father"
+      },
+      "wording": "Go around.",
+      "occurred": "The night the border closed. Year unknown.",
+      "page": 7
+    },
+    {
+      "@id": "w:wire",
+      "@type": "m:Object",
+      "label": "Recording wire",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film4"
+      }
+    },
+    {
+      "@id": "w:tower",
+      "@type": "m:Record",
+      "label": "Tower exchange",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film4"
+      },
+      "carriedBy": {
+        "@id": "w:wire"
+      },
+      "records": {
+        "@id": "w:approach"
+      },
+      "recorded": "During the approach, according to the daughter."
+    },
+    {
+      "@id": "w:account",
+      "@type": "m:Record",
+      "label": "The daughter’s account",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film4"
+      },
+      "records": [
+        {
+          "@id": "w:chair"
+        },
+        {
+          "@id": "w:approach"
+        }
+      ],
+      "narratedBy": {
+        "@id": "w:keLeader"
+      },
+      "told": "Later, when she commands runways at sea. Date unknown."
+    },
+    {
+      "@id": "w:knowledge",
+      "@type": "m:Claim",
+      "label": "He knew they were recording.",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film4"
+      },
+      "narratedBy": {
+        "@id": "w:keLeader"
+      },
+      "about": {
+        "@id": "w:father"
+      },
+      "evidence": {
+        "@id": "w:account"
+      },
+      "page": 7
+    },
+    {
+      "@id": "w:food",
+      "@type": "m:Occurrence",
+      "label": "Grain for the surrendering divisions",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film5"
+      },
+      "narratedBy": {
+        "@id": "w:keLeader"
+      },
+      "about": [
+        {
+          "@id": "w:ke"
+        },
+        {
+          "@id": "w:fo"
+        }
+      ],
+      "result": "By winter every hull in Kestrel carries wheat.",
+      "page": 8
+    },
+    {
+      "@id": "w:span",
+      "@type": "m:Object",
+      "label": "The low bridge",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film1"
+      },
+      "page": 12
+    },
+    {
+      "@id": "w:bridgeDown",
+      "@type": "m:Occurrence",
+      "label": "Demolition on the seventh day",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film1"
+      },
+      "about": {
+        "@id": "w:span"
+      },
+      "narratedBy": {
+        "@id": "w:heLeader"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#crossing",
+      "page": 13
+    },
+    {
+      "@id": "w:Road",
+      "@type": "m:Route",
+      "label": "Road",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film1"
+      },
+      "changedBy": {
+        "@id": "w:bridgeDown"
+      },
+      "stateBefore": "open",
+      "stateAfter": "closed",
+      "appliesTo": {
+        "@id": "w:fo"
+      },
+      "about": {
+        "@id": "w:span"
+      },
+      "page": 12
+    },
+    {
+      "@id": "w:Channel",
+      "@type": "m:Route",
+      "label": "Channel",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film1"
+      },
+      "changedBy": {
+        "@id": "w:bridgeDown"
+      },
+      "stateBefore": "blocked",
+      "stateAfter": "open",
+      "appliesTo": {
+        "@id": "w:ke"
+      },
+      "about": {
+        "@id": "w:span"
+      },
+      "page": 12
+    },
+    {
+      "@id": "w:soldierA",
+      "@type": "m:Person",
+      "label": "Vera 119",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "ofFaction": {
+        "@id": "w:ke"
+      },
+      "note": "Marine",
+      "page": 15
+    },
+    {
+      "@id": "w:soldierB",
+      "@type": "m:Person",
+      "label": "Jin 133",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "ofFaction": {
+        "@id": "w:he"
+      },
+      "note": "Scout",
+      "page": 15
+    },
+    {
+      "@id": "w:roadStart",
+      "@type": "m:Occurrence",
+      "label": "The shared decision",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "about": [
+        {
+          "@id": "w:soldierA"
+        },
+        {
+          "@id": "w:soldierB"
+        }
+      ],
+      "clock": "Match time 08:31.3. Ten ticks per second.",
+      "page": 43
+    },
+    {
+      "@id": "w:hold",
+      "@type": "m:History",
+      "label": "No new order",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "firstTick": 5113,
+      "finalTick": 5413,
+      "branchesFrom": {
+        "@id": "w:roadStart"
+      },
+      "page": 43
+    },
+    {
+      "@id": "w:holdvera",
+      "@type": "m:ReplayResult",
+      "label": "Vera / hold",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "inHistory": {
+        "@id": "w:hold"
+      },
+      "about": {
+        "@id": "w:soldierA"
+      },
+      "lastSeenTick": 5413,
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#vera/hold/vera/5113",
+      "healthAtEnd": 55,
+      "page": 43
+    },
+    {
+      "@id": "w:holdjin",
+      "@type": "m:ReplayResult",
+      "label": "Jin / hold",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "inHistory": {
+        "@id": "w:hold"
+      },
+      "about": {
+        "@id": "w:soldierB"
+      },
+      "lastSeenTick": 5207,
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#vera/hold/jin/5113",
+      "lossTick": 5208,
+      "page": 43
+    },
+    {
+      "@id": "w:north",
+      "@type": "m:History",
+      "label": "Jin goes north",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "firstTick": 5113,
+      "finalTick": 5413,
+      "branchesFrom": {
+        "@id": "w:roadStart"
+      },
+      "page": 43
+    },
+    {
+      "@id": "w:northvera",
+      "@type": "m:ReplayResult",
+      "label": "Vera / north",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "inHistory": {
+        "@id": "w:north"
+      },
+      "about": {
+        "@id": "w:soldierA"
+      },
+      "lastSeenTick": 5346,
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#vera/north/vera/5113",
+      "lossTick": 5347,
+      "page": 43
+    },
+    {
+      "@id": "w:northjin",
+      "@type": "m:ReplayResult",
+      "label": "Jin / north",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "inHistory": {
+        "@id": "w:north"
+      },
+      "about": {
+        "@id": "w:soldierB"
+      },
+      "lastSeenTick": 5413,
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#vera/north/jin/5113",
+      "healthAtEnd": 23,
+      "page": 43
+    },
+    {
+      "@id": "w:south",
+      "@type": "m:History",
+      "label": "Jin goes south",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "firstTick": 5113,
+      "finalTick": 5413,
+      "branchesFrom": {
+        "@id": "w:roadStart"
+      },
+      "page": 43
+    },
+    {
+      "@id": "w:southvera",
+      "@type": "m:ReplayResult",
+      "label": "Vera / south",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "inHistory": {
+        "@id": "w:south"
+      },
+      "about": {
+        "@id": "w:soldierA"
+      },
+      "lastSeenTick": 5413,
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#vera/south/vera/5113",
+      "healthAtEnd": 52,
+      "page": 43
+    },
+    {
+      "@id": "w:southjin",
+      "@type": "m:ReplayResult",
+      "label": "Jin / south",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "inHistory": {
+        "@id": "w:south"
+      },
+      "about": {
+        "@id": "w:soldierB"
+      },
+      "lastSeenTick": 5413,
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#vera/south/jin/5113",
+      "healthAtEnd": 6,
+      "page": 43
+    },
+    {
+      "@id": "w:interview",
+      "@type": "m:Record",
+      "label": "Depositions of Vera and Jin",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "inHistory": {
+        "@id": "w:south"
+      },
+      "about": [
+        {
+          "@id": "w:soldierA"
+        },
+        {
+          "@id": "w:soldierB"
+        }
+      ],
+      "note": "Each says the other ducked first.",
+      "page": 15
+    },
+    {
+      "@id": "w:copy",
+      "@type": "m:Rule",
+      "label": "Recover an officer",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "condition": "Read uncontested for two seconds in the twelve-second salvage window. Return the recording to the Core.",
+      "durationSeconds": 12,
+      "page": 16
+    },
+    {
+      "@id": "w:build",
+      "@type": "m:Rule",
+      "label": "Reconstruct the officer once",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "dependsOn": {
+        "@id": "w:copy"
+      },
+      "durationSeconds": 15,
+      "epoch": 3,
+      "condition": "Surveyed site, adequate research, powered Research Centre, free slot. Reconstructed officer cannot return a second time."
+    },
+    {
+      "@id": "w:fall",
+      "@type": "m:Occurrence",
+      "label": "Naram falls in Egypt",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "about": {
+        "@id": "w:Naram"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#war",
+      "page": 28
+    },
+    {
+      "@id": "w:old",
+      "@type": "m:History",
+      "label": "Original order",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "branchesFrom": {
+        "@id": "w:fall"
+      },
+      "percentage": 75,
+      "note": "Fraction of the reading completed, as a percentage.",
+      "instanceOfRule": {
+        "@id": "w:copy"
+      }
+    },
+    {
+      "@id": "w:anya",
+      "@type": "m:History",
+      "label": "Anya 172",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "branchesFrom": {
+        "@id": "w:fall"
+      },
+      "percentage": 70,
+      "note": "Fraction of the reading completed, as a percentage.",
+      "instanceOfRule": {
+        "@id": "w:copy"
+      }
+    },
+    {
+      "@id": "w:zola",
+      "@type": "m:History",
+      "label": "Zola 174",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "branchesFrom": {
+        "@id": "w:fall"
+      },
+      "percentage": 100,
+      "note": "Fraction of the reading completed, as a percentage.",
+      "instanceOfRule": {
+        "@id": "w:copy"
+      }
+    },
+    {
+      "@id": "w:first",
+      "@type": "m:Unit",
+      "label": "Naram before the loss",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "about": {
+        "@id": "w:Naram"
+      },
+      "inheritsRole": {
+        "@id": "w:foOffice"
+      }
+    },
+    {
+      "@id": "w:copyN",
+      "@type": "m:Record",
+      "label": "Naram’s service record",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "about": [
+        {
+          "@id": "w:first"
+        },
+        {
+          "@id": "w:Naram"
+        }
+      ],
+      "inHistory": {
+        "@id": "w:zola"
+      },
+      "instanceOfRule": {
+        "@id": "w:copy"
+      },
+      "page": 28
+    },
+    {
+      "@id": "w:again",
+      "@type": "m:Unit",
+      "label": "Successor if reconstruction completes",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "dependsOn": {
+        "@id": "w:copyN"
+      },
+      "successorOf": {
+        "@id": "w:first"
+      },
+      "inheritsRole": {
+        "@id": "w:foOffice"
+      },
+      "instanceOfRule": {
+        "@id": "w:build"
+      },
+      "inHistory": {
+        "@id": "w:zola"
+      },
+      "note": "A conditional successor with a distinct unit number. Identity of the person remains undecided."
+    },
+    {
+      "@id": "w:under",
+      "@type": "m:Place",
+      "label": "The third bridge beneath the river",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "page": 20
+    },
+    {
+      "@id": "w:lamps",
+      "@type": "m:Claim",
+      "label": "The lamps have burned for ten thousand years",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "narratedBy": {
+        "@id": "w:heLeader"
+      },
+      "about": {
+        "@id": "w:under"
+      },
+      "certainty": "Reported age",
+      "page": 20
+    },
+    {
+      "@id": "w:coast",
+      "@type": "m:Place",
+      "label": "Antarctic coast",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film3"
+      },
+      "page": 19
+    },
+    {
+      "@id": "w:shot",
+      "@type": "m:Occurrence",
+      "label": "The shot a mile below",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film3"
+      },
+      "month": "April",
+      "atPlace": {
+        "@id": "w:coast"
+      },
+      "precedes": {
+        "@id": "w:request"
+      },
+      "narratedBy": {
+        "@id": "w:foLeader"
+      },
+      "page": 19
+    },
+    {
+      "@id": "w:request",
+      "@type": "m:Occurrence",
+      "label": "The request to fire",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film3"
+      },
+      "atPlace": {
+        "@id": "w:coast"
+      },
+      "delaySeconds": 6,
+      "precedes": {
+        "@id": "w:holdFire"
+      },
+      "narratedBy": {
+        "@id": "w:foLeader"
+      },
+      "note": "Delay measured against the shot below, as recounted by the Conciliator.",
+      "page": 19
+    },
+    {
+      "@id": "w:holdFire",
+      "@type": "m:Order",
+      "label": "Hold your fire.",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film3"
+      },
+      "issuedBy": {
+        "@id": "w:foLeader"
+      },
+      "respondsTo": {
+        "@id": "w:request"
+      },
+      "atPlace": {
+        "@id": "w:coast"
+      },
+      "page": 19
+    },
+    {
+      "@id": "w:sameGunner",
+      "@type": "m:Hypothesis",
+      "label": "Only one gunner",
+      "status": {
+        "@id": "w:reading"
+      },
+      "about": [
+        {
+          "@id": "w:shot"
+        },
+        {
+          "@id": "w:request"
+        }
+      ],
+      "test": "Seek a trace shared by the two positions independent of the observer."
+    },
+    {
+      "@id": "w:find",
+      "@type": "m:Rule",
+      "label": "The buried roll",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "condition": "Standard game. Help capture one Flux Spire and then capture a different Spire. The first witness may already have died.",
+      "note": "Three possible material variants. Do not assume a single witness found all three."
+    },
+    {
+      "@id": "w:tablet",
+      "@type": "m:Object",
+      "label": "Clay tablet",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "instanceOfRule": {
+        "@id": "w:find"
+      },
+      "observation": "The edges fit. The inscription reads “Returned”."
+    },
+    {
+      "@id": "w:disc",
+      "@type": "m:Object",
+      "label": "Copper disc",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "instanceOfRule": {
+        "@id": "w:find"
+      },
+      "observation": "A needle reveals another voice beneath the call sign."
+    },
+    {
+      "@id": "w:glass",
+      "@type": "m:Object",
+      "label": "Black glass",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "instanceOfRule": {
+        "@id": "w:find"
+      },
+      "observation": "The second image shows the same witness at both sites."
+    },
+    {
+      "@id": "w:voice",
+      "@type": "m:Record",
+      "label": "The request beneath the call sign",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "carriedBy": {
+        "@id": "w:disc"
+      },
+      "observation": "A second voice asks to be left in the ground.",
+      "note": "Speaker unidentified."
+    },
+    {
+      "@id": "w:manifest",
+      "@type": "m:Circuit",
+      "label": "The return manifest",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "condition": "One qualifying finding for each of the four witnesses in this circuit, in any order.",
+      "page": 21
+    },
+    {
+      "@id": "w:cable",
+      "@type": "m:Circuit",
+      "label": "The last cable message",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "condition": "One qualifying finding for each of the six witnesses in this circuit, in any order.",
+      "page": 22
+    },
+    {
+      "@id": "w:place0",
+      "@type": "m:Place",
+      "label": "Iraq",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 0,
+      "siteTitle": "Gilgamesh",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=0",
+      "page": 44
+    },
+    {
+      "@id": "w:job0",
+      "@type": "m:Role",
+      "label": "Yard pilot",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew0",
+      "@type": "m:Witness",
+      "label": "Huda",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place0"
+      },
+      "holdsRole": {
+        "@id": "w:job0"
+      },
+      "nextWitness": {
+        "@id": "w:crew7"
+      },
+      "circuit": {
+        "@id": "w:manifest"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=0",
+      "page": 44
+    },
+    {
+      "@id": "w:trail0",
+      "@type": "m:Record",
+      "label": "Huda / Gilgamesh",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place0"
+      },
+      "about": {
+        "@id": "w:crew0"
+      },
+      "checkedBy": {
+        "@id": "w:crew7"
+      },
+      "task": "Escort a workshop through the north exit or bring back a registered patrol at the bridge.",
+      "wording": "Huda counted twice. Ask Nao what the outgoing log says.",
+      "result": "Nao laid the two stamps over Huda’s tally. The deeper impression falls exactly where the second entry begins. Was a return filed as a departure?",
+      "findingKey": [
+        "iraq.road",
+        "iraq.returned"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place1",
+      "@type": "m:Place",
+      "label": "Egypt",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 1,
+      "siteTitle": "Osiris",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=1",
+      "page": 44
+    },
+    {
+      "@id": "w:job1",
+      "@type": "m:Role",
+      "label": "Lock keeper",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew1",
+      "@type": "m:Witness",
+      "label": "Mariam",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place1"
+      },
+      "holdsRole": {
+        "@id": "w:job1"
+      },
+      "nextWitness": {
+        "@id": "w:crew4"
+      },
+      "circuit": {
+        "@id": "w:cable"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=1",
+      "page": 44
+    },
+    {
+      "@id": "w:trail1",
+      "@type": "m:Record",
+      "label": "Mariam / Osiris",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place1"
+      },
+      "about": {
+        "@id": "w:crew1"
+      },
+      "checkedBy": {
+        "@id": "w:crew4"
+      },
+      "task": "Complete a glider survey from the lift house or escort the barge to the north quay.",
+      "wording": "What pulled the old lift before the feeder went in?",
+      "result": "Tariro laid the brake cable over Mariam’s drawing of the lift. Every twist fits the groove. The winches turn in opposite directions.",
+      "findingKey": [
+        "egypt.channel",
+        "egypt.delivery"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place2",
+      "@type": "m:Place",
+      "label": "Bhutan",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 2,
+      "siteTitle": "Vajra",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=2",
+      "page": 44
+    },
+    {
+      "@id": "w:job2",
+      "@type": "m:Role",
+      "label": "Rescue pilot",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew2",
+      "@type": "m:Witness",
+      "label": "Pema",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place2"
+      },
+      "holdsRole": {
+        "@id": "w:job2"
+      },
+      "nextWitness": {
+        "@id": "w:crew3"
+      },
+      "circuit": {
+        "@id": "w:manifest"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=2",
+      "page": 44
+    },
+    {
+      "@id": "w:trail2",
+      "@type": "m:Record",
+      "label": "Pema / Vajra",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place2"
+      },
+      "about": {
+        "@id": "w:crew2"
+      },
+      "checkedBy": {
+        "@id": "w:crew3"
+      },
+      "task": "At the departure pad choose “Sweep again”. Give the drone time to cross the glacier.",
+      "wording": "One aircraft is still transmitting. Did anyone sign it back in?",
+      "result": "The signal belongs to the pilot on Zebo’s manifest. The return box was signed before Pema sent the drone.",
+      "findingKey": [
+        "bhutan.reply",
+        "bhutan.sweep",
+        "bhutan.parallax"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place3",
+      "@type": "m:Place",
+      "label": "Central Asia",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 3,
+      "siteTitle": "Citadel",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=3",
+      "page": 44
+    },
+    {
+      "@id": "w:job3",
+      "@type": "m:Role",
+      "label": "Dispatcher",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew3",
+      "@type": "m:Witness",
+      "label": "Zebo",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place3"
+      },
+      "holdsRole": {
+        "@id": "w:job3"
+      },
+      "nextWitness": {
+        "@id": "w:crew0"
+      },
+      "circuit": {
+        "@id": "w:manifest"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=3",
+      "page": 44
+    },
+    {
+      "@id": "w:trail3",
+      "@type": "m:Record",
+      "label": "Zebo / Citadel",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place3"
+      },
+      "about": {
+        "@id": "w:crew3"
+      },
+      "checkedBy": {
+        "@id": "w:crew0"
+      },
+      "task": "Stop an Engineer at the plough shed and choose “File a reading”.",
+      "wording": "Zebo found an Iraqi yard cipher on a winter manifest. Ask Huda to read it.",
+      "result": "Huda read the cipher twice. One way it gives a date of return. Upside down, it gives the number of a berth at the river.",
+      "findingKey": [
+        "pass.lead"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place4",
+      "@type": "m:Place",
+      "label": "Zimbabwe",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 4,
+      "siteTitle": "Deep Engine",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=4",
+      "page": 44
+    },
+    {
+      "@id": "w:job4",
+      "@type": "m:Role",
+      "label": "Winding engineer",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew4",
+      "@type": "m:Witness",
+      "label": "Tariro",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place4"
+      },
+      "holdsRole": {
+        "@id": "w:job4"
+      },
+      "nextWitness": {
+        "@id": "w:crew5"
+      },
+      "circuit": {
+        "@id": "w:cable"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=4",
+      "page": 44
+    },
+    {
+      "@id": "w:trail4",
+      "@type": "m:Record",
+      "label": "Tariro / Deep Engine",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place4"
+      },
+      "about": {
+        "@id": "w:crew4"
+      },
+      "checkedBy": {
+        "@id": "w:crew5"
+      },
+      "task": "Station a crew at the brake house and reverse the line.",
+      "wording": "Tariro kept the shard from the cable groove. What does it reflect?",
+      "result": "Luz slipped the shard into the mirror. In the reflection the wheel started to turn a moment before Tariro pulled the brake.",
+      "findingKey": [
+        "zimbabwe.reverse"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place5",
+      "@type": "m:Place",
+      "label": "Bolivia",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 5,
+      "siteTitle": "Solar Foundries",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=5",
+      "page": 44
+    },
+    {
+      "@id": "w:job5",
+      "@type": "m:Role",
+      "label": "Mirror fitter",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew5",
+      "@type": "m:Witness",
+      "label": "Luz",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place5"
+      },
+      "holdsRole": {
+        "@id": "w:job5"
+      },
+      "nextWitness": {
+        "@id": "w:crew6"
+      },
+      "circuit": {
+        "@id": "w:cable"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=5",
+      "page": 44
+    },
+    {
+      "@id": "w:trail5",
+      "@type": "m:Record",
+      "label": "Luz / Solar Foundries",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place5"
+      },
+      "about": {
+        "@id": "w:crew5"
+      },
+      "checkedBy": {
+        "@id": "w:crew6"
+      },
+      "task": "Stop a crew at the mirror table and send the repair beam down either lane.",
+      "wording": "Luz can see a tower in the mirror. Ask Inês what survived the flood.",
+      "result": "Inês counted the windows above the tide mark. The reflection shows one extra floor, with a light in every window.",
+      "findingKey": [
+        "bolivia.mirror"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place6",
+      "@type": "m:Place",
+      "label": "N. Atlantic",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 6,
+      "siteTitle": "Drowned Continent",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=6",
+      "page": 44
+    },
+    {
+      "@id": "w:job6",
+      "@type": "m:Role",
+      "label": "Harbour pilot",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew6",
+      "@type": "m:Witness",
+      "label": "Inês",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place6"
+      },
+      "holdsRole": {
+        "@id": "w:job6"
+      },
+      "nextWitness": {
+        "@id": "w:crew8"
+      },
+      "circuit": {
+        "@id": "w:cable"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=6",
+      "page": 44
+    },
+    {
+      "@id": "w:trail6",
+      "@type": "m:Record",
+      "label": "Inês / Drowned Continent",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place6"
+      },
+      "about": {
+        "@id": "w:crew6"
+      },
+      "checkedBy": {
+        "@id": "w:crew8"
+      },
+      "task": "File a reading at the south winch or lower the stone road to reopen the channel.",
+      "wording": "Inês heard a bell after the tower sank. Follow its cable to the fjord.",
+      "result": "Liv played the low note back to Inês. The echoes cancel. For one second they can hear somebody winding the bell.",
+      "findingKey": [
+        "atlantic.channel",
+        "atlantic.lead"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place7",
+      "@type": "m:Place",
+      "label": "Japan",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 7,
+      "siteTitle": "Heavenly Archive",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=7",
+      "page": 44
+    },
+    {
+      "@id": "w:job7",
+      "@type": "m:Role",
+      "label": "Radio operator",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew7",
+      "@type": "m:Witness",
+      "label": "Nao",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place7"
+      },
+      "holdsRole": {
+        "@id": "w:job7"
+      },
+      "nextWitness": {
+        "@id": "w:crew2"
+      },
+      "circuit": {
+        "@id": "w:manifest"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=7",
+      "page": 44
+    },
+    {
+      "@id": "w:trail7",
+      "@type": "m:Record",
+      "label": "Nao / Heavenly Archive",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place7"
+      },
+      "about": {
+        "@id": "w:crew7"
+      },
+      "checkedBy": {
+        "@id": "w:crew2"
+      },
+      "task": "Stop a vessel at sea by the archive float and choose “Lift a log”.",
+      "wording": "The last column gives a time in Bhutan. What was on the air?",
+      "result": "Pema played the recording from the time on the second stamp. For a single sweep the aircraft answered in Nao’s voice.",
+      "findingKey": [
+        "japan.log"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place8",
+      "@type": "m:Place",
+      "label": "Norway",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 8,
+      "siteTitle": "Bifrost Array",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=8",
+      "page": 44
+    },
+    {
+      "@id": "w:job8",
+      "@type": "m:Role",
+      "label": "Lighthouse keeper",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew8",
+      "@type": "m:Witness",
+      "label": "Liv",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place8"
+      },
+      "holdsRole": {
+        "@id": "w:job8"
+      },
+      "nextWitness": {
+        "@id": "w:crew9"
+      },
+      "circuit": {
+        "@id": "w:cable"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=8",
+      "page": 44
+    },
+    {
+      "@id": "w:trail8",
+      "@type": "m:Record",
+      "label": "Liv / Bifrost Array",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place8"
+      },
+      "about": {
+        "@id": "w:crew8"
+      },
+      "checkedBy": {
+        "@id": "w:crew9"
+      },
+      "task": "Stop one crew at each cape and choose “Link both capes”.",
+      "wording": "The spare wire runs south under the ice. Where does it surface?",
+      "result": "Sol found a wire sewn into the wet coat. When Liv muted the guide, the brass clasp kept humming.",
+      "findingKey": [
+        "norway.link"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:place9",
+      "@type": "m:Place",
+      "label": "Antarctica",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "theatreIndex": 9,
+      "siteTitle": "Last Sanctuary",
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=9",
+      "page": 44
+    },
+    {
+      "@id": "w:job9",
+      "@type": "m:Role",
+      "label": "Station keeper",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:crew9",
+      "@type": "m:Witness",
+      "label": "Sol",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place9"
+      },
+      "holdsRole": {
+        "@id": "w:job9"
+      },
+      "nextWitness": {
+        "@id": "w:crew1"
+      },
+      "circuit": {
+        "@id": "w:cable"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#expedition=9",
+      "page": 44
+    },
+    {
+      "@id": "w:trail9",
+      "@type": "m:Record",
+      "label": "Sol / Last Sanctuary",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place9"
+      },
+      "about": {
+        "@id": "w:crew9"
+      },
+      "checkedBy": {
+        "@id": "w:crew1"
+      },
+      "task": "Choose “Light the shelter” and leave the heater with its keeper.",
+      "wording": "Sol found a canal fitting on the coat. Take it back to the Nile.",
+      "result": "The brass clasp fits a recess in the lift. When Mariam turns it, a drain opens and a little snow falls out.",
+      "findingKey": [
+        "antarctica.heat"
+      ],
+      "page": 44
+    },
+    {
+      "@id": "w:spareCoat",
+      "@type": "m:Object",
+      "label": "The spare coat",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place0"
+      },
+      "about": {
+        "@id": "w:manifest"
+      },
+      "condition": "When a registered patrol returns, the missing strip is in the seam. Otherwise the ledger is held up to the light."
+    },
+    {
+      "@id": "w:wetCoat",
+      "@type": "m:Object",
+      "label": "The wet coat",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place9"
+      },
+      "about": {
+        "@id": "w:cable"
+      },
+      "page": 22
+    },
+    {
+      "@id": "w:cableEnd",
+      "@type": "m:Record",
+      "label": "The woman at the heater",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "dependsOn": {
+        "@id": "w:cable"
+      },
+      "about": [
+        {
+          "@id": "w:wetCoat"
+        },
+        {
+          "@id": "w:crew5"
+        },
+        {
+          "@id": "w:crew9"
+        }
+      ],
+      "wording": "Liv asked all six crews to let go of the cable. The bell stopped. In the top window of Luz’s mirror a woman took off a wet coat and hung it beside Sol’s heater.",
+      "page": 22
+    },
+    {
+      "@id": "w:city",
+      "@type": "m:Place",
+      "label": "The city in the Pamirs",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "contrastWith": {
+        "@id": "w:place3"
+      },
+      "observation": "The guns face inwards.",
+      "page": 25
+    },
+    {
+      "@id": "w:permit",
+      "@type": "m:Authority",
+      "label": "Convoy permit",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place3"
+      },
+      "permits": {
+        "@id": "w:crew3"
+      },
+      "result": "Zebo may withhold clearance."
+    },
+    {
+      "@id": "w:tug",
+      "@type": "m:Rule",
+      "label": "Power the inward guns",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place3"
+      },
+      "durationSeconds": 24,
+      "result": "A tug is released. The gallery closes temporarily."
+    },
+    {
+      "@id": "w:riverReturn",
+      "@type": "m:Rule",
+      "label": "Return an eligible patrol",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "atPlace": {
+        "@id": "w:place0"
+      },
+      "condition": "Register seals at 05:00. A completed call at 07:30 can serve both banks subject to escort, bay and unit capacity. Capture voids the ticket."
+    },
+    {
+      "@id": "w:tech0",
+      "@type": "m:Technology",
+      "label": "Open hearing",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "epoch": 5,
+      "pathName": "Verification",
+      "ofFaction": {
+        "@id": "w:ke"
+      },
+      "condition": "Both sites give every commander live sight within 6 tiles for 12s.",
+      "page": 45
+    },
+    {
+      "@id": "w:tech1",
+      "@type": "m:Technology",
+      "label": "Open road",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "epoch": 5,
+      "pathName": "Passage",
+      "ofFaction": {
+        "@id": "w:ke"
+      },
+      "condition": "All ground units travel 25% faster in either ring for 12s. Enemies can use both routes.",
+      "page": 45
+    },
+    {
+      "@id": "w:tech2",
+      "@type": "m:Technology",
+      "label": "Common stock",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "epoch": 5,
+      "pathName": "Moving works",
+      "ofFaction": {
+        "@id": "w:fo"
+      },
+      "condition": "Each site plates the first two armoured vehicles through, friend or foe. Plates expire with the field.",
+      "page": 45
+    },
+    {
+      "@id": "w:tech3",
+      "@type": "m:Technology",
+      "label": "Ceiling",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "epoch": 5,
+      "pathName": "Connected defence",
+      "ofFaction": {
+        "@id": "w:fo"
+      },
+      "condition": "Each site catches two delayed salvos aimed into its ring for any side. Ordinary rounds still land.",
+      "page": 45
+    },
+    {
+      "@id": "w:tech4",
+      "@type": "m:Technology",
+      "label": "Open workshop",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "epoch": 5,
+      "pathName": "Adaptive industry",
+      "ofFaction": {
+        "@id": "w:he"
+      },
+      "condition": "A stationary empty Harvester in either ring repairs nearby machinery for all sides, 18 HP per second.",
+      "page": 45
+    },
+    {
+      "@id": "w:tech5",
+      "@type": "m:Technology",
+      "label": "Right of passage",
+      "status": {
+        "@id": "w:field"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      },
+      "epoch": 5,
+      "pathName": "Variable escort",
+      "ofFaction": {
+        "@id": "w:he"
+      },
+      "condition": "Move orders give any side 40% extra ground speed through either site. Weapons and Spire capture stay offline for 2s.",
+      "page": 45
+    },
+    {
+      "@id": "w:lastOrder",
+      "@type": "m:Order",
+      "label": "Order at the shore",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "issuedBy": {
+        "@id": "w:heLeader"
+      },
+      "addressedTo": {
+        "@id": "w:he"
+      },
+      "note": "The narrator reports giving it. The words of the order are absent."
+    },
+    {
+      "@id": "w:bells",
+      "@type": "m:Record",
+      "label": "Bells over water",
+      "status": {
+        "@id": "w:film"
+      },
+      "prov:wasDerivedFrom": {
+        "@id": "w:film0"
+      },
+      "about": {
+        "@id": "w:lastOrder"
+      },
+      "clock": "02:30.500–02:34.980",
+      "note": "The sequence follows the words “I gave it.”"
+    },
+    {
+      "@id": "w:keepers",
+      "@type": "m:Hypothesis",
+      "label": "Someone still maintains the sites",
+      "status": {
+        "@id": "w:reading"
+      },
+      "about": [
+        {
+          "@id": "w:under"
+        },
+        {
+          "@id": "w:lamps"
+        },
+        {
+          "@id": "w:city"
+        }
+      ],
+      "test": "Find a repair that required a choice between two people.",
+      "certainty": "Open"
+    },
+    {
+      "@id": "w:works",
+      "@type": "m:Hypothesis",
+      "label": "The infrastructure outlived the builders",
+      "status": {
+        "@id": "w:reading"
+      },
+      "about": [
+        {
+          "@id": "w:tech0"
+        },
+        {
+          "@id": "w:tech1"
+        },
+        {
+          "@id": "w:tech2"
+        },
+        {
+          "@id": "w:tech3"
+        },
+        {
+          "@id": "w:tech4"
+        },
+        {
+          "@id": "w:tech5"
+        }
+      ],
+      "test": "Repeat the request with a different insignia, then a different need.",
+      "certainty": "Open"
+    },
+    {
+      "@id": "w:returned",
+      "@type": "m:Hypothesis",
+      "label": "These may be our future orders filed early",
+      "status": {
+        "@id": "w:reading"
+      },
+      "about": [
+        {
+          "@id": "w:shot"
+        },
+        {
+          "@id": "w:tablet"
+        },
+        {
+          "@id": "w:manifest"
+        }
+      ],
+      "test": "Withhold the order and check the tablet.",
+      "certainty": "Open"
+    },
+    {
+      "@id": "w:repair",
+      "@type": "m:Occurrence",
+      "label": "The third tank",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "instanceOfRule": {
+        "@id": "w:tech4"
+      },
+      "result": "A stationary Helix Harvester repairs a damaged Foundry tank.",
+      "page": 38
+    },
+    {
+      "@id": "w:wife",
+      "@type": "m:Person",
+      "label": "Naram’s wife",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "page": 28
+    },
+    {
+      "@id": "w:colonel",
+      "@type": "m:Person",
+      "label": "The colonel",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "page": 28
+    },
+    {
+      "@id": "w:hearing",
+      "@type": "m:Occurrence",
+      "label": "The Naram hearing",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": [
+        {
+          "@id": "w:wife"
+        },
+        {
+          "@id": "w:colonel"
+        },
+        {
+          "@id": "w:copyN"
+        }
+      ],
+      "note": "A proposed continuation of the history in which the copy was completed.",
+      "page": 28
+    },
+    {
+      "@id": "w:minutes",
+      "@type": "m:Record",
+      "label": "Minutes of the Naram hearing",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "records": {
+        "@id": "w:hearing"
+      },
+      "page": 28
+    },
+    {
+      "@id": "w:whole",
+      "@type": "m:Claim",
+      "label": "The drone returned with the whole of Naram.",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "evidence": {
+        "@id": "w:minutes"
+      },
+      "about": {
+        "@id": "w:copyN"
+      },
+      "page": 28
+    },
+    {
+      "@id": "w:correction",
+      "@type": "m:Claim",
+      "label": "The drone returned with the whole of the recording of Naram.",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "narratedBy": {
+        "@id": "w:wife"
+      },
+      "about": {
+        "@id": "w:copyN"
+      },
+      "respondsTo": {
+        "@id": "w:whole"
+      },
+      "evidence": {
+        "@id": "w:minutes"
+      },
+      "result": "Carried by two votes to one.",
+      "page": 28
+    },
+    {
+      "@id": "w:vote",
+      "@type": "m:Record",
+      "label": "Dissent entered as Naram",
+      "status": {
+        "@id": "w:proposal"
+      },
+      "records": {
+        "@id": "w:hearing"
+      },
+      "respondsTo": {
+        "@id": "w:correction"
+      },
+      "about": {
+        "@id": "w:Naram"
+      },
+      "note": "The name on the vote does not settle the identity of the voter.",
+      "page": 29
+    },
+    {
+      "@id": "m:counterpart",
+      "@type": "owl:ObjectProperty",
+      "label": "counterpart",
+      "note": "A life in a distinct history with a shared past. This relation does not equate persons."
+    },
+    {
+      "@id": "m:parent",
+      "@type": "owl:ObjectProperty",
+      "label": "parent",
+      "note": "Parent of the subject."
+    },
+    {
+      "@id": "m:spouse",
+      "@type": "owl:ObjectProperty",
+      "label": "spouse",
+      "note": "Spouse within this history."
+    },
+    {
+      "@id": "w:Amalia",
+      "@type": "m:Person",
+      "label": "Amalia Vey",
+      "page": 4,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "note": "Naval egg buyer. Her census takes the kitchen as its unit of observation."
+    },
+    {
+      "@id": "w:Lila",
+      "@type": "m:Witness",
+      "label": "Lila Vey, by sea",
+      "page": 30,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "parent": {
+        "@id": "w:Amalia"
+      },
+      "ofFaction": {
+        "@id": "w:ke"
+      },
+      "inHistory": {
+        "@id": "w:sea"
+      },
+      "counterpart": {
+        "@id": "w:LilaRoad"
+      }
+    },
+    {
+      "@id": "w:LilaRoad",
+      "@type": "m:Witness",
+      "label": "Lila Vey, by road",
+      "page": 30,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "parent": {
+        "@id": "w:Amalia"
+      },
+      "inHistory": {
+        "@id": "w:land"
+      },
+      "counterpart": {
+        "@id": "w:Lila"
+      },
+      "spouse": {
+        "@id": "w:oilskinRoad"
+      }
+    },
+    {
+      "@id": "w:oilskin",
+      "@type": "m:Person",
+      "label": "The man who fell",
+      "page": 14,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "inHistory": {
+        "@id": "w:sea"
+      },
+      "counterpart": {
+        "@id": "w:oilskinRoad"
+      }
+    },
+    {
+      "@id": "w:oilskinRoad",
+      "@type": "m:Person",
+      "label": "The passenger",
+      "page": 38,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "inHistory": {
+        "@id": "w:land"
+      },
+      "counterpart": {
+        "@id": "w:oilskin"
+      },
+      "spouse": {
+        "@id": "w:LilaRoad"
+      }
+    },
+    {
+      "@id": "w:split",
+      "@type": "m:Occurrence",
+      "label": "The fate of the bridge",
+      "page": 46,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": {
+        "@id": "w:span"
+      },
+      "year": 2085
+    },
+    {
+      "@id": "w:sea",
+      "@type": "m:History",
+      "label": "By sea",
+      "page": 14,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "branchesFrom": {
+        "@id": "w:split"
+      },
+      "evidence": {
+        "@id": "w:bridgeDown"
+      },
+      "result": "The carrier passes. The hospital ship delivers 73 patients. The man falls."
+    },
+    {
+      "@id": "w:land",
+      "@type": "m:History",
+      "label": "By road",
+      "page": 17,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "branchesFrom": {
+        "@id": "w:split"
+      },
+      "result": "The bridge stands. The 73 travel by lorry and the man lives."
+    },
+    {
+      "@id": "w:signature",
+      "@type": "m:Record",
+      "label": "Two signatures for seventy-three breakfasts",
+      "page": 17,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": [
+        {
+          "@id": "w:Lila"
+        },
+        {
+          "@id": "w:LilaRoad"
+        }
+      ],
+      "heldBy": {
+        "@id": "w:Amalia"
+      },
+      "year": 2085
+    },
+    {
+      "@id": "w:builders",
+      "@type": "m:Faction",
+      "label": "The builders",
+      "page": 23,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "note": "A hypothetical society inferred by Lila. The builders created inhabited forecasts."
+    },
+    {
+      "@id": "w:forecast",
+      "@type": "m:Object",
+      "label": "The machine",
+      "page": 23,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": {
+        "@id": "w:builders"
+      },
+      "note": "To predict a choice the builders created agents able to make it. Their worlds persist after the answer is returned."
+    },
+    {
+      "@id": "w:eastbank",
+      "@type": "m:Occurrence",
+      "label": "The request for a school",
+      "page": 23,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "dependsOn": {
+        "@id": "w:forecast"
+      },
+      "result": "People from the flooded bank request aid from the people who rejected that bank."
+    },
+    {
+      "@id": "w:junction",
+      "@type": "m:Rule",
+      "label": "Winter junctions",
+      "page": 25,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "atPlace": {
+        "@id": "w:city"
+      },
+      "condition": "Cold allows two otherwise separate histories to share a stretch of road. The guns prevent permanent fusion."
+    },
+    {
+      "@id": "w:reunion",
+      "@type": "m:Occurrence",
+      "label": "The brother at his kitchen door",
+      "page": 27,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": [
+        {
+          "@id": "w:brother"
+        },
+        {
+          "@id": "w:heLeader"
+        },
+        {
+          "@id": "w:brotherCoat"
+        },
+        {
+          "@id": "w:lamps"
+        }
+      ],
+      "instanceOfRule": {
+        "@id": "w:junction"
+      },
+      "result": "In his history he maintains the lamps. He declines extraction."
+    },
+    {
+      "@id": "w:priority",
+      "@type": "m:Rule",
+      "label": "The price of the fire",
+      "page": 31,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "dependsOn": {
+        "@id": "w:forecast"
+      },
+      "condition": "Taking a Spire grants one history time at the expense of others.",
+      "evidence": [
+        {
+          "@id": "w:laugh"
+        },
+        {
+          "@id": "w:watches"
+        }
+      ],
+      "note": "Proposed physical cause in the story only."
+    },
+    {
+      "@id": "w:laugh",
+      "@type": "m:Occurrence",
+      "label": "The interrupted laugh",
+      "page": 30,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": [
+        {
+          "@id": "w:Lila"
+        },
+        {
+          "@id": "w:LilaRoad"
+        }
+      ],
+      "result": "A power station outage lets the other Lila finish laughing after three months."
+    },
+    {
+      "@id": "w:watches",
+      "@type": "m:Object",
+      "label": "Two watches",
+      "page": 31,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": [
+        {
+          "@id": "w:keLeader"
+        },
+        {
+          "@id": "w:foLeader"
+        }
+      ],
+      "observation": "One stops. The other gains seven minutes in the hour."
+    },
+    {
+      "@id": "w:market",
+      "@type": "m:Place",
+      "label": "Market Street",
+      "page": 34,
+      "status": {
+        "@id": "w:field"
+      },
+      "url": "https://riftline-skirmish.architects629546.chatgpt.site/#market",
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:marketNoOrder",
+      "@type": "m:ReplayResult",
+      "label": "No order",
+      "page": 34,
+      "status": {
+        "@id": "w:field"
+      },
+      "atPlace": {
+        "@id": "w:market"
+      },
+      "clockSeconds": 10,
+      "result": "6 of 8 alive at ten seconds in the recorded drill.",
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:marketNow",
+      "@type": "m:ReplayResult",
+      "label": "Immediate evacuation",
+      "page": 34,
+      "status": {
+        "@id": "w:field"
+      },
+      "atPlace": {
+        "@id": "w:market"
+      },
+      "clockSeconds": 10,
+      "result": "4 of 8 alive at ten seconds in the recorded drill.",
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:marketWait",
+      "@type": "m:ReplayResult",
+      "label": "Evacuate at 6.4 s",
+      "page": 34,
+      "status": {
+        "@id": "w:field"
+      },
+      "atPlace": {
+        "@id": "w:market"
+      },
+      "clockSeconds": 10,
+      "result": "8 of 8 alive at ten seconds in the recorded drill.",
+      "prov:wasDerivedFrom": {
+        "@id": "w:game"
+      }
+    },
+    {
+      "@id": "w:theology",
+      "@type": "m:Hypothesis",
+      "label": "The Hidden God",
+      "page": 35,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": [
+        {
+          "@id": "w:market"
+        },
+        {
+          "@id": "w:roadStart"
+        }
+      ],
+      "narratedBy": {
+        "@id": "w:Lila"
+      },
+      "note": "A deity can replay a battle from either side. The book invites the reader to recognise the player."
+    },
+    {
+      "@id": "w:census",
+      "@type": "m:Record",
+      "label": "41,206,077,003",
+      "page": 36,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "heldBy": {
+        "@id": "w:Amalia"
+      },
+      "observation": "An estimate by breakfasts and chalk marks. Both Lilas count."
+    },
+    {
+      "@id": "w:secondSiege",
+      "@type": "m:Occurrence",
+      "label": "The battle offered again",
+      "page": 37,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": {
+        "@id": "w:split"
+      },
+      "dependsOn": {
+        "@id": "w:theology"
+      },
+      "year": 2087
+    },
+    {
+      "@id": "w:passage",
+      "@type": "m:Occurrence",
+      "label": "The lorry through the ice",
+      "page": 38,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "instanceOfRule": [
+        {
+          "@id": "w:tech5"
+        },
+        {
+          "@id": "w:junction"
+        }
+      ],
+      "about": [
+        {
+          "@id": "w:oilskinRoad"
+        },
+        {
+          "@id": "w:LilaRoad"
+        }
+      ],
+      "dependsOn": {
+        "@id": "w:secondSiege"
+      }
+    },
+    {
+      "@id": "w:stay",
+      "@type": "m:Choice",
+      "label": "STAY",
+      "page": 40,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": {
+        "@id": "w:theology"
+      },
+      "dependsOn": {
+        "@id": "w:passage"
+      },
+      "result": "The player waits. Nobody takes the Spire. The watches agree.",
+      "note": "Fictional fourth order, outside the playable release."
+    },
+    {
+      "@id": "w:meal",
+      "@type": "m:Occurrence",
+      "label": "Breakfast",
+      "page": 42,
+      "status": {
+        "@id": "w:proposal"
+      },
+      "about": [
+        {
+          "@id": "w:Amalia"
+        },
+        {
+          "@id": "w:Lila"
+        },
+        {
+          "@id": "w:LilaRoad"
+        }
+      ],
+      "dependsOn": {
+        "@id": "w:stay"
+      }
+    }
+  ]
+}

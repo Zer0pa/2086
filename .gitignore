@@ -18,3 +18,12 @@ coverage/
 .cache/
 test-results/
 playwright-report/
+
+# Optional media can be restored locally without committing it.
+public/cinema/reel/*.mp4
+public/firstlight/ident.mp4
+public/cinema/prologue.mp4
+public/cover.png
+library/**/*.mp4
+library/**/*.pdf
+library/**/*.gif

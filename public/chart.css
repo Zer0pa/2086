@@ -1,0 +1,60 @@
+/* Tactical camera controls stay outside the battlefield and its touch area. */
+#game #chartScreen header{gap:10px;padding:7px 10px}
+#game #chartScreen h2{flex-shrink:1;overflow-wrap:normal}
+#game #chartScreen .chartBrief{margin-left:8px}
+#game #chartZoom{margin-left:auto;display:flex;gap:3px;align-items:stretch}
+#game #chartZoom button,#game #chartClose{justify-content:center;min-width:39px;min-height:39px;margin:0;padding:6px;flex:none;color:#e5f3f5}
+#game #chartZoom #chartFit{min-width:60px;display:flex;align-items:center;gap:4px;font:700 14px Ink,sans-serif}
+#game #chartZoom #chartLevel{font:12px Code,monospace;color:#8be6d5}
+#game #chartZoom #chartFit:disabled{opacity:.74}
+#game #chartZoom button:not(:disabled):hover{background:#234252}
+#chartLarge[data-zoomed=yes]{cursor:grab}
+#chartLarge.chartDrag{cursor:grabbing}
+#game #chartScreen .chartKeys{font:14px/1.45 Ink,sans-serif;padding:6px 8px;letter-spacing:.01em}
+#game #chartOrders:has(#chartWeapon:not([hidden])){flex-wrap:wrap}
+#game #chartOrders #chartWeapon{border-color:#ffd38d;color:#ffd38d;background:#392b1e}
+@media(max-width:540px){
+ html[data-input=touch] #game #chartOrders:has(#chartWeapon:not([hidden])) button{min-width:41px;padding:6px;font-size:12px}
+}
+@media(max-width:790px){
+ #game #chartScreen .chartBrief{display:none}
+ #game #chartScreen header{padding:5px;gap:6px}
+ #game #chartScreen h2{font-size:clamp(16px,4.8vw,22px)}
+ #game #chartZoom button,#game #chartClose{min-width:38px;min-height:42px}
+ #game #chartZoom #chartFit{min-width:43px;gap:1px;flex-direction:column;padding:3px}
+ #game #chartScreen .chartKeys{font-size:13px;line-height:1.4}
+}
+@media(max-height:510px) and (min-width:510px) and (orientation:landscape){
+ /* Leave the entire vertical extent for the chart on a folded phone. */
+ #game #chartScreen section{display:grid;width:min(97vw,calc(142dvh + 178px));grid-template-columns:minmax(0,1fr) 178px;grid-template-rows:auto 1fr auto;align-items:center}
+ #game #chartLarge{grid-column:1;grid-row:1/4}
+ #game #chartScreen header{grid-column:2;display:grid;grid-template-columns:minmax(0,1fr) auto;padding:5px;gap:4px}
+ #game #chartScreen h2{font-size:18px}
+ #game #chartScreen .chartBrief{display:none}
+ #game #chartZoom{grid-column:1/3;grid-row:2;margin:0}
+ #game #chartZoom button{flex:1;min-height:39px}
+ #game #chartZoom #chartFit{min-width:66px;flex-direction:row;gap:4px}
+ #game #chartClose{grid-column:2;grid-row:1}
+ #game #chartOrders{grid-column:2;align-self:center;display:flex;flex-direction:column;padding:5px 8px;gap:3px}
+ #game #chartScreen .chartKeys{grid-column:2;grid-row:3;font-size:12px;line-height:1.35;padding:5px 8px}
+}
+@media(max-height:300px) and (min-width:510px) and (orientation:landscape){
+ html[data-input=touch] #game #chartOrders,#game #chartOrders{flex-direction:row;gap:2px;flex-wrap:wrap;padding:2px}
+ html[data-input=touch] #game #chartOrders button,#game #chartOrders button{min-width:49px;padding:4px 6px;font-size:12px}
+}
+
+/* The chart remains an identifiable control while its uplink is down. */
+#game #status #chartToggle[aria-disabled=true]{color:#efc394;background:#201c18;border-color:#785833;cursor:help}
+#game #status #chartToggle[aria-disabled=true] kbd{display:none}
+#game #map[aria-disabled=true]{cursor:help;border-color:#544732}
+#game #objective.truce em{display:inline;color:#f8c08b;font-variant-numeric:tabular-nums;max-width:none}
+@media(max-width:680px) {
+ #game #map[aria-disabled=true]{display:none;pointer-events:none}
+ #game #objective.truce .stand svg{display:none}
+ #game #objective.truce{gap:clamp(4px,1.6vw,9px)}
+ #game #objective.truce em{font-size:11px}
+}
+@media(max-width:520px){
+ #game #status #chartToggle[aria-disabled=true] svg{display:block}
+ html[data-input=touch] #game #status #chartToggle[aria-disabled=true] span{display:none}
+}

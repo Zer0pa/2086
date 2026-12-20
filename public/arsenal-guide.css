@@ -1,0 +1,31 @@
+#modal.manual nav{display:grid;grid-template-columns:repeat(4,1fr);gap:5px}
+#modal.manual nav button{min-width:0;padding:5px;font-size:14px}
+#modal .techGuide{display:block;color:#d9dedf;font:15px/1.43 Ink;min-width:0;padding:1px 8px 12px 0}
+.techGuide :is(.techFactions,.guideEpoch,.guideTwin){display:flex;gap:6px;margin-bottom:8px}
+#modal .techGuide button{display:flex;align-items:center;justify-content:center;gap:7px;flex:1;min-width:0;min-height:41px;background:#10151987;border:1px solid #ffffff24;color:#dadfde}
+#modal .techGuide button.active{border-color:var(--signal);color:var(--signal);background:color-mix(in srgb,var(--signal) 9%,#0c1015)}
+#modal .techGuide .guideEpoch button{font:15px Code}
+.guideHero{display:flex;align-items:center;gap:16px;margin:12px 0;background:linear-gradient(95deg,#080f16,#20282b99);border-block:1px solid #ffffff1e;min-height:114px}
+.guideHero canvas{width:26%;height:auto;max-width:160px}
+#modal .guideHero h3{margin:4px 0;color:white;font:26px/1.15 Ink;letter-spacing:.02em}
+#modal .guideHero b{font:14px/1.4 Code}
+#modal .techGuide :is(section, .guideHero) span,.techGuide small{color:var(--signal);text-transform:uppercase;letter-spacing:.045em;font:12px/1.5 Code}
+#modal .techGuide section{background:#070c118c;flex:1;min-width:0;padding:13px 14px;border-left:1px solid var(--signal)}
+#modal .techGuide h4{font:20px/1.2 Ink;color:white;margin:6px 0}
+#modal .techGuide p{margin:7px 0 12px;line-height:1.45}
+.techGuide summary{cursor:pointer;padding:11px 0;color:#ffd297;border-top:1px solid #ffffff26}
+.techGuide summary small{float:right}
+@media(max-width:570px){
+ #modal.manual nav button{font-size:13px;padding:3px 2px;letter-spacing:0;height:auto;line-height:1.15}
+ #modal .techGuide .techFactions button{font-size:14px;padding:4px;gap:4px}
+ .techGuide .guideTwin{flex-direction:column}
+ .guideHero{gap:7px}
+ #modal .guideHero h3{font-size:20px}
+ #modal .guideHero b{font-size:12px}
+}
+#modal .manualList .guideHero{display:grid;grid-template-columns:minmax(0,26%) minmax(0,1fr);gap:9px;padding-right:9px}
+#modal .manualList .guideHero canvas{width:100%;min-width:0;margin:0;object-fit:contain;max-height:107px}
+#modal .guideHero div{min-width:0;overflow-wrap:anywhere}
+#modal .guideHero h3{font-size:clamp(15px,4.95vw,25px);letter-spacing:0}
+#modal .techGuide button svg{flex-shrink:0}
+@media(max-width:355px){#modal .techGuide button svg{display:none}}

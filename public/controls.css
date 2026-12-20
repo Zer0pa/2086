@@ -1,0 +1,478 @@
+/* Field controls for pointer changes, narrow covers and open displays. */
+#home[inert] .art,#home[inert] #dust i{animation-play-state:paused}
+#game #status #guide{min-width:40px;padding:0 12px;color:var(--team);font:700 18px Ink,sans-serif}
+#game #coach,#quickTip,#speedMenu{
+ position:absolute;background:linear-gradient(110deg,#10242df7,#09161cf2);
+ border:1px solid #a9c7cf52;box-shadow:0 4px 18px #020c1440;z-index:7
+}
+#game #coach{
+ top:calc(var(--top) + var(--offset) + var(--inset));left:var(--inset);
+ display:flex;align-items:flex-start;max-width:min(340px,calc(100% - var(--rail) - 82px));
+ border-left:3px solid var(--team);pointer-events:none
+}
+#coach>div{padding:10px 0 11px 12px;display:grid;gap:5px}
+#coachTitle{font:17px/1.1 Bar,sans-serif;letter-spacing:.055em;color:var(--team);text-transform:uppercase;white-space:pre-wrap}
+#coachBody{font:14px/1.35 Ink,sans-serif;color:#f1f6fa}
+#game #coachSkip{width:40px;height:40px;flex:none;border:0;background:none;pointer-events:auto}
+#game:has(#coach:not([hidden])) #tips{display:none}
+#game:has(#coach:not([hidden])) #alerts{top:calc(var(--top) + var(--offset) + var(--inset) + 96px)}
+#game #quickTip{pointer-events:none;max-width:min(300px,88vw);padding:8px 11px;font:14px/1.3 Ink,sans-serif;z-index:34}
+#game #speedMenu{top:calc(var(--top) + 4px);right:6px;display:flex;gap:3px;padding:5px;z-index:36}
+#speedMenu button,#chartOrders button{min-width:48px;min-height:42px;font:14px Code,monospace}
+#speedMenu button[aria-pressed=true],#chartOrders button[aria-pressed=true]{color:var(--team);border-color:var(--team);background:color-mix(in srgb,var(--team) 15%,#09161d)}
+#chartOrders{display:flex;gap:6px;justify-content:center;padding-top:7px}
+#chartLarge{touch-action:none}
+#chartScreen section{max-height:98dvh;overflow-y:auto}
+#game #performance{line-height:1.5;word-spacing:.02em;z-index:8;max-width:calc(100% - var(--rail) - 30px)}
+#game #groups button[data-c=assign]{display:flex}
+#game #groups,#game #selection .actions,#game #selection .subgroup{overscroll-behavior:contain;scrollbar-width:thin}
+#game #groups button.squad{flex:none}
+#game #groups button{flex-shrink:0}
+#game #status>div{min-width:0}
+#game #status>.spacer{padding:0;border:0}
+#game #selection .actions button{max-width:none}
+#game #mapControls button{touch-action:manipulation}
+#game #selection .subgroup{width:max-content;max-width:100%}
+#game #mapHead #netStatus{white-space:nowrap}
+html[data-input=touch] #veil{backdrop-filter:none;background:#030910de}
+html[data-input=touch] #game{--tool:44px;--groupbar:49px;--top:46px}
+html[data-input=touch] #game #status kbd,html[data-input=touch] #game #alarmJump kbd{display:none}
+html[data-input=touch] #game #status button{min-width:44px;justify-content:center}
+html[data-input=touch] #game #status #guide{padding:0 9px}
+html[data-input=touch] #game #groups button,html[data-input=touch] #game #tabs button,
+html[data-input=touch] #game #selection .actions button,html[data-input=touch] #game #selection .subgroup button,
+html[data-input=touch] #game #mode button{min-height:43px;min-width:43px}
+html[data-input=touch] #game #selection .actions button{min-width:56px;font-size:12px}
+html[data-input=touch] #game #groups,html[data-input=touch] #game #selection .actions,html[data-input=touch] #game #selection .subgroup{scrollbar-width:none}
+html[data-input=touch] #game #catalog[data-tab="2"] button[data-c^="locate:"]{min-width:43px;height:35px}
+html[data-input=touch] #game #catalog button{touch-action:pan-y;user-select:none;-webkit-touch-callout:none}
+html[data-input=touch] #game #objective{height:27px}
+html[data-input=touch] #game:has(#objective:not([hidden])){--offset:27px}
+html[data-input=touch] #game #status #chartToggle{padding:0 9px}
+html[data-input=touch] #game #chartToggle span{display:inline}
+html[data-input=touch] #game #chartOrders button{min-width:75px}
+html[data-input=touch] #game #mode{gap:6px;padding:3px 4px 3px 9px}
+html[data-input=touch] #game #mode small{display:none}
+html[data-input=touch] #game #groups button[data-c=assign]{font-size:13px}
+html[data-input=touch] #game #selection .subgroup button{padding-right:8px}
+html[data-input=touch] #game #selection .subgroup canvas{height:28px;width:34px}
+@media(max-width:1080px){
+ #game #status>div,#game #status button,#game #status button.bhome,#game #status #tempo{padding:0 8px;gap:5px;font-size:13px}
+}
+@media(max-width:810px){
+ #game #status .bhome{display:none}
+ #game #status>div,#game #status button,#game #status #tempo{padding:0 6px;font-size:12px}
+}
+@media(max-width:640px){
+ #game #status>div,#game #status button,#game #status #tempo{padding:0 3px;gap:3px;font-size:12px}
+ #game #status>div{flex:1 0 auto;justify-content:center}
+ #game #status #chartToggle{padding:0 7px}
+ #game #status #guide{padding:0 6px}
+ #game #objective strong{display:none}
+ #game #status button{flex:none;justify-content:center}
+ #game #coachTitle{font-size:16px;letter-spacing:.02em}
+ #game #coachBody{font-size:13px}
+ #game #coach>div{padding:8px 0 9px 8px}
+ #game #coachSkip{width:34px;height:35px}
+ #game #status #clock{display:none}
+ #game #chartScreen header{gap:6px;padding:6px 8px}
+ #game #chartScreen .chartBrief{font:12px/1.3 Ink,sans-serif}
+ #game #chartScreen h2{font-size:19px}
+ #game #chartScreen .chartKeys{font-size:13px;line-height:1.35;white-space:normal}
+ #game #chartClose{min-width:40px;height:40px}
+}
+@media(max-width:640px) and (orientation:portrait){
+ #game #coach{max-width:calc(100vw - 143px)}
+ #game:has(#coach:not([hidden])) #alerts{top:calc(var(--top) + var(--offset) + 122px)}
+ /* Keep cooldowns and the open-slot warning readable beside all three tabs. */
+ #game #rail{grid-template-columns:minmax(0,1fr) minmax(120px,30%)}
+ html[data-input=touch] #game #catalog button{touch-action:pan-x}
+ html[data-input=touch] #game #rail{grid-template-rows:44px minmax(0,1fr)}
+ html[data-input=touch] #game #ability{margin-top:0}
+ html[data-input=touch] #game #catalog[data-tab="2"]{grid-auto-columns:minmax(91px,1fr)}
+ html[data-input=touch] #game #selection{grid-template-columns:36px minmax(0,1fr) 38px;grid-template-rows:36px auto;padding-right:5px}
+ html[data-input=touch] #game #selection>button[data-c=clear]{position:static;min-width:38px;height:36px}
+ html[data-input=touch] #game #mode{bottom:calc(var(--lower) + var(--groupbar) + 103px)}
+ html[data-input=touch] #game:has(#selection[hidden]) #mode:not(.siteBar){bottom:calc(var(--lower) + var(--groupbar) + 4px)}
+ #game #selection .actions{max-width:100%}
+ #game #selection .actions button{flex:1 0 auto}
+ #game #performance{bottom:calc(var(--lower) + 152px);right:8px}
+}
+@media(max-width:470px){
+ #game #status #chartToggle svg{display:none}
+ #game #status #chartToggle span{display:inline}
+ html[data-input=touch] #game #status #chartToggle{font-size:13px;padding:0 5px}
+ #game #status #tempo{font-size:12px;padding:0 4px;min-width:40px}
+ #game #status button:last-child{min-width:37px}
+}
+@media(max-width:375px){
+ html[data-input=touch] #game #status button,html[data-input=touch] #game #status #tempo{min-width:37px;padding:0 3px}
+ #game #status>div{font-size:11px}
+ #game #tabs button{font-size:15px}
+}
+@media(max-height:745px) and (max-width:640px) and (orientation:portrait){
+ #game:not(.cinema) #mapControls button:is([data-c=in],[data-c=out]){display:none}
+ #game:not(.cinema) #cinema{top:calc(var(--top) + var(--offset) + 97px + 2 * (var(--tool) + 4px))}
+}
+@media(max-height:580px) and (orientation:landscape){
+ html[data-input=touch] #game{--tool:40px;--top:41px;--groupbar:44px}
+ html[data-input=touch] #game #rail{padding:4px 5px;gap:3px}
+ html[data-input=touch] #game #groups button,html[data-input=touch] #game #tabs button{min-height:40px}
+ #game #mapControls{display:flex;gap:3px}
+ html[data-input=touch] #game #mapControls button:is([data-c=in],[data-c=out]){display:none}
+ #game:not(.cinema) #cinema{top:calc(var(--top) + var(--offset) + var(--inset) + var(--tool) + 3px)}
+ #game #coach{max-width:min(315px,calc(100% - var(--rail) - 176px))}
+ html[data-input=touch] #game #coach{max-width:min(315px,calc(100% - var(--rail) - 105px))}
+ #game #coachTitle{font-size:15px}
+ #game #coachBody{font-size:12px}
+ #game #coach>div{padding:6px 0 7px 8px;gap:3px}
+ #game:has(#coach:not([hidden])) #alerts{top:calc(var(--top) + var(--offset) + 84px)}
+ #game #chartScreen section{width:min(94vw,calc(142dvh - 142px));max-height:99dvh}
+ #game #chartScreen header{padding:3px 8px;gap:10px}
+ #chartScreen .chartKeys{padding:5px}
+ #chartScreen h2{font-size:18px}
+ #game #chartOrders{padding-top:2px}
+ #game #chartOrders button{min-height:36px}
+}
+@media(max-height:380px){
+ #game #map{height:64px}
+ #game #selection .selDetail{min-width:0}
+ #game #selection .selDetail small{white-space:nowrap;max-width:100px}
+}
+@supports(padding:max(0px)){
+ #game #status{padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+ #game #rail{padding-right:max(6px,env(safe-area-inset-right))}
+ #game #coach,#game #groups,#game #mode,#game #selection{left:max(var(--inset),env(safe-area-inset-left))}
+}
+#game #selection>button[data-c=types]{display:none}
+/* A short display keeps formation tabs and commands in two rows. */
+@media(max-height:480px) and (orientation:landscape){
+ #game #selection:has(.subgroup){bottom:calc(var(--lower) + var(--groupbar))}
+ #game #selection .subgroup{display:none}
+ #game #selection:has(.subgroup) .selDetail{display:none}
+ #game #selection>button[data-c=unitFocus]{display:flex;min-width:42px}
+ #game #selection>button[data-c=types]{display:flex;background:#13262d;border:1px solid var(--line);font:12px Ink,sans-serif;min-height:40px;min-width:52px}
+ #game #selection.types .subgroup{display:flex;position:static;min-width:0;max-width:none;flex:1}
+ #game #selection.types .actions{display:none}
+ #game #selection .actions button{height:41px}
+ #game #selection{padding:3px 5px}
+ #game #mode{bottom:calc(var(--lower) + var(--groupbar) + 57px)}
+}
+@media(max-width:640px) and (orientation:portrait){
+ #game #selection .selDetail{padding-bottom:6px;align-self:stretch;gap:7px}
+ #game #selection .selDetail>div{bottom:4px}
+ #game #selection .selDetail strong{white-space:nowrap}
+ #game #selection .selDetail small{min-width:0}
+ #game #selection .actions{scroll-snap-type:x proximity}
+ #game #selection .actions button{scroll-snap-align:start}
+ #game #tabs button{min-width:0}
+ #game #objective em{display:inline;white-space:nowrap;max-width:31vw;text-overflow:ellipsis;overflow:hidden}
+ #game #objective{gap:1.6vw}
+ #game #objective .stand svg{display:none}
+ #game #objective .stand{gap:4px}
+ #game #map{width:105px;height:76px}
+ #game #coach{max-width:calc(100vw - 126px)}
+}
+@media(max-width:470px){
+ #game #status div:has(#cap){display:flex}
+ #game #status div:has(#grid),#game #status div:has(#cap){font-size:11px;letter-spacing:-.45px}
+ #game #status div:has(#grid) svg,#game #status div:has(#cap) svg{width:13px}
+ #game #status>div{flex:1 1 auto}
+ #game #status #guide{min-width:32px}
+ #game #status button:last-child{min-width:36px}
+}
+@media(max-width:365px){
+ #game #status div:has(#cap){display:none}
+}
+
+html:not([data-input=touch]) #game #selection .actions button[data-c=route]{display:none}
+/* A single command strip leaves the actual building site uncovered. */
+#game:has(#mode.siteBar) :is(#groups,#selection,#tips,#coach){display:none!important}
+html #game #mode.siteBar:not([hidden]){
+ position:absolute;top:auto;bottom:var(--lower);left:max(var(--inset),env(safe-area-inset-left));
+ transform:none;display:flex;align-items:center;justify-content:space-between;gap:7px;
+ width:452px;max-width:calc(100% - var(--rail) - var(--inset)*2);padding:6px 7px 6px 14px;
+ box-sizing:border-box;z-index:11;background:#09171df7;box-shadow:0 3px 12px #03081260;
+ border:1px solid #bed3d454;border-left:3px solid var(--team);font:14px/1.2 Ink,sans-serif
+}
+#game #mode.siteBar .groundInfo{min-width:0;flex:1;display:flex;flex-direction:column;gap:3px;margin-right:3px;white-space:normal;overflow-wrap:anywhere}
+#game #mode.siteBar strong{color:#fff;font:18px/1 Bar,sans-serif;letter-spacing:.04em;text-transform:uppercase}
+#game #mode.siteBar #siteResult{font:14px/1.2 Ink,sans-serif;white-space:normal}
+#game #mode.siteBar button{flex:none;height:42px;width:auto;min-width:42px;gap:5px;white-space:nowrap;justify-content:center;border:1px solid #adccdb6b;color:#e9f3f3;padding:5px 10px;font:bold 14px Ink,sans-serif}
+#game #mode.siteBar button:hover{background:#27414e;color:white}
+#game #mode.siteBar button.locate{color:#a2ede8}
+#game #mode.siteBar #approve:not(:disabled){background:#8ef5cf;color:#09211b}
+#game #mode.siteBar #approve:disabled{opacity:.54;cursor:not-allowed}
+#game #mode.siteBar button[data-c=cancel]{padding:4px}
+@media(max-width:790px){
+ html #game #mode.siteBar:not([hidden]){padding:4px 4px 4px 9px;gap:4px}
+ #game #mode.siteBar .groundInfo{min-width:0;flex:1 1 auto;margin:0;white-space:normal}
+ #game #mode.siteBar strong{font-size:16px}
+ #game #mode.siteBar #siteResult{font-size:13px}
+ #game #mode.siteBar button{font-size:13px;padding:4px 7px}
+}
+@media(max-width:500px){
+ html #game #mode.siteBar:not([hidden]){left:5px;width:calc(100% - 10px);max-width:calc(100% - 10px)}
+ #game #mode.siteBar button.locate svg{display:none}
+ #game #mode.siteBar button.locate{min-width:0;padding:4px 6px}
+ #game #mode.siteBar button[data-c=cancel]{min-width:38px}
+ #game #mode.siteBar strong{letter-spacing:0}
+}
+/* The Long Reach */
+#modal .configuration .maps{grid-template-columns:repeat(6,minmax(0,1fr))}
+#modal .configuration .maps button:first-child{grid-column:span 2;position:relative;background:#112730}
+#modal .configuration .maps button:first-child.on{background:#37251e}
+#modal .configuration .maps button:first-child:after{content:'4×';position:absolute;top:4px;right:4px;background:#08151df2;color:#ffd4ab;padding:3px 5px;font:12px Code}
+#modal .foundation{display:flex;align-items:center;gap:12px;background:#142631;padding:9px 12px;border-left:3px solid #ff9055;color:#d7e4e9;font:14px/1.35 Ink,sans-serif}
+#modal .foundation b{font:23px Bar,sans-serif;color:#ffb175}
+#modal .opener:has(.foundation){display:block}
+#game #objective.reach{background:#07161ef7;gap:14px;font:14px Ink,sans-serif;overflow:hidden;height:27px;text-transform:none;letter-spacing:0;white-space:nowrap}
+#game:has(#objective.reach:not([hidden])){--offset:27px}
+#game #objective.reach b{color:#77e2c9;font:14px Code,monospace}
+#game #objective.reach.final b,#game #objective.reach.live b{color:#ffb17b}
+#game #objective.reach span{color:#f5f5eb;overflow:hidden;text-overflow:ellipsis;font-size:14px}
+#game #objective.reach:hover span{color:#ffb17b}
+#game #catalog button.nextBuild:not(.locked,.placing){border-color:#80debf;box-shadow:inset 0 0 0 1px #80debf5c}
+html[data-input=mouse] #selection [data-c=attack] span:after{content:'  A';color:var(--team);font:13px Code,monospace}
+@media(max-width:680px){
+ #modal .configuration .maps{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #modal .foundation{padding:6px 8px;font-size:13px}
+ #game #objective.reach{gap:8px}
+ #game #objective.reach span,#game #objective.reach b{font-size:12px}
+}
+@media(max-width:360px){
+ #game #objective.reach span,#game #objective.reach b{font-size:11px}
+}
+
+#modal .rows select:is([data-pref=quality],[data-pref=ember]){color:#eaf6f6;background:#11222b;border:1px solid #4a636e;border-radius:5px;padding:9px 12px;font:inherit;min-width:42%}
+#modal .detailNote{color:#b4c8d0;font-size:.875rem;line-height:1.45;margin:0 0 12px}
+
+#modal .emberInfo{display:flex;gap:14px;align-items:center;margin:0 0 14px}
+#modal .emberInfo button{padding:11px 13px;font-size:.9rem;flex-shrink:0;color:var(--teal)}
+#modal .emberInfo p{margin:0;font-size:.8rem}
+@media(max-width:460px){#modal .emberInfo{flex-wrap:wrap;gap:9px}#modal .rows select[data-pref=ember]{max-width:56%;padding:8px 5px}}
+
+/* War Room exercises. The countdown is transparent to input. In the bridge
+   exercise a single, stable control takes the place of the field warning. */
+#game #trialOrder{
+ position:absolute;top:calc(var(--top) + var(--offset) + var(--inset));left:var(--inset);
+ max-width:calc(100% - var(--rail) - 80px);min-height:44px;padding:10px 15px;
+ background:#10161af7;color:#fff0d2;border:1px solid #e9b66091;border-left:3px solid #ffd682;
+ font:15px/1.35 Ink,sans-serif;letter-spacing:.02em;box-shadow:0 4px 14px #0006;z-index:8
+}
+#game div#trialOrder{pointer-events:none}
+#game button#trialOrder:hover{background:#3b2c1d;color:#fff}
+#game:has(#trialOrder) #tips,#game.drill :is(#astraWarning,#alarmJump,#groups,#selection,#mode:not(.siteBar)){display:none!important}
+#game:has(#trialOrder) #alerts{top:calc(var(--top) + var(--offset) + var(--inset) + 64px);pointer-events:none}
+#game:not(.drill):has(#astraWarning:not([hidden])) #trialOrder{top:calc(var(--top) + var(--offset) + var(--inset) + 55px)}
+#game .actions button:is([data-c="buy:flak"],[data-c="buy:turret"]){color:#ffce8f}
+#game #alarmJump{min-height:43px}
+#game #tips,#game #alerts,#game #alerts span{pointer-events:none}
+#modal .secondChance,#modal .bridgeDrill{
+ background:linear-gradient(102deg,#52381f55,#271e1536);border:1px solid #d2ae734d;border-left:3px solid #e6b370;
+ padding:15px 17px;margin:12px 0 14px;display:grid;gap:9px
+}
+#modal .secondChance div,#modal .bridgeDrill h3{display:flex;gap:12px;align-items:center;color:var(--amber);font:13px Code,monospace;letter-spacing:.1em;text-transform:uppercase;margin:0}
+#modal .secondChance strong{font:clamp(19px,3.5vh,26px)/1.16 Ink,sans-serif;color:#fff5dc}
+#modal :is(.secondChance,.bridgeDrill,.fieldLog) p{margin:0;font-size:14px;line-height:1.45}
+#modal :is(.secondChance,.bridgeDrill) button{justify-self:start;min-height:44px;gap:10px}
+#modal .fieldLog{margin:0 0 16px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+#modal .fieldLog summary{cursor:pointer;color:#d5d7d7;font:14px/1.4 Ink,sans-serif;padding:13px 0}
+#modal .fieldLog[open]{padding-bottom:12px}
+#modal .fieldLog footer{margin-top:12px;padding:0;border:0}
+@media(max-width:520px),(max-height:480px){
+ #game #trialOrder{font-size:13px;padding:9px}
+ #modal .secondChance,#modal .bridgeDrill{padding:12px;gap:7px}
+ #modal .fieldLog td,#modal .fieldLog th{padding:8px 4px;font-size:13px}
+}
+#game.drill #rail>:not(#drillBrief){display:none!important}
+#game.drill #rail{display:flex;align-items:stretch;justify-content:center}
+#game.drill #drillBrief{padding:18px 6px;display:grid;gap:18px}
+#drillBrief header{justify-content:flex-start;color:var(--team);margin:0;text-transform:uppercase;font:18px Ink,sans-serif}
+#drillBrief ol{display:grid;gap:9px;list-style-position:inside;margin:0;padding:0}
+#drillBrief li{font:14px Code,monospace;color:#b1b5b5;border-bottom:1px solid #9995;padding:9px 0}
+#drillBrief li.now{color:#ffd682;border-color:#ffd682}
+#drillBrief p{font:15px/1.45 Ink,sans-serif;color:#f4ecdf;margin:0}
+@media(max-height:540px),(max-width:640px) and (orientation:portrait){
+ #game.drill #drillBrief{gap:9px;padding:4px 9px}
+ #drillBrief header{font-size:14px}
+ #drillBrief header svg{width:22px;height:22px}
+ #drillBrief li{font-size:13px;padding:3px 0}
+ #drillBrief p{font-size:14px;line-height:1.36}
+}
+@media(max-width:640px) and (orientation:portrait){
+ #drillBrief ol{grid-template-columns:auto auto auto;gap:12px}
+}
+@media(max-width:370px) and (orientation:portrait){
+ #drillBrief header{display:none}
+ #drillBrief li{font-size:12px}
+}
+
+/* Single-pointer selection is available without a timed hold. */
+#game .commandReader {position:absolute;left:0;top:0;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);pointer-events:none}
+#game #mapControls #areaSelect{display:none}
+html[data-input=touch] #game:not(.drill,.reviewing,.cinema) #mapControls #areaSelect{
+ display:flex;position:absolute;top:0;right:calc(100% + 4px);flex-direction:column;gap:1px;
+ font:700 11px Ink,sans-serif;min-width:44px;min-height:44px;color:#ffe0ac;border-color:#dba35c88
+}
+html[data-input=touch] #game #mapControls #areaSelect[aria-pressed=true]{background:#53361c;border-color:#ffdb9f}
+html[data-input=touch] #game:has(#mode:not([hidden],.areaBar)) #mapControls #areaSelect{display:none!important}
+#game #mode.areaBar{font-size:14px;color:#ffdcaa}
+@media(max-height:580px) and (orientation:landscape){
+ html[data-input=touch] #game:not(.drill,.reviewing,.cinema) #mapControls #areaSelect{right:calc(var(--tool) + 4px);top:calc(var(--tool) + 3px)}
+}
+/* Keep the warning above an unsent draft. A tap on Defend is the only
+   thing here that can interrupt the player's current order. */
+#game #alarmJump{
+ z-index:13;top:calc(var(--top) + var(--offset) + var(--inset));left:max(var(--inset),env(safe-area-inset-left));
+ right:auto;bottom:auto;max-width:calc(100% - var(--rail) - 118px);text-align:left;
+ font:700 13px/1.25 Ink,sans-serif;padding:7px 10px;gap:6px;background:#271b16f7
+}
+#game:has(#alarmJump:not([hidden])) :is(#tips,#coach){visibility:hidden}
+#game:has(#alarmJump:not([hidden])) #alerts{top:calc(var(--top) + var(--offset) + var(--inset) + 50px)}
+#game:has(#astraWarning:not([hidden])) #alarmJump{top:calc(var(--top) + var(--offset) + var(--inset) + 54px)}
+#game:has(#astraWarning:not([hidden])):has(#alarmJump:not([hidden])) #alerts{top:calc(var(--top) + var(--offset) + var(--inset) + 104px)}
+@media(max-width:500px){
+ #game #alarmJump{padding:6px 9px;font-size:12px;max-width:calc(100% - 117px)}
+ #game:has(#astraWarning:not([hidden])) #alarmJump{top:calc(var(--top) + var(--offset) + var(--inset) + 62px)}
+}
+/* Leave selection, order editor and portrait tabs entirely unobstructed. */
+#game #performance:not([hidden]){
+ bottom:calc(var(--lower) + var(--groupbar) + 166px);left:max(var(--inset),env(safe-area-inset-left));right:auto;
+ max-width:calc(100% - var(--rail) - 118px);pointer-events:none;padding:5px 8px;line-height:1.3
+}
+#game:has(#selection[hidden]) #performance:not([hidden]){bottom:calc(var(--lower) + var(--groupbar) + 75px)}
+#game:has(#mode.siteBar) #performance:not([hidden]){bottom:calc(var(--lower) + 70px)}
+@media(max-height:480px) and (orientation:landscape){
+ #game #performance:not([hidden]){bottom:calc(var(--lower) + var(--groupbar) + 123px)}
+}
+#modal .bridgeDrill .drillSides{display:flex;gap:7px;flex-wrap:wrap}
+#modal .drillSides button{color:#ffe2b0}
+@media(max-width:520px){
+ #modal .bridgeDrill .drillSides button{width:100%;justify-content:flex-start}
+}
+
+#game .canPage{scroll-padding-right:44px}
+#game #groups.canPage{scroll-padding-left:88px}
+html[data-input] #game #groups button.rowMore,html[data-input] #game #selection :is(.actions,.subgroup) button.rowMore{
+ position:sticky;right:0;z-index:2;flex:0 0 43px;min-width:43px;width:43px;padding:0;
+ color:#ffdb9f;background:#24211e;border:1px solid #d7995480;box-shadow:-7px 0 8px #070b11bb
+}
+#game .rowMore.firstPage svg{transform:rotate(180deg)}
+#game .rowMore:focus-visible{outline-color:#ffd88d}
+html[data-input=touch] #game #selection .actions.canPage button:not(.rowMore){min-width:50px}
+
+/* One illustration in the existing HUD slot, never labels on the units.
+   The tinted glass remains legible over bright terrain without a blur pass. */
+#coachArt,#coach[data-tip="1"] .chord,#coach[data-tip="2"] .lasso{display:none}
+html[data-input=touch] #game #coach:is([data-tip="1"],[data-tip="2"]){
+ display:flex;align-items:center;gap:9px;box-sizing:border-box;
+ width:326px;max-width:calc(100% - var(--rail) - 121px - env(safe-area-inset-left));
+ background:linear-gradient(110deg,#081519ed,#101a20e8);
+ border:1px solid #a8bebd50;border-left:2px solid #f7bf72;border-radius:3px 9px 9px 3px;
+ box-shadow:0 3px 16px #02091040,inset 0 1px #ffffff09;
+ padding:8px 10px 9px 9px
+}
+#game #coach:is([data-tip="1"],[data-tip="2"]) #coachArt{display:block;flex:0 0 54px;width:54px;height:54px}
+#game #coach:is([data-tip="1"],[data-tip="2"])>div{padding:0;gap:5px}
+#game #coach:is([data-tip="1"],[data-tip="2"]) #coachTitle{
+ font:700 14px/1.25 Ink,sans-serif;color:#ffda9b;letter-spacing:.01em;text-transform:none;margin-right:30px
+}
+#game #coach:is([data-tip="1"],[data-tip="2"]) #coachBody{font:14px/1.35 Ink,sans-serif;color:#f5faf8;text-wrap:pretty}
+#game #coach:is([data-tip="1"],[data-tip="2"]) #coachSkip{position:absolute;right:0;top:0;width:44px;height:44px;color:#e7eceb}
+#game:has(#trialOrder) #coach,#game:has(:is(#chartScreen,#techScreen,#orderScreen,#syncNotice):not([hidden])) #coach{display:none!important}
+@media(max-width:470px){
+ #game #coach:is([data-tip="1"],[data-tip="2"]) #coachBody{font-size:13.5px}
+ #game #coach:is([data-tip="1"],[data-tip="2"]) #coachArt{width:49px;height:49px;flex-basis:49px}
+}
+@media(max-width:358px){
+ html[data-input=touch] #game #coach:is([data-tip="1"],[data-tip="2"]){gap:6px;padding:8px 8px 9px 6px}
+ #game #coach:is([data-tip="1"],[data-tip="2"]) #coachArt{width:36px;height:36px;flex-basis:36px}
+ #game #coach:is([data-tip="1"],[data-tip="2"]) #coachTitle{font-size:13px}
+ #game #coach:is([data-tip="1"],[data-tip="2"]) #coachBody{font-size:13px;text-wrap:wrap}
+ #game #coach:is([data-tip="1"],[data-tip="2"]) #coachBody:before{content:"";float:right;width:34px;height:1em}
+}
+@media(prefers-reduced-motion:no-preference){
+ #coach[data-tip="1"] #coachLoop{stroke-dasharray:1 1;animation:coachTrace 4s ease-in-out 2}
+ #coach[data-tip="1"] .press{animation:coachPress 4s ease-in-out 2}
+}
+@keyframes coachTrace{0%,14%{stroke-dashoffset:1}62%,100%{stroke-dashoffset:0}}
+@keyframes coachPress{0%,34%,100%{opacity:.3}13%,22%{opacity:1}}
+
+/* Series 6 · Bulwark openings. The default single-site strip keeps all
+   its original actions. A plan gets its own 44 px controls above the rail. */
+html #game #mode.siteBar:has([data-c="opening:draft"]):not([hidden]){width:572px}
+html #game #mode.siteBar:has([data-c^="opening:"]) button{
+ min-height:44px;min-width:44px;touch-action:manipulation
+}
+#game #mode.siteBar button[data-c="opening:draft"]{border-color:#ffce8d;color:#ffce8d}
+html #game #mode.siteBar.opening55:not([hidden]){
+ width:950px;display:flex;align-items:center;gap:10px;white-space:normal;
+ border-left-color:#ffce8d;background:#101619fa;padding:7px 8px 7px 12px
+}
+#game .openingInfo{
+ flex:1;display:grid;grid-template-columns:1fr auto;align-items:baseline;
+ column-gap:10px;row-gap:5px;color:#f7f4e9;font:13px/1.25 Ink,sans-serif
+}
+#game #mode.siteBar .openingInfo strong{
+ font:700 14px/1.25 Ink,sans-serif;text-transform:none;letter-spacing:0
+}
+#game #openingGap{color:#ffda9c;white-space:nowrap}
+#game #openingReason{grid-column:1/-1;color:#a5f6d9}
+#game #openingReason[data-blocked=yes]{color:#ffb898}
+#game .openingTools{display:flex;gap:5px}
+html #game #mode.siteBar.opening55 button{
+ height:44px;min-width:44px;padding:4px 8px;font-size:13px;color:#e8f2f1;
+ background:#232d32;border-color:#829aa780;transition:none
+}
+html #game #mode.siteBar.opening55 button[data-c="opening:gun"]{gap:1px}
+html #game #mode.siteBar.opening55 button:is(:hover,:focus-visible){border-color:#f7e2bc}
+html #game #mode.siteBar.opening55 button[aria-pressed="true"]{background:#49351a;border-color:#ffce8d;color:#ffe4b9}
+html #game #mode.siteBar.opening55 button[data-c="opening:confirm"]:enabled{background:#9bffde;color:#0c2220;border-color:#9bffde}
+html #game #mode.siteBar.opening55 button:disabled{opacity:.64}
+#game:has(#mode.opening55) #performance{visibility:hidden}
+@media(max-width:1250px){
+ html #game #mode.siteBar.opening55:not([hidden]){width:606px;flex-direction:column;align-items:stretch;gap:6px;padding:6px}
+ #game .openingInfo{column-gap:5px;row-gap:3px}
+ #game .openingTools{gap:4px}
+ html #game #mode.siteBar.opening55 button{flex:1 0 auto;padding:4px 6px}
+}
+@media(max-width:819px){
+ #game .openingTools{display:grid;grid-template-columns:1.28fr 1fr .83fr .92fr .94fr}
+ html #game #mode.siteBar.opening55:not([hidden]){width:430px}
+ html #game #mode.siteBar.opening55 button{padding:3px;font-size:13px}
+ #game .openingTools button[data-c="opening:gun"]{grid-column:1/3}
+ #game .openingTools button[data-c="opening:confirm"]{grid-column:3/5}
+}
+@media(max-width:630px){
+ html #game #mode.siteBar:has([data-c="opening:draft"]):not([hidden]){flex-wrap:wrap;justify-content:flex-start}
+ #game #mode.siteBar:has([data-c="opening:draft"]) .groundInfo{
+  flex:0 0 100%;flex-direction:row;align-items:center;justify-content:space-between;gap:4px
+ }
+ #game #mode.siteBar:has([data-c="opening:draft"]) .groundInfo strong{white-space:nowrap}
+ #game #mode.siteBar:has([data-c="opening:draft"]) button:not([data-c=cancel]){flex:1 0 auto}
+ #game #mode.siteBar:has([data-c="opening:draft"]) #siteResult{text-align:right}
+}
+@media(max-width:500px){
+ html #game #mode.siteBar.opening55:not([hidden]){width:calc(100% - 10px)}
+ #game #mode.siteBar .openingInfo strong{font-size:13px}
+}
+@media(max-width:359px){
+ #game #mode.siteBar .openingInfo strong,#game #openingGap{font-size:12px}
+ html #game #mode.siteBar.opening55 button{font-size:12px}
+}
+
+/* Selection context, clear of the click surface and the alarm channel. */
+#game #selection #townBrief55{
+ position:absolute;left:0;bottom:calc(100% + 5px);width:max-content;
+ max-width:min(500px,calc(100vw - var(--rail) - 2 * var(--inset)));
+ background:#101819f5;color:#f7ecdb;border-left:3px solid #ffce8d;
+ padding:7px 9px;font:13px/1.35 Ink,sans-serif;white-space:normal;
+ pointer-events:none
+}
+#game #townBrief55:empty,#game:has(#mode:not([hidden])) #townBrief55{display:none}
+#game #selection:has(#townBrief55) .actions button{min-height:44px}
+@media(max-height:500px){
+ #game #selection #townBrief55{font-size:12px;padding-block:4px}
+ #game:has(:is(#alarmJump,#astraWarning):not([hidden])) #townBrief55{display:none}
+}

@@ -1,0 +1,239 @@
+{
+  "name": "2086",
+  "edition": "2026-12-20",
+  "index": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/library/index.json",
+  "library": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/library/",
+  "screeningRoom": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/",
+  "game": "https://riftline-skirmish.architects629546.chatgpt.site/",
+  "roadmap": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/roadmap/",
+  "filmDownloads": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/downloads/",
+  "films": [
+    {
+      "title": "The Wars Before Us",
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/wars-before-us/",
+      "subtitles": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/wars-before-us-r11.vtt",
+      "shots": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/boards/wars-before-us-r11.json",
+      "stream": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/wars-before-us-r11/play.m3u8"
+    },
+    {
+      "title": "The Seventh Day",
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/seventh-day/",
+      "subtitles": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/seventh-day-r7.vtt",
+      "shots": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/boards/seventh-day-r7.json",
+      "stream": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/seventh-day-r7/play.m3u8"
+    },
+    {
+      "title": "The Twelfth Egg",
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/the-twelfth-egg/",
+      "subtitles": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/the-twelfth-egg-r1.vtt",
+      "shots": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/boards/the-twelfth-egg-r1.json",
+      "stream": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/the-twelfth-egg-r1/play.m3u8"
+    },
+    {
+      "title": "Six Seconds",
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/six-seconds/",
+      "subtitles": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/six-seconds-r1.vtt",
+      "shots": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/boards/six-seconds-r1.json",
+      "stream": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/six-seconds-r1/play.m3u8"
+    },
+    {
+      "title": "Talk Me In",
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/talk-me-in/",
+      "subtitles": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/talk-me-in-r1.vtt",
+      "shots": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/boards/talk-me-in-r1.json",
+      "stream": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/talk-me-in-r1/play.m3u8"
+    },
+    {
+      "title": "Terms of Surrender",
+      "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/terms-of-surrender/",
+      "subtitles": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/terms-of-surrender-r1.vtt",
+      "shots": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/boards/terms-of-surrender-r1.json",
+      "stream": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/terms-of-surrender-r1/play.m3u8"
+    }
+  ],
+  "campaignStudio": "https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/",
+  "books": [
+    {
+      "title": "2086",
+      "url": "https://cinema-books.architects629546.chatgpt.site/2086.pdf",
+      "format": "application/pdf",
+      "bytes": 18506917,
+      "sha256": "bca6fc6cffb6ab80c6d7d0c607097414b7dc85220f59e46a2019428ef44d29dc",
+      "pages": 47,
+      "text": {
+        "title": "2086 • text",
+        "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/library/2086.txt",
+        "format": "text/plain",
+        "bytes": 22144,
+        "sha256": "18c0b57f2dc7594550ac1c6b55d50a3387be3b97a5ba35e94391886277e0034f"
+      },
+      "reader": "https://cinema-books.architects629546.chatgpt.site/read/",
+      "chapters": [
+        {
+          "title": "The War We Remembered",
+          "years": "2084–85",
+          "url": "https://cinema-books.architects629546.chatgpt.site/read/#p5"
+        },
+        {
+          "title": "Those Who Came Before",
+          "years": "2086",
+          "url": "https://cinema-books.architects629546.chatgpt.site/read/#p18"
+        },
+        {
+          "title": "The Hidden God",
+          "years": "2087",
+          "url": "https://cinema-books.architects629546.chatgpt.site/read/#p32"
+        }
+      ]
+    },
+    {
+      "title": "Brand identity and logo",
+      "url": "https://cinema-books.architects629546.chatgpt.site/identity.pdf",
+      "format": "application/pdf",
+      "bytes": 5736505,
+      "sha256": "48bbfa4e35fafd32e2c9d29cd4a5ddb1ce328016ab001d3debaf85190531ddde",
+      "pages": 19,
+      "text": {
+        "title": "Brand identity and logo • text",
+        "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/library/identity.txt",
+        "format": "text/plain",
+        "bytes": 7178,
+        "sha256": "3df81a0361135132d4871a10e8f93df656abf3635a44668812336d67256d18f8"
+      }
+    },
+    {
+      "title": "What an order leaves behind",
+      "url": "https://cinema-books.architects629546.chatgpt.site/campaign.pdf",
+      "format": "application/pdf",
+      "bytes": 19695342,
+      "sha256": "382cfd5d5da0f5ac9d46fe37c6971b23e822e05c0f399b1e8b77d9afb9dfce7c",
+      "pages": 32,
+      "text": {
+        "title": "What an order leaves behind • text",
+        "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/library/campaign.txt",
+        "format": "text/plain",
+        "bytes": 12606,
+        "sha256": "db4ec41e64903d7bc9dd4fb77ed9119fc140265d7c90ba1913ffa85e3c5be584"
+      }
+    }
+  ],
+  "worldModel": {
+    "title": "2086 • World ontology",
+    "url": "https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/library/world.json",
+    "format": "application/ld+json",
+    "bytes": 90842,
+    "sha256": "50fc08799ea27961a05d3f85ef6974efda20317e421060ec0d671ac2664d4d73"
+  },
+  "assets": [
+    {
+      "title": "Marks, type, licences and sound",
+      "url": "https://cinema-books.architects629546.chatgpt.site/identity.zip",
+      "format": "application/zip",
+      "bytes": 1214850,
+      "sha256": "c749aad74ddbd18bf4781b3732ad6fe04c0111268fa7443e870f95ef82cd7fe3",
+      "contents": [
+        "2086/01_Marks/2086-Fortress.png",
+        "2086/01_Marks/2086-Numerals-Ink.png",
+        "2086/01_Marks/2086-Numerals-Ink.svg",
+        "2086/01_Marks/2086-Numerals-Ivory.png",
+        "2086/01_Marks/2086-Numerals-Ivory.svg",
+        "2086/01_Marks/2086-Title-Ink.png",
+        "2086/01_Marks/2086-Title-Ink.svg",
+        "2086/01_Marks/2086-Title-Ivory.png",
+        "2086/01_Marks/2086-Title-Ivory.svg",
+        "2086/01_Marks/Meridian.svg",
+        "2086/01_Marks/favicon.svg",
+        "2086/01_Marks/foundry.svg",
+        "2086/01_Marks/helix.svg",
+        "2086/01_Marks/kestrel.svg",
+        "2086/01_Marks/numerals.svg",
+        "2086/01_Marks/orbital.svg",
+        "2086/02_Sound/Foundry-move.wav",
+        "2086/02_Sound/Helix-move.wav",
+        "2086/02_Sound/Kestrel-move.wav",
+        "2086/03_Type/BarlowCondensed_700Bold.ttf",
+        "2086/03_Type/DMMono_400Regular.ttf",
+        "2086/03_Type/Inter_400Regular.ttf",
+        "2086/03_Type/Inter_700Bold.ttf",
+        "2086/03_Type/Lora.txt",
+        "2086/03_Type/Lora_400Regular.ttf",
+        "2086/03_Type/Lora_400Regular_Italic.ttf",
+        "2086/03_Type/barlow-condensed.txt",
+        "2086/03_Type/dm-mono.txt",
+        "2086/03_Type/inter.txt"
+      ]
+    },
+    {
+      "title": "Helix",
+      "url": "https://cinema-books.architects629546.chatgpt.site/campaign-helix.zip",
+      "format": "application/zip",
+      "bytes": 18303740,
+      "sha256": "47bfe6f82eb1cefd4b3f1e73287671636067c13124e227f5e49614e8e36e959d",
+      "contents": [
+        "2086/Campaign_Helix/Artwork/01_Object_Helix.png",
+        "2086/Campaign_Helix/Artwork/04_Portrait_Helix.png",
+        "2086/Campaign_Helix/Artwork/07_Print_The_Coat.png",
+        "2086/Campaign_Helix/Editable/01_Object_Helix.svg",
+        "2086/Campaign_Helix/Editable/04_Portrait_Helix.svg",
+        "2086/Campaign_Helix/Editable/07_Print_The_Coat.svg",
+        "2086/Campaign_Helix/Proofs/01_Object_Helix.jpg",
+        "2086/Campaign_Helix/Proofs/04_Portrait_Helix.jpg",
+        "2086/Campaign_Helix/Proofs/07_Print_The_Coat.jpg"
+      ]
+    },
+    {
+      "title": "The Foundry",
+      "url": "https://cinema-books.architects629546.chatgpt.site/campaign-foundry.zip",
+      "format": "application/zip",
+      "bytes": 18895793,
+      "sha256": "9d5cebef0ced1a2c35c3d578b25288a950f12e2bc0bbf1be90504df62ff96ad8",
+      "contents": [
+        "2086/Campaign_Foundry/Artwork/02_Object_Foundry.png",
+        "2086/Campaign_Foundry/Artwork/05_Portrait_Foundry.png",
+        "2086/Campaign_Foundry/Artwork/08_Print_The_Hand.png",
+        "2086/Campaign_Foundry/Editable/02_Object_Foundry.svg",
+        "2086/Campaign_Foundry/Editable/05_Portrait_Foundry.svg",
+        "2086/Campaign_Foundry/Editable/08_Print_The_Hand.svg",
+        "2086/Campaign_Foundry/Proofs/02_Object_Foundry.jpg",
+        "2086/Campaign_Foundry/Proofs/05_Portrait_Foundry.jpg",
+        "2086/Campaign_Foundry/Proofs/08_Print_The_Hand.jpg"
+      ]
+    },
+    {
+      "title": "Kestrel",
+      "url": "https://cinema-books.architects629546.chatgpt.site/campaign-kestrel.zip",
+      "format": "application/zip",
+      "bytes": 19922762,
+      "sha256": "1d6a5847a6f27748320a64a303a570f7c0aa2171faac8368a6c32b25b7cbca5a",
+      "contents": [
+        "2086/Campaign_Kestrel/Artwork/03_Object_Kestrel.png",
+        "2086/Campaign_Kestrel/Artwork/06_Portrait_Kestrel.png",
+        "2086/Campaign_Kestrel/Artwork/09_Print_The_Crossing.png",
+        "2086/Campaign_Kestrel/Editable/03_Object_Kestrel.svg",
+        "2086/Campaign_Kestrel/Editable/06_Portrait_Kestrel.svg",
+        "2086/Campaign_Kestrel/Editable/09_Print_The_Crossing.svg",
+        "2086/Campaign_Kestrel/Proofs/03_Object_Kestrel.jpg",
+        "2086/Campaign_Kestrel/Proofs/06_Portrait_Kestrel.jpg",
+        "2086/Campaign_Kestrel/Proofs/09_Print_The_Crossing.jpg"
+      ]
+    }
+  ],
+  "shortFilms": [
+    {
+      "title": "The Meridian",
+      "url": "https://cinema-books.architects629546.chatgpt.site/meridian.mp4",
+      "format": "video/mp4",
+      "bytes": 1149390,
+      "sha256": "85a5744ac29ba36d3ac282c778b31e2cb5a23e5110bb130ebdc9c39b3e0f0e09"
+    },
+    {
+      "title": "The Crossing",
+      "url": "https://cinema-books.architects629546.chatgpt.site/crossing.mp4",
+      "format": "video/mp4",
+      "bytes": 13539211,
+      "sha256": "1aaf0f7aec515c878cb8cb0c911153eaa9480211f3b3e641830f3f6366fcd4d1"
+    }
+  ],
+  "use": "Read the model status on each entry. Keep story proposals separate from film testimony and observed game outcomes. Each replay is scoped to its history. Fetch this index for current file links and hashes.",
+  "publicationFiles": "https://cinema-books.architects629546.chatgpt.site/"
+}

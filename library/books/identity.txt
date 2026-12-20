@@ -1,0 +1,603 @@
+42 SYSTEM
+
+/
+
+EXPLORATION
+
+01
+
+Brand identity
+and logo
+BOOK I
+
+/
+
+19 DEC 2026
+
+“By the time I took command,
+the war was old enough to wear.”
+HELIX
+
+/
+
+THE WARS BEFORE US
+
+POSITIONING
+
+/
+
+PROPOSED
+
+I
+
+/
+
+03
+
+You inherit a war.
+Someone inherits yours.
+
+THE GAME
+
+THE PLAYER
+
+In The Wars Before Us, three armies fight in real
+time. Build a base, take command and uncover
+an older war beneath the one you are fighting.
+
+For players who replay a battle in their heads, 2086
+lets them go back to the order they keep thinking
+about and see what else could have happened.
+
+ETHOS
+
+/
+
+THREE COMMITMENTS
+
+I
+
+/
+
+04
+
+What deserves to survive a battle?
+
+Remember the person.
+
+Respect the mystery.
+
+Trust the player.
+
+The first test of a mechanical hand
+is whether it can hold an egg. At the
+funeral, it holds a hand. Give a
+machine a human reason to exist.
+
+Under the ice, a second column
+moves. Its gun fires six seconds
+early. Show the impossible detail
+clearly enough for two players to
+disagree about it.
+
+Dropping a bridge stops armour and
+opens the channel. Let the player
+command each side before
+deciding who won.
+
+BRAND ARCHITECTURE
+
+I
+
+/
+
+FRANCHISE
+
+Say “twenty eighty-six”. The four numerals sign
+the whole world, including its films, game and
+future titles.
+
+FIRST GAME
+
+Use the full title at first contact. The origin film
+shares the game’s name.
+
+THREE COMMANDS WITHIN ONE WORLD
+
+Helix
+
+The Foundry
+
+Kestrel
+
+Keepers of the Dead
+
+Cult of the Eternal Flame
+
+The Fleet Without a Shore
+
+WATCH ORIGIN FILM
+
+WATCH ORIGIN FILM
+
+WATCH ORIGIN FILM
+
+05
+
+EXISTING ARTWORK
+
+/
+
+FILM
+
+The fortress spells the year.
+PLAY THE TITLE SEQUENCE
+
+I
+
+/
+
+06
+
+Give the reveal a full frame. The lights come on
+inside the zero before the title appears. Keep the
+sky, ground and shadow intact.
+
+EXISTING ARTWORK
+
+/
+
+GAME
+
+I
+
+The meridian sits inside the zero.
+Keep the amber stroke when the fortress gives way to the flat wordmark. Its angle
+gives the eye a direction before a single unit moves.
+
+GAME SOURCE
+
+/
+
+UI.JS
+
++
+
+FIRSTLIGHT.CSS
+
+/
+
+07
+
+PROPOSED TITLE LOCKUP
+
+/
+
+CONSTRUCTION
+
+I
+
+/
+
+08
+
+One lockup for the first game.
+25 UNITS
+
+25 UNITS
+18-UNIT CAPS
+
+ONE MEASURE
+
+ONE RELATIONSHIP
+
+Use the 460-unit master. Leave 25 units clear on all
+four sides, equal to a quarter of the zero’s width.
+
+Set the title 25 units below the numerals. Lora
+capitals echo the film lettering. The supplied outlines
+fix the spacing.
+
+USE BY SIZE
+
+/
+
+PROPOSED SCREEN THRESHOLDS
+
+I
+
+/
+
+09
+
+Keep the name readable.
+
+276 PX AND UP
+
+110 TO 275 PX
+
+BELOW 110 PX
+
+Full title
+
+Numerals
+
+Orbital symbol
+
+Use on a store page or at first
+contact when the fortress has too
+much detail. The title capitals are
+about 11 px high at this size.
+
+Use after the audience has met the
+game. At 110 px the amber stroke is
+just over one pixel wide.
+
+Use the orbit for a known game icon
+or navigation. Keep the name
+beside it when the context is new.
+
+On light stock use the single-ink version. On dark ground use ivory and amber.
+At small sizes, remove the subtitle before reducing it further.
+
+COLOUR
+
+/
+
+EXISTING DIGITAL PALETTE
+
+I
+
+The warmest thing in the frame
+should mean something.
+
+NIGHT
+
+IVORY
+
+AMBER
+
+SEA GLASS
+
+#080B0D
+
+#F5EFE4
+
+#EFB16A
+
+#86DBD2
+
+Ground
+
+Reading
+
+Decision
+
+Game information
+
+THE NUMERALS RETAIN THEIR ORIGINAL IVORY
+
+/
+
+#F6F0E4
+
+/
+
+10
+
+TYPOGRAPHY
+
+/
+
+A VOICE FOR EACH JOB
+
+I
+
+/
+
+He’d have seen the runway.
+So would their guns.
+LORA REGULAR + ITALIC
+
+/
+
+PROPOSED EDITORIAL PAIR
+
+HOLD THE SHORE
+EGYPT
+
+/
+
++04.5 S
+
+Send one unit to cover the pickup.
+WORDS FROM TALK ME IN
+
+BARLOW CONDENSED BOLD
+
+An order a player can scan while the battle moves.
+
+DM MONO REGULAR
+
+Times, coordinates, names and the source of a claim.
+
+INTER REGULAR
+
+Instructions, mechanics and explanations at reading
+size.
+
+11
+
+PHOTOGRAPHY
+
+/
+
+THE SCALE OF AN ORDER
+
+I
+
+/
+
+Find the person inside the machine.
+
+Start at the switch.
+
+Pull back to the fleet.
+
+Keep a fingertip, worn metal and a practical light in
+the same plane. A choice should feel within reach.
+
+Keep the same cold light as the scale changes. A
+runway carried out to sea answers the one she had to
+leave dark.
+
+12
+
+I
+
+/
+
+13
+
+Helix
+Keepers of the Dead
+WHO GETS REMEMBERED?
+
+A sister takes command in the coat her brother left
+behind. She recognises the same cut on the other
+side of the water.
+
+IN PLAY
+
+A Mole travels beneath the front and opens a factory
+on clear ground. Let the viewer hear it before they see
+it.
+
+WATCH THE WARS BEFORE US
+
+I
+
+/
+
+14
+
+The Foundry
+Cult of the Eternal Flame
+WHAT CAN A MACHINE HOLD?
+
+The Conciliator’s master lost a hand building a hall.
+The proof of the replacement is how gently it can
+hold an egg.
+
+IN PLAY
+
+A Goliath leaves a road behind it. Stay on the soldiers
+following the tank long enough to see who benefits.
+
+WATCH THE TWELFTH EGG
+
+I
+
+/
+
+15
+
+Kestrel
+The Fleet Without a Shore
+WHO GETS TO COME HOME?
+
+Her father had eleven minutes of fuel. Lighting the
+runway would have shown their guns the way in, too.
+Now she takes her runways to sea.
+
+IN PLAY
+
+A Halcyon can move the landing deck closer to its
+Shrikes. Follow a returning pilot all the way to the
+deck.
+
+WATCH TALK ME IN
+
+SOUND AND MOTION
+
+/
+
+THE MOVE ORDER
+
+One interval.
+Three armies.
+
+I
+
+/
+
+The game’s Move cue rises a fifth. Its second
+note starts 40 milliseconds after the first. Each
+army gives that interval a different sound.
+
+HELIX
+
+FOUNDRY
+
+KESTREL
+
+Glass doublet
+
+Sprung iron key
+
+Air whistle
+
+#CCA0FF
+
+#FF774A
+
+#3EDDD5
+
+At the cut from film to play, sound the receiving faction’s Move cue once. In the Crossing study, the picture
+passes from Helix to Kestrel. Listen for air as the carrier enters.
+
+16
+
+IDENTITY INTO EXPRESSION
+
+/
+
+PROPOSED USE
+
+I
+
+/
+
+A stroke becomes a route.
+
+1
+
+THE ZERO
+
+The original vector rises 37 units for every
+18 it moves to the right, about 26° from
+vertical.
+
+2
+
+STROKE
+
+Use it once, where
+the order changes
+the scene.
+3
+
+RUNWAY
+
+Keep that angle exact in flat artwork. In a photograph, let perspective bend it. The stitch, the
+light and the carrier’s deck should belong to the scene even if the logo is covered.
+
+17
+
+MOTION STUDY
+
+/
+
+THE MERIDIAN
+
+I
+
+/
+
+The crossing becomes the signature.
+
+0.42 S
+
+/
+
+THE GAP
+
+1.75 S
+
+/
+
+THE ROUTE
+
+2.04 S
+
+/
+
+THE CHANNEL
+
+3.04 S
+
+/
+
+THE STROKE
+
+3.83 S
+
+/
+
+THE NUMERALS
+
+5.62 S
+
+/
+
+THE TITLE
+
+Close the frame around the water. Let the amber channel contract into its original position in the zero. The
+Kestrel Move sound lands as the numerals appear.
+
+18
+
+STEWARDSHIP
+
+/
+
+DEVELOPMENT 01
+
+I
+
+/
+
+19
+
+What stays fixed. What is on trial.
+Existing identity
+
+The franchise name, first game title, fortress reveal, flat numerals,
+orbital symbol, faction marks and Move sounds come from the game
+and films.
+
+Proposed standards
+
+The flat title lockup, one-ink version, spacing, screen thresholds and
+Lora pairing are working proposals. Check the smallest uses on a phone
+and in print.
+
+Campaign studies
+
+The three portraits, material photographs and prints are new concept
+art. A stitch, eclipse or runway may change with the story. The numerals
+stay intact.
+
+GAME
+
+/
+
+42 SYSTEM
+
+5.9
+
+/
+
+SIX FILMS
+
+CI ENGINEERING REV. 04
+
+R&D ROADMAP
+
+/
+
+19 DECEMBER 2026
+
+CAMPAIGN HANDOFF
+
+

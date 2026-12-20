@@ -1,0 +1,76 @@
+/* A fixed entry at the head of the scrollable squad row also works on
+   screens whose operating system reserves multi-finger gestures. */
+#game #groups #dispatch {
+ position:sticky;left:0;z-index:1;gap:7px;flex:none;padding:6px 12px;
+ background:linear-gradient(120deg,#30261e,#151819);box-shadow:4px 0 10px #0006;
+ color:var(--amber,#efb16a);border-color:#eeb57999;font:bold 14px Ink,sans-serif
+}
+#game #groups #dispatch:hover{background:#463729;border-color:#efb16a}
+#orderScreen {
+ position:absolute;inset:0;z-index:38;display:grid;place-items:center;padding:10px;
+ background:radial-gradient(ellipse,#04070847,#080a0cad);overscroll-behavior:contain
+}
+#orderScreen .orderPanel {
+ display:flex;flex-direction:column;min-height:0;max-height:100%;width:min(430px,100%);max-width:100%;
+ background:var(--filmgrain,none),linear-gradient(140deg,#1d2123fa,#0c1011fc 88%);
+ color:var(--ivory,#f5efe4);border:1px solid #d5bd954d;border-top:2px solid var(--amber,#efb16a);
+ box-shadow:0 16px 60px #0008;overflow:hidden;animation:orderReveal .15s ease-out both
+}
+@keyframes orderReveal{from{opacity:.4;transform:translateY(7px)}to{opacity:1;transform:none}}
+#orderScreen .orderHeading{display:flex;align-items:center;justify-content:space-between;padding:16px 17px 13px 20px;border-bottom:1px solid #e4dbbc24}
+#orderScreen .orderHeading small,#orderScreen .orderSection>strong {
+ display:block;color:var(--amber,#efb16a);font:12px/1.4 Code,monospace;letter-spacing:.13em;text-transform:uppercase
+}
+#orderScreen .orderHeading strong{display:block;font:bold 21px/1.26 Ink,sans-serif;letter-spacing:-.02em;margin-top:3px}
+#orderScreen .orderList{overflow:auto;overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:#867c6b transparent;padding:0 19px 18px}
+#orderScreen .orderSection>strong{margin:14px 0 7px;color:#d3ccc1;letter-spacing:.09em}
+#orderScreen .orderSection>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+#game #orderScreen button {
+ border:1px solid #e5decb28;border-radius:3px;min-height:46px;justify-content:flex-start;
+ font:14px/1.25 Ink,sans-serif;text-align:left;gap:10px;padding:7px 12px;color:#eeeae1;
+ background:linear-gradient(125deg,#fff1,#fff0 80%),#fafbf807;touch-action:manipulation
+}
+#game #orderScreen .orderHeading button{width:43px;min-height:43px;justify-content:center;padding:0}
+#game #orderScreen button svg{color:var(--amber,#efb16a)}
+#game #orderScreen button b{margin-left:auto;color:var(--teal,#94e1d8);font:13px Code,monospace}
+#game #orderScreen button:is(:hover,:focus-visible,[aria-pressed=true]){border-color:#efb16ac9;background:#efb16a21}
+#game #orderScreen .orderTypes{display:flex;gap:5px;overflow:auto;margin-top:10px;scrollbar-width:thin}
+#game #orderScreen .orderTypes button{white-space:nowrap;font-size:13px;flex-shrink:0}
+#game #orderScreen button[data-c="orders:close"]:focus:not(:focus-visible){outline:0}
+#game #mode.wayBar:not([hidden]) {
+ display:flex;align-items:center;justify-content:space-between;gap:6px;padding:4px 5px 4px 10px;
+ border:1px solid #efb16a80;background:#111619f5;z-index:6
+}
+#game #mode.wayBar span{min-width:0;flex:1 1 auto;margin-right:3px}
+#game #mode.wayBar button{flex:none;width:auto;min-width:43px;height:42px;padding:4px 8px}
+#game #mode.wayBar button[data-c=goRoute]{background:var(--amber,#efb16a);color:#151718;border-color:#efb16a;font-weight:bold}
+#game #mode.wayBar button[data-c=cancel]{padding:4px}
+@media(max-height:500px){
+ #orderScreen .orderPanel{width:min(580px,100%)}
+ #orderScreen .orderHeading{padding:5px 12px 5px 16px}
+ #orderScreen .orderHeading>div{display:flex;align-items:center;gap:16px}
+ #orderScreen .orderHeading strong{font-size:17px;margin:0}
+ #orderScreen .orderList{padding:0 12px 10px}
+ #orderScreen .orderSection>strong{margin:8px 0 3px}
+ #orderScreen .orderSection>div{grid-template-columns:repeat(3,minmax(0,1fr))}
+ #game #orderScreen button{font-size:13px;padding:6px 8px;gap:7px;min-height:43px}
+}
+@media(max-width:405px){
+ #orderScreen .orderList{padding:0 10px 12px}
+ #orderScreen .orderHeading{padding:10px}
+ #game #orderScreen button{font-size:13px;gap:6px;padding:6px}
+ #game #groups #dispatch{font-size:13px;gap:5px;padding:5px 8px}
+ #game #mode.wayBar:not([hidden]){max-width:calc(100% - 14px)}
+}
+html[data-input=touch] #game #groups #dispatch{min-height:43px}
+@media(prefers-reduced-motion:reduce){#orderScreen .orderPanel{animation:none}}
+@media(min-width:585px) and (max-height:500px) {
+ #orderScreen .orderSection>div{grid-template-columns:repeat(4,minmax(0,1fr))}
+ #game #orderScreen .orderSection button{padding:5px 6px;gap:6px}
+ #game #orderScreen .orderSection button b{font-size:12px}
+}
+#game #catalog button.captured:not([data-c^="locate:"]) {
+ border-color:var(--amber,#efb16a);box-shadow:inset 0 2px 0 #efb16a70;
+ background:radial-gradient(ellipse at 55% 35%,#504234,#211f1b 78%,#161816)
+}
+#game #catalog button.captured span{color:#ffd29e}

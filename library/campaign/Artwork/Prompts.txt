@@ -1,0 +1,38 @@
+2086  /  The Wars Before Us
+Built-in ImageGen · Original concept artwork. Source frames from the campaign films. Final type, animation, music and gameplay added separately.
+
+COMMANDERS
+
+Use case: ads-marketing. A horizontal 16:9 premium cinema poster plate, entirely wordless. The character on our first reference must be identically recognisable, same age, precise head shape, skin and facial features or mask, hair, clothes. Second reference is the personal talisman. Create an iconic, startling photographic visual metaphor, in-camera illusion, real 65mm cinema still, reserved, intimate, grief as subtext. Extreme fidelity of surfaces. Careful period military tailoring, softly slanting rim light, storm blacks, fine copper highlights. The main subject, head and relevant object must be clustered in the RIGHT 55% of the frame centred around x=70%. Left 42% entirely negative space, nearly black rain and smoke with minimal details, reserved for typography to be added later. Fill frame, no borders, no text, no logos, no labels. 
+
+Helix   91s + 21s  The woman Helix stares straight out with silver short hair and the weathered frozen coat. The wool of her vast shoulder becomes a rolling grey black sea, the parallel silver rank bars become the wakes of two tiny lines of soldiers walking ashore through icy surf. A single button shines dimly. Keep her actual face clearly recognisable.
+
+Foundry   33s + 20s  The Conciliator in his exact dark spherical engraved gilt helmet with flat eye slit and high black robes. Like the second reference a black articulated prosthetic hand in serious closeup at chest height cups one small almost luminous perfect unbroken white egg. Its warm reflection on the mask is an eclipse. No eyes through the thin slot. Preserve design and scale.
+
+Kestrel   78s + 86s  The Kestrel admiral in profile facing right. Short graying textured hair, precise facial proportions and age, dark wet pea coat with sea green bars. Make the edge of the greatcoat collar seamlessly become a wet miniature carrier runway receding into the rain along her shoulder, lined with tiny amber lights, one tiny plane coming in to land in the distance. The two images blend with photographic precision.
+
+MUSEUM PLATES
+
+Use case: illustration-story. Make ONE wide landscape 3:2 technical cutaway illustration of the single fictional game vehicle identified below in our attached 2086 film contact sheet. The reference is ONLY to identify the ONE vehicle at the indicated frame and the visual finish. Ignore all other panels. Museum-quality painted scientific illustration of an impossible machine, displayed like an artefact after the war. Isolated on absolutely uniform solid near-black (#06090b), no floor, no landscape or scenery, no weather, no horizon. Exactly one huge complete object in an oblique SIDE view with its front pointing LEFT, horizontally centered, visible nose to tail within the middle 88% of the image width, with generous empty space above and below and clear margin at both ends. A cutaway on the near side removes a large portion of cladding to expose detailed imagined cross sections, jewel-like illuminated interior bays with tiny warm amber work lamps, galleries, insulating ribs and enigmatic futuristic chambers, worn exterior paint, pale silver edge light, high tactile contrast on graphite, hand painted cut edges, like an exquisite encyclopaedia plate. Keep the outer contour legible. Not a diagram for construction. No letters, no labels, no words, no lines or numbers, no HUD, no borders or panels, no logos. Pure transparent-looking black around the silhouette. Subject: 
+
+Mole at frame marked 151. Helix tunneling factory, corkscrew conical excavator head on an industrial cylindrical body beside purple optical bands. Lay this machine horizontally drill tip to left in cutaway. Suggest folded factory arches inside.
+
+Veil at frame marked 125. Helix stealth manta aircraft. Violet wing trails, broad, elegant triangular swept-back wings and a pointed tip. Show from above in three-quarter view.
+
+Undertow at frame marked 131. Helix stealth submarine. Low razor dorsal fin. Dark elongated hydrodynamic silhouette in profile, muted violet piping.
+
+Goliath at frame marked 93. Foundry Goliath land dreadnought, giant red and charcoal squat tracked twin barrel tank, chunky armoured hull and power bogies.
+
+Bellwether at frame marked 119. Foundry armoured dirigible, huge rust-striped long cylindrical gas envelope with industrial lower hull and small tail fins. Its silhouette should read as a colossal rigid airship.
+
+Breaker at frame marked 115. Foundry heavy icebreaker, bright oxidized red stripe on a huge near-black steel slab-sided ocean ship. High blunt bow, heavy industrial forward decks. Show full profile.
+
+Peregrine at frame marked 85. Kestrel amphibious hover tank with catamaran side floats and short centre mounted turret and flat broad glacis. Worn turquoise racing stripe on steel and small jet of white light.
+
+Shrike at frame marked 69. Kestrel interceptor aircraft, agile triangular delta dark graphite jet, two engines, swept back wings tipped in sea-green, powerful, beautiful. Seen obliquely from above.
+
+Halcyon at frame marked 63. Kestrel fleet carrier, long heavy battleship with open green glowing hangar and flat runway, old teal bands on sides and a tiny jet on the main deck for scale.
+
+GOLIATH REVISION
+
+Precisely edit this fictional 2086 Goliath museum cutaway by removing the ONE errant third barrel which sticks diagonally towards the upper right. There must only be the TWO parallel cannons already pointing LEFT on the turret. Restore uninterrupted steel armour where the stray third barrel was, in the same dark rust red paint. The cutaway silhouette, perspective, black background, scale, galleries, lighting, margins, turret, tanks tracks and rest of the vehicle remain unchanged. No text.

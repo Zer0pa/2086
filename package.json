@@ -1,0 +1,13 @@
+{
+  "name": "2086-crossing-lines",
+  "version": "6.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node standalone/serve.mjs",
+    "test": "node standalone/test.mjs"
+  }
+}

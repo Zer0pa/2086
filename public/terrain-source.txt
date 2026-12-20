@@ -1,0 +1,18 @@
+Ember Basin • Terrain sources and credits
+
+Contains modified Copernicus Sentinel data 2025.
+
+Editions B and C use a 10.24 km square of Namibia. This is an artistic terrain reference for a fictional battlefield. Game distances, roads, build sites, obstacles, resources and routes are fictional. Small-scale texture in edition C is an OpenAI ImageGen reconstruction. It should never be interpreted as a measurement of real ground conditions.
+
+Source
+Copernicus Sentinel-2B Level-2A, 31 August 2025
+S2B_33KWQ_20250831_0_L2A
+B04, B03, B02 plus SCL for screening
+WGS 84 / UTM zone 33S, EPSG 32733
+West 561420 m, east 571660 m, south 7428360 m, north 7438600 m
+Catalogued by Element 84 Earth Search, via AWS Open Data
+https://earth-search.aws.element84.com/v1/collections/sentinel-2-l2a/items/S2B_33KWQ_20250831_0_L2A
+https://registry.opendata.aws/sentinel-2-l2a-cogs/
+https://cds.climate.copernicus.eu/licences/ec-sentinel
+
+The data have been cropped, orthographically projected to the game surface, colour adjusted, combined with authored artwork and compressed. The preview images are matched captures of the game. The data providers have no role in the game and do not endorse it.

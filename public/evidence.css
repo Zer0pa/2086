@@ -1,0 +1,82 @@
+.caseBook,.caseResult{--paper:#ffe4a9;--fibre:#d2dfda;--railInk:#93c8c1;--rule:#88aea74d;font:14px/1.4 Ink;color:#e3f1ee}
+#modal.evidence{width:min(100%,820px);border-top-color:#ffc578}
+.caseBook p,.caseResult p{font:14px/1.52 Ink;color:var(--fibre);margin:0;overflow-wrap:anywhere}
+.caseBook small,.caseResult small,.caseMeta,.yardLabels{font:12px/1.4 Code,monospace;color:var(--paper);letter-spacing:.04em;text-transform:uppercase}
+.caseBook button,.caseResult button{padding:9px 13px;min-height:41px;font:700 13px/1.28 Ink;letter-spacing:0;text-transform:none;white-space:normal}
+.caseBook button svg{width:17px;height:17px;flex:none}
+.caseMeta,.caseHead,.yardLabels,.caseLead,.caseBtns{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.caseMeta{border-top:1px solid var(--rule);color:var(--railInk);padding:12px 0}
+.caseGrid{display:grid;grid-template-columns:minmax(128px,24%) minmax(0,1fr);gap:20px}
+.caseList{display:flex;flex-direction:column;align-items:stretch}
+.caseList button{display:flex;align-items:center;justify-content:flex-start;gap:9px;font-weight:400;border:0;border-bottom:1px solid #9abbaf25;background:none;text-align:left;color:var(--fibre)}
+.caseList button i{display:inline-block;width:7px;height:7px;transform:rotate(45deg);border:1px solid #93c8c170;flex:none}
+.caseList .caseFiled i{background:var(--paper);box-shadow:0 0 9px #e9a13b75}
+.caseList [aria-pressed=true]{background:#ffcf7921;color:var(--paper);box-shadow:inset 2px 0 #ffc676}
+.caseList button:hover{background:#cee5dd15}
+.caseHeader{position:relative;isolation:isolate;display:flex;align-items:end;min-height:162px;aspect-ratio:2.05;overflow:hidden;box-shadow:inset 0 0 0 1px var(--rule)}
+.caseLand{position:absolute;inset:0;z-index:-2;background:#182a30 url(/atlas/lands.webp) var(--cx) var(--cy)/201% 503% no-repeat}
+.caseHeader:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#050e12f5,#081014a6 29%,transparent 68%);z-index:-1}
+.caseHeader>div:last-child{padding:16px;text-shadow:0 2px 4px #000}
+.caseHeader strong{display:block;font:clamp(26px,5vw,40px)/1.03 Bar;letter-spacing:.025em;text-transform:uppercase}
+.caseLead{margin:14px 0}
+.caseLead button{flex:none;border-color:#ffcb8099;color:var(--paper)}
+.caseNote{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:12px;border-top:1px solid var(--rule);padding:12px 0}
+.caseNote time{font:12px Code,monospace;color:var(--railInk)}
+.caseNote b{display:block;overflow-wrap:anywhere;margin-bottom:4px}
+.caseTrail,.caseBook .caseReply{padding:14px 16px;margin:12px 0 2px;background:#88beb20e;border-left:2px solid var(--railInk)}
+.caseTrail small{display:block;margin-bottom:8px}
+.caseTrail .caseNote{margin-top:12px}
+.caseBook summary{cursor:pointer;padding:14px 0;font-size:14px;color:var(--railInk)}
+.caseControls{margin-top:16px;border-top:1px solid var(--rule)}
+.caseControls p{font-size:13px;margin-bottom:9px}
+.caseCounts{display:grid;grid-template-columns:repeat(5,1fr);font:13px/1.6 Code,monospace;margin:10px 0;text-align:center;color:var(--paper)}
+.caseCounts b{font:700 12px/1.6 Ink;color:var(--fibre)}
+.caseResult{margin:14px 0;border:1px solid var(--rule);padding:10px 12px;background:#05101470}
+.caseHead{margin-bottom:8px}
+.caseHead button{flex:none}
+.yardCase{background:#0002;border-top:1px solid var(--rule);padding-top:10px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:6px 12px}
+.yardCase p{margin-top:4px}
+.yardPlates{display:flex;grid-column:1;grid-row:1;align-self:start;aspect-ratio:2;overflow:hidden;justify-content:space-between;width:100%}
+.yardPlates i{width:50%;background:#10222a url(/atlas/workshop.webp) left center/200% 100% no-repeat;transform:translateX(-7%)}
+.yardPlates i+i{background-position:right center;transform:translateX(7%)}
+.aligned .yardPlates i{transform:none}
+.yardLabels{grid-column:1;grid-row:2;align-self:start;color:#b3cbc7;font-size:10px}
+.yardCase .caseSeam{grid-column:1/-1;color:var(--paper)}
+.yardCase.large{display:flex;flex-direction:column;padding:12px 0}
+.yardCase.large .yardLabels{width:100%}
+.caseBook .caseBtns{justify-content:flex-start;flex-wrap:wrap}
+@media(prefers-reduced-motion:no-preference){.yardPlates i{transition:transform .55s cubic-bezier(.28,.55,.31,1)}}
+@media(max-width:640px){
+ .caseGrid{display:block}
+ .caseList{flex-direction:row;overflow-x:auto;overscroll-behavior-inline:contain;gap:2px;margin-bottom:12px;scrollbar-color:#73958d #0001}
+ .caseList button{flex:none;white-space:nowrap}
+ .caseList button[aria-pressed=true]{box-shadow:inset 0 -2px #ffc676}
+ .caseHeader{min-height:0;aspect-ratio:2}
+ .caseHeader>div:last-child{padding:12px}
+ .caseLead,.caseHead{flex-wrap:wrap}
+ .caseBook small,.caseResult small,.caseMeta{font-size:11px}
+ .caseCounts{font-size:11px}
+ .caseCounts b{font-size:11px}
+ .yardCase{display:flex;flex-direction:column}
+ .caseNote{gap:6px}
+ .caseResult .caseHead button{padding:6px 9px;font-size:12px;min-height:40px}
+ .caseResult .caseHead{flex-wrap:nowrap}
+ .caseResult .yardCase{padding-top:5px}
+ .caseResult .yardPlates,.caseResult .yardLabels{width:min(100%,254px);align-self:center}
+ .caseLead{margin:12px 0}
+ .caseLead button{width:100%}
+ .caseBook button,.caseResult button{min-height:44px}
+}
+.caseIce{margin:16px 0;border-block:1px solid var(--rule);padding:15px 0}
+.caseIce p{margin:6px 0}
+.caseGridlines{margin-top:10px;background-color:#0b2933;background-image:linear-gradient(#5ba4be14 1px,transparent 1px),linear-gradient(90deg,#5ba4be14 1px,transparent 1px);background-size:13px 13px;border:1px solid var(--rule)}
+.caseGridlines svg{display:block;width:100%}
+.caseEcho{transform:translateX(var(--shift))}
+.caseRadio{visibility:hidden}
+.caseIce[data-shift="0"] .caseRadio{visibility:visible}
+.caseShuttle,.casePair{display:flex;align-items:center;justify-content:space-between;text-align:center;gap:6px}
+.caseShuttle{margin:6px 0;font-size:13px}
+.caseShuttle button{min-width:56px;min-height:44px;font:22px Code,monospace;padding:0}
+.casePair{font:12px Code,monospace;color:#84d3d8}
+.casePair span+span,.caseBook p.caseAnswer{color:var(--paper)}
+@media(prefers-reduced-motion:no-preference){.caseEcho{transition:transform .22s ease-out}}

@@ -1,0 +1,464 @@
+2086 · THE WARS BEFORE US
+Organic Steam campaign | What an order leaves behind.
+
+2086 is the franchise. The Wars Before Us is the first game. Use 2086 throughout.
+This is a planning handoff. No media spend or booked placements. Production is followed by two weeks of public communication. The proposed flight is 4–17 January 2027 in Johannesburg, with 18 January as the working Steam launch date. Verify the store page and price before publishing. US$14.99 is a placeholder. The five retail ads use a pre-release wishlist call.
+The editorial idea is to show the human cost of command in the films and then put the choice in the player's hands. The three commanders are introduced through a coat, an egg and a runway. In Egypt, changing one order produces 75%, 70% or 100% recovery of a recording. In the successful branch, reconstruction begins.
+12 brand films cover the commanders, world, mythology and factions. 33 shopper pieces cover nine hero machines, three faction arsenals, ten maps, six intelligence drills and five decisions. Five retail ads address tacticians, builders, story players, rival commanders and explorers. Every concept has two JPEGs and two MP4s, wide and portrait. Brand captions are in English.
+The cutaway interiors and museum quotations are fictional. Film-based portraits and cutaways use generated art. Gameplay captures are from the matching local 5.8 build. Check stats and footage against the final release.
+The latest creative schedule and copy take precedence over the earlier launch kit for creative selection. The earlier kit supplies operational detail, dashboards and the production calendar.
+
+FILES
+Campaign home   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/
+Interactive gallery   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/index.html
+Machine-readable index   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/manifest.json
+Creative inventory   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Campaign.csv
+Flight plan   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Flight.csv
+Campaign selection   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Review/Selection.jpg
+Brand   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Review/Brand.jpg
+Machines and arsenals   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Review/Machines.jpg
+Atlas   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Review/Theatres.jpg
+Soldier intelligence and orders   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Review/Orders.jpg
+Retail   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Review/Retail.jpg
+Showreel   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Review/Showreel.mp4
+Portrait reel   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Review/Vertical.mp4
+Complete offline gallery (579 MB)   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/2086-Exhibition.zip
+Original launch kit (118 MB)   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/2086-Launch-kit.zip
+Operations workbook   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Launch/Operations.xlsx
+Six dashboards   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Launch/Launch.pdf
+Interactive launch plan   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Launch/Campaign.html
+Calendar   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Launch/Launch.ics
+Art prompts   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Artwork/Prompts.txt
+Screening room   https://cinema-001a484c889e20a16f8d46.architects629546.chatgpt.site/
+Game   https://riftline-skirmish.architects629546.chatgpt.site/
+
+14 DAYS · SAST
+TikTok 18:00, Reels 19:00, Shorts 20:00. Use one lead and an optional companion. Keep other cuts in reserve.
+2027-01-04 | D01 · The original order | M02 · Egypt | Discord · Reels | I04 | Ask who should cover the drone. Keep the result for Thursday. | Votes for the next order
+2027-01-05 | B01 · The commander · Helix | B10 · Helix | Shorts · Reels · TikTok | F01 | Screen The Wars Before Us and ask whose coat she wore. | Film completions
+2027-01-06 | D02 · The other crew | I01 · Two Rangers | Reels · TikTok · Shorts | I02 / I03 | Show Anya’s 70%. Ask what the second Ranger does without a move order. | Specific tactics suggested
+2027-01-07 | D03 · Zola’s order | R03 · Story players | Reels · Shorts · TikTok | B08 | Reveal Zola’s outcome. End on the second after the copy completes. | Steam wishlist additions
+2027-01-08 | B07 · The third bridge | M01 · Iraq | Discord · Reels | M08 / M03 | Follow the lamps below the river. Ask which order players would give at the crossing. | Replies choosing an order
+2027-01-09 | D05 · The river call | R04 · Rival commanders | Reels · Shorts · TikTok | M09 | Run the river vote. Count West, East and Road separately. | Votes by seat
+2027-01-10 | B03 · The admiral · Kestrel | U09 · Halcyon | YouTube · Discord | B12 / U08 / F03 | Show the Admiral, then the deck she can move. Ask where to launch next. | Saves and shares
+2027-01-11 | M10 · Antarctica | B09 · The city | Shorts · Reels · TikTok | B06 / R05 | Offer the heater to the room. Ask who gets left in the cold. | Choices with reasons
+2027-01-12 | U01 · Mole | R02 · Builders | Reels · Shorts · TikTok | U02 / U03 / M04 | Open the machine archive with the Mole. Ask where a factory could surface. | Steam visits from builders
+2027-01-13 | B04 · The third army | M07 · North Atlantic | Discord · Reels | U07 / M05 | Let viewers see what opening the river cost the third commander. | Watch-through rate
+2027-01-14 | B02 · The Conciliator · Foundry | U04 · Goliath | YouTube · Discord | B11 / U05 / U06 / F02 | Pair the gentlest hand in the Foundry with its heaviest vehicle. | Shares and saves
+2027-01-15 | I05 · Automatic guard | I06 · Interception | YouTube · Discord | D04 / M06 | Let the audience choose the intercept during the live rehearsal. | Live votes
+2027-01-16 | I01 · Two Rangers | R01 · Tacticians | Reels · Shorts · TikTok | B05 | Invite players to predict who fires first. Compare their guesses with the drill. | Steam wishlist additions
+2027-01-17 | R05 · Explorers | B06 · The last order | Shorts · Reels · TikTok | R03 | Use the strongest retail hook. Keep the wishlist version live until the shop is ready. | Steam wishlist additions
+
+CREATIVE DIRECTORY
+
+B01 · Brand · Commanders · Helix
+My brother came home one winter. I put him on.
+A coat returned from the other side. Look closely at the seams.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B01.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B01.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B01.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B01.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B01.vtt
+
+B02 · Brand · Commanders · Foundry
+On the twelfth egg, we knew the hand could be gentle.
+The first test of a machine was whether it could hold something fragile.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B02.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B02.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B02.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B02.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B02.vtt
+
+B03 · Brand · Commanders · Kestrel
+She gave the sea a runway.
+Her father had eleven minutes of fuel. She has kept every one.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B03.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B03.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B03.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B03.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B03.vtt
+
+B04 · Brand · World · The third army
+I stopped his tanks. I opened her sea.
+Blow one bridge and give another commander a way through.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B04.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B04.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B04.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B04.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B04.vtt
+
+B05 · Brand · World · The surrender
+The price of a fleet was breakfast.
+The Foundry surrendered. Then Kestrel had to feed them.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B05.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B05.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B05.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B05.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B05.vtt
+
+B06 · Brand · World · The last order
+The future fired first.
+Heralded by a muzzle flash six seconds too early, an order becomes a choice.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B06.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B06.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B06.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B06.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B06.vtt
+
+B07 · Brand · Mythology · The third bridge
+Ten thousand years. Someone left the lights on.
+Beneath the river, two bridges were dark. The third was waiting.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B07.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B07.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B07.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B07.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B07.vtt
+
+B08 · Brand · Mythology · The master
+At his funeral, his hand held mine.
+The machine outlived the man. Something of him stayed for the service.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B08.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B08.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B08.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B08.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B08.vtt
+
+B09 · Brand · Mythology · The city
+A mile below us, we were already there.
+Another column is turning in a city of gold. Watch the order of events.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B09.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B09.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B09.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B09.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B09.vtt
+
+B10 · Brand · Factions · Helix
+Even our dead stand to attention.
+They waited on the shore. She recognised the cut of their coats.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B10.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B10.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B10.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B10.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B10.vtt
+
+B11 · Brand · Factions · The Foundry
+We found a fire that had forgotten how to go out.
+The first gift of an inexhaustible fire went to an old master.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B11.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B11.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B11.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B11.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B11.vtt
+
+B12 · Brand · Factions · Kestrel
+Try closing the sky now.
+An airfield without a border. A fleet without a shore.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/B12.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/B12.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/B12.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/B12.mp4
+captions   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Captions/B12.vtt
+
+U01 · Shopper · Machine archive · Mole
+We heard the factory before we saw it.
+Cross water and rock underground. Surface on clear land to open a factory behind the front.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U01.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U01.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U01.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U01.mp4
+
+U02 · Shopper · Machine archive · Veil
+The sky closed behind the second shot.
+Strike air or surface targets twice. Stop firing for four seconds to cloak again.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U02.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U02.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U02.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U02.mp4
+
+U03 · Shopper · Machine archive · Undertow
+The shore heard it singing first.
+Hunt ships and strike the coast. Break contact for four seconds between attacks to disappear again.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U03.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U03.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U03.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U03.mp4
+
+U04 · Shopper · Machine archive · Goliath
+For eighteen seconds, we had a road.
+Fire twin volleys. Move first and the road behind you speeds up the troops that follow for 18 seconds.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U04.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U04.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U04.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U04.mp4
+
+U05 · Shopper · Machine archive · Bellwether
+At noon, the lamps came on.
+Hit groups on land or at sea. Send an escort first or the airship becomes a very large target.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U05.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U05.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U05.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U05.mp4
+
+U06 · Shopper · Machine archive · Breaker
+The bridge was the first thing to go.
+Break up surface formations. Against a bridge the same attack does twice the damage.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U06.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U06.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U06.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U06.mp4
+
+U07 · Shopper · Machine archive · Peregrine
+It brought the tide inland.
+Leave the water for a four-second burst of speed. Reach the flank before the defenders turn.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U07.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U07.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U07.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U07.mp4
+
+U08 · Shopper · Machine archive · Shrike
+Home moved closer while we were away.
+Return to a friendly Halcyon or Airfield. Repairs begin after three seconds out of combat.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U08.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U08.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U08.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U08.mp4
+
+U09 · Shopper · Machine archive · Halcyon
+The runway went with them.
+Build and service Shrikes at sea. Shift the carrier to bring the next launch closer to the fight.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/U09.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/U09.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/U09.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/U09.mp4
+
+F01 · Shopper · Faction arsenals · Helix
+They watched the gate. We went underneath.
+Deploy a Mole behind the line while a Veil draws eyes to the sky.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/F01.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/F01.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/F01.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/F01.mp4
+
+F02 · Shopper · Faction arsenals · The Foundry
+The front moves at our pace.
+Send the Goliath ahead. March the Guards down its road, then let them brace.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/F02.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/F02.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/F02.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/F02.mp4
+
+F03 · Shopper · Faction arsenals · Kestrel
+The shortest route is usually wet.
+Take a Spire with Marines. Bring a carrier close enough to support the crossing.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/F03.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/F03.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/F03.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/F03.mp4
+
+M01 · Shopper · Expedition atlas · Iraq
+Who else answers your call?
+Return lost troops. A rival can qualify for the same pulse. Take the north road. Escort the workshop while both banks wait.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M01.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M01.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M01.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M01.mp4
+
+M02 · Shopper · Expedition atlas · Egypt
+Twenty seconds without the lift.
+Send a glider. A survey cuts power to the canal lift. Guard the bend. Watch the far towpath while the barge moves.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M02.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M02.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M02.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M02.mp4
+
+M03 · Shopper · Expedition atlas · Bhutan
+The ice remembers where you fell.
+Cover the convoy. Keep your escort with the column. Send the drone. Guard the pad and leave space for a return.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M03.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M03.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M03.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M03.mp4
+
+M04 · Shopper · Expedition atlas · Central Asia
+Who are the guns pointing at?
+Lend the crane. Zebo can still refuse the permit. Guard the bypass. Cover the route before powering the inward guns.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M04.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M04.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M04.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M04.mp4
+
+M05 · Shopper · Expedition atlas · Zimbabwe
+Pull the brake. Move the front.
+Hold the line. Keep control of the current haul. Reverse the haul. Post a guard on the other spur before you switch.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M05.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M05.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M05.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M05.mp4
+
+M06 · Shopper · Expedition atlas · Bolivia
+The mirror takes no sides.
+Hold the lane. Keep armour in place for repairs. Leave the flank. A rival can use the very same mirror.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M06.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M06.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M06.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M06.mp4
+
+M07 · Shopper · Expedition atlas · North Atlantic
+A road for tanks. A wall for ships.
+Raise the crossing. Give your armour a short route across. Leave it open. Preserve the short channel for your boats.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M07.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M07.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M07.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M07.mp4
+
+M08 · Shopper · Expedition atlas · Japan
+One point costs your silence.
+Send the log. Score one point and reveal your bearing. Sail home. Risk the journey in silence for two points.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M08.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M08.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M08.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M08.mp4
+
+M09 · Shopper · Expedition atlas · Norway
+Light the water. For everyone.
+Crew both capes. Every commander sees what the array reveals. Release a crew. Go dark and keep the pilot boat safe.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M09.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M09.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M09.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M09.mp4
+
+M10 · Shopper · Expedition atlas · Antarctica
+The next crew might be theirs.
+Take the heater. Tow warmth with you and leave the shelter cold. Leave it behind. Anyone can use the heat, even a rival.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/M10.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/M10.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/M10.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/M10.mp4
+
+I01 · Shopper · Soldier intelligence · Two Rangers
+One runs. One covers.
+Order both Rangers into the crater. The lower Ranger covers the first dash.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/I01.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/I01.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/I01.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/I01.mp4
+
+I02 · Shopper · Soldier intelligence · A single order
+I only told one to move.
+Send the upper Ranger. The other keeps firing without a second order.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/I02.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/I02.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/I02.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/I02.mp4
+
+I03 · Shopper · Soldier intelligence · Initiative
+Leave it to them.
+Give neither Ranger a move order. In this exchange, both fire and the threat clears.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/I03.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/I03.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/I03.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/I03.mp4
+
+I04 · Shopper · Soldier intelligence · The rear guard
+Nine went in. Bring two out.
+Get two members of the column to South Spire. If Iltani falls, get her recording home.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/I04.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/I04.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/I04.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/I04.mp4
+
+I05 · Shopper · Soldier intelligence · Automatic guard
+Who stays with the Core?
+Leave your pilots on automatic guard. Watch which targets they keep as eleven airships close in.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/I05.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/I05.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/I05.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/I05.mp4
+
+I06 · Shopper · Soldier intelligence · Interception
+Send the whole patrol?
+Intercept on contact and compare the Core’s health with automatic guard. The inner ring is one test.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/I06.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/I06.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/I06.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/I06.mp4
+
+D01 · Shopper · Changed orders · The original order
+Half a second short.
+Zola withdrew under fire. Naram’s recording expired with one quarter still to copy. Change one order.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/D01.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/D01.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/D01.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/D01.mp4
+
+D02 · Shopper · Changed orders · The other crew
+What if we sent Anya?
+Same signal. Same twelve seconds. Sending Anya leaves even less of Naram’s recording intact.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/D02.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/D02.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/D02.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/D02.mp4
+
+D03 · Shopper · Changed orders · Zola’s order
+The recording made it home.
+On your order, Zola held for two seconds. The copy finished. One second later, Zola fell.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/D03.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/D03.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/D03.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/D03.mp4
+
+D04 · Shopper · Changed orders · The airlift
+No Spires. Still in the fight.
+Foundry has lost every Spire. Take command of the replay just before the transport unloads.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/D04.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/D04.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/D04.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/D04.mp4
+
+D05 · Shopper · Changed orders · The river call
+One call. Both banks.
+One call can return eligible losses on both banks. Each side still needs an escort and room to land.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/D05.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/D05.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/D05.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/D05.mp4
+
+R01 · Retail · Steam offers · Tacticians
+I want a fight I can outthink.
+Send one Ranger into cover. See which one fires first. Then change the order.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/R01.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/R01.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/R01.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/R01.mp4
+
+R02 · Retail · Steam offers · Builders
+My next factory goes behind their lines.
+Burrow under the strait. Deploy the Mole and build on the far side.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/R02.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/R02.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/R02.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/R02.mp4
+
+R03 · Retail · Steam offers · Story players
+I came for the dead.
+Naram is dead. His last recording is still out there. Who do you send to bring it home?
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/R03.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/R03.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/R03.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/R03.mp4
+
+R04 · Retail · Steam offers · Rival commanders
+Let them fight over the river.
+Play the third commander. Take the workshop north while your rivals watch the banks.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/R04.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/R04.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/R04.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/R04.mp4
+
+R05 · Retail · Steam offers · Explorers
+I want to know what’s under the ice.
+Lead ten expeditions. Keep the evidence you uncover, even after a defeat.
+landscape still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Stills/R05.jpg
+landscape video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Motion/R05.mp4
+portrait still   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Stills/R05.jpg
+portrait video   https://studio-4058d24b66c8cfdad0f7f24d0f.architects629546.chatgpt.site/Portrait/Motion/R05.mp4
